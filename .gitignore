@@ -1,0 +1,22 @@
+# Local references, recordings, backups and intermediate analysis are not source.
+/references/
+/archives/
+/tmp/
+/prototype/tmp/
+
+# Dependencies and build products.
+**/node_modules/
+**/.next/
+**/.next-dev/
+**/.next-build/
+**/out/
+**/*.tsbuildinfo
+
+# Local credentials, environment overrides and OS files.
+.env*
+**/.env*
+!.env.example
+!**/.env.example
+*.log
+.DS_Store
+Thumbs.db
