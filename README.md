@@ -32,6 +32,8 @@ npm run dev
 
 ## 项目资料
 
+- [当前 PRD v0.3：场景探索与文化讲解](docs/PRD_v0.3.md)
+- [后续工作、分工与时间预算](docs/NEXT_STEPS.md)
 - [课程要求](docs/GUIDELINE.md)
 - [最初的 PRD](docs/PRD.md)
 - [全景阶段 PRD 讨论稿](docs/PRD_VR_v0.2.md)

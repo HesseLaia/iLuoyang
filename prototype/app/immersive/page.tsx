@@ -1,1 +1,1 @@
-export { default } from './ImmersiveScene';
+export { default } from './ImmersiveRoute';

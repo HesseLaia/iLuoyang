@@ -1,10 +1,11 @@
 export function guideMode(placeId: string, stopId: string): 'immersive' | 'reading' {
-  return placeId === 'longmen' && stopId === 'fengxian' ? 'immersive' : 'reading';
+  const representatives: Record<string, string> = { longmen: 'fengxian', museum: 'murals', temple: 'exchange', mountain: 'summit' };
+  return Object.hasOwn(representatives, placeId) && representatives[placeId] === stopId ? 'immersive' : 'reading';
 }
 
 /** Every entry has a real destination; other topics never reuse Fengxian's scene. */
 export function guideHref(placeId: string, stopId: string): string {
-  if (guideMode(placeId, stopId) === 'immersive') return '/immersive/';
+  if (guideMode(placeId, stopId) === 'immersive') return placeId === 'longmen' ? '/immersive/' : `/immersive/?${new URLSearchParams({ place: placeId, stop: stopId })}`;
   return `/explore/?${new URLSearchParams({ place: placeId, stop: stopId })}`;
 }
 

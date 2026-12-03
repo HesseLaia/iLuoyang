@@ -61,7 +61,7 @@ export default function SiteNavigation({ currentPlace, currentStop, onOpen }: { 
             <span className={`site-nav-format ${immersive ? 'is-immersive' : ''}`}>{immersive ? '沉浸导览' : '图文导览'}</span><div><strong>{s.title}</strong><small>{s.subtitle}</small></div><span className="site-nav-go">{current ? '返回当前' : '前往'} ↗</span>
           </Link>;
         })}</div>
-        <p className="site-nav-note">目前奉先寺提供沉浸体验，其余入口可查看图文内容。</p>
+        <p className="site-nav-note">四个景区各有一处沉浸场景，其余入口提供图文内容。</p>
       </section>
       <div className="site-nav-bottom"><Link href={homeHref(place.id)} onClick={close}>回到景区展开页 ↗</Link><Link href="/" onClick={close}>四处风景总览 →</Link></div>
     </dialog>, portalTarget)}

@@ -9,30 +9,7 @@ import { withBasePath } from '../../lib/site-path';
 import './scene.css';
 import './refined.css';
 
-const place = places.find(p => p.id === 'longmen')!;
-const introduction = place.stops.find(s => s.id === 'fengxian')!;
-type Point = { id: string; title: string; en: string; x: number; y: number; note: string; body: string; look: string; question: string };
-type Scene = { title: string; short: string; image: string; alt: string; initial: Pose; minZoom: number; maxZoom: number; points: Point[] };
-const scenes: Scene[] = [
-  {
-    title: '崖前 · 远观', short: '远观', image: withBasePath('/panoramas/fengxian-v2.png'), alt: '夕照下的奉先寺佛像群，AI 艺术化远景',
-    initial: { x: .5, y: .43, zoom: 1.26 }, minZoom: 1.10, maxZoom: 1.48,
-    points: [
-      { id: 'buddha', title: '卢舍那大佛', en: 'THE CENTRAL FIGURE', x: .503, y: .402, note: '从整面崖壁，找到视觉中心', body: introduction.text, look: '先看主尊与周围造像的尺度差异，再沿着头部、肩部和衣纹向下观察。想走近一点，可以收起讲解，选择“移步近观”。', question: '奉先寺的造像有什么特点？' },
-      { id: 'ensemble', title: '群像之间', en: 'A CONVERSATION IN STONE', x: .337, y: .46, note: '从一尊，看到一组', body: '观看一组造像，可以先把目光从主尊移向两侧。比较不同人物的高低、姿态与间距，再回到整面崖壁，看它们如何共同组成画面。', look: '不急着逐一辨认名称，试着寻找画面中的呼应与变化。这里是 AI 艺术化场景，具体造像身份与细节应对照实景资料。', question: '观察群像时，可以留意哪些关系？' },
-      { id: 'cliff', title: '崖壁与时光', en: 'TRACES OF TIME', x: .751, y: .453, note: '让目光停在石壁上', body: '造像与周围的崖壁共同构成了眼前的景观。除了人物，也可以观察岩面的凹凸、洞龛的边缘，以及石色在明暗之间的变化。', look: '沿着明暗交界寻找轮廓，留意光照如何影响我们对体量的感受。不要仅凭这张生成画面推断真实残损或风化原因。', question: '石壁的光影为什么会产生立体感？' },
-    ],
-  },
-  {
-    title: '主尊 · 近观', short: '近观', image: withBasePath('/panoramas/fengxian-close.png'), alt: '走近奉先寺主尊，观察面容和衣纹的 AI 艺术化近景',
-    initial: { x: .5, y: .46, zoom: 1.10 }, minZoom: 1.03, maxZoom: 1.30,
-    points: [
-      { id: 'face', title: '面容与神情', en: 'A QUIET ENCOUNTER', x: .505, y: .23, note: '在面容前，停留片刻', body: '走近之后，可以把观察范围缩小到面部：眼睛、嘴角、面颊与下颌，各自怎样构成整体神情？先描述你看到的线条，再尝试表达自己的感受。', look: '先看轮廓，再看五官之间的关系。此处近景经过 AI 重新绘制，适合体验观察流程，不能替代文物细节照片。', question: '观察佛像面容，可以从哪里开始？' },
-      { id: 'robes', title: '衣纹与体量', en: 'LINES INTO VOLUME', x: .503, y: .49, note: '沿着衣纹，让目光向下', body: '衣纹不仅是表面装饰。顺着肩部到胸前的线条观察，注意不同线条的弧度、疏密，以及它们与身体轮廓之间的关系。', look: '选择一条清晰的衣纹，沿着它移动目光，比较受光面和阴影面的变化。试着用“弯曲、垂落、转折”描述它。', question: '衣纹怎样帮助我们感受体量？' },
-      { id: 'attendants', title: '两侧的呼应', en: 'FIGURES IN DIALOGUE', x: .85, y: .42, note: '把主尊重新放回群像', body: '把视线从中央移向两侧，再回到主尊。近距离观看时，人物之间的高低、朝向与衣饰变化，会比远观时更容易吸引注意。', look: '比较中央与两侧人物的线条方向。生成图中局部细节可能与实景不同，准确名称和形制以正式资料为准。', question: '近观和远观会带来什么不同？' },
-    ],
-  },
-];
+import { immersiveGuides, type Point, type Scene } from '../../lib/immersive-guides';
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 
 function Glyph({ kind }: { kind: 'sun' | 'reset' | 'full' | 'sound' | 'arrow' }) {
@@ -45,7 +22,12 @@ function Glyph({ kind }: { kind: 'sun' | 'reset' | 'full' | 'sound' | 'arrow' })
   </svg>;
 }
 
-export default function ImmersiveScene() {
+export default function ImmersiveScene({ guideId = 'longmen' }: { guideId?: string }) {
+  const guide = immersiveGuides[guideId] ?? immersiveGuides.longmen;
+  const place = places.find(p => p.id === guide.placeId)!;
+  const introduction = place.stops.find(s => s.id === guide.stopId)!;
+  const scenes = guide.scenes;
+  const reconstructionNotice = guide.placeId === 'museum' ? 'AI 辅助复原示意 · 非考古复原；人物、色彩及磨损为艺术化演绎。' : null;
   const root = useRef<HTMLElement>(null);
   const stage = useRef<HTMLDivElement>(null);
   const world = useRef<HTMLDivElement>(null);
@@ -81,14 +63,16 @@ export default function ImmersiveScene() {
   const [question, setQuestion] = useState('');
   const [answer, setAnswer] = useState('');
   const [status, setStatus] = useState('');
+  const [detailZoom, setDetailZoom] = useState(false);
+  const [mediaFailed, setMediaFailed] = useState(false);
   const [visited, setVisited] = useState<string[]>([]);
   const scene = scenes[view];
-  const imageSrc = scene.image + (attempt ? `?retry=${attempt}` : '');
+  const imageSrc = withBasePath(scene.image) + (attempt ? `?retry=${attempt}` : '');
   const baseWidth = Math.max(size.w, size.h * 2);
   const worldW = baseWidth * pose.zoom, worldH = worldW / 2;
   const left = clamp(size.w / 2 - pose.x * worldW, size.w - worldW, 0);
   const top = clamp(size.h / 2 - pose.y * worldH, size.h - worldH, 0);
-  const nextView = view === 0 ? 1 : 0;
+  const nextView = (view + 1) % scenes.length;
 
   useEffect(() => {
     const img = sceneImage.current;
@@ -117,8 +101,8 @@ export default function ImmersiveScene() {
   useEffect(() => {
     const observer = new ResizeObserver(([entry]) => setSize({ w: entry.contentRect.width, h: entry.contentRect.height }));
     if (stage.current) observer.observe(stage.current);
-    // Both local assets are small enough to prepare the next scene in the background.
-    const preload = scenes.map(s => { const image = new Image(); image.src = s.image; return image; });
+    // Prepare only this destination’s scene assets in the background.
+    const preload = scenes.map(s => { const image = new Image(); image.src = withBasePath(s.image); return image; });
     return () => { observer.disconnect(); for (const image of preload) image.onload = null; };
   }, []);
   useEffect(() => () => { timers.current.forEach(clearTimeout); if (wheelTimer.current) clearTimeout(wheelTimer.current); if (audioTimer.current) clearTimeout(audioTimer.current); speech.current = null; window.speechSynthesis?.cancel(); }, []);
@@ -194,7 +178,7 @@ export default function ImmersiveScene() {
     stopWheel();
     if (!selected) returnPose.current = actualPose();
     if (button) lastHotspot.current = button;
-    stopAudio(); setAudioNotice(''); setSelected(p); setPointMenu(false); setAnswer(''); setQuestion('');
+    stopAudio(); setAudioNotice(''); setDetailZoom(false); setMediaFailed(false); setSelected(p); setPointMenu(false); setAnswer(''); setQuestion('');
     setVisited(current => current.includes(p.id) ? current : [...current, p.id]);
     const zoom = Math.min(scene.maxZoom, Math.max(pose.zoom, view === 0 ? 1.33 : 1.16));
     const w = baseWidth * zoom, h = w / 2;
@@ -273,13 +257,13 @@ export default function ImmersiveScene() {
   }} onKeyDown={e => {
     if (e.key === 'Escape') { if (selected) closePanel(); else { setPointMenu(false); pointMenuButton.current?.focus({ preventScroll: true }); } }
   }}>
-    <div ref={stage} inert={!lit || Boolean(selected) || changing || failed} className={`im-stage ${dragging ? 'is-dragging' : ''}`} tabIndex={lit && ready && !selected && !changing ? 0 : -1} aria-label="奉先寺场景，按住拖动、触控板双指滑动或用方向键探索，光点可打开讲解" onDragStart={e => e.preventDefault()} onPointerDown={down} onPointerMove={move} onPointerUp={end} onPointerCancel={end} onLostPointerCapture={() => { gesture.current = null; setDragging(false); }} onKeyDown={e => {
+    <div ref={stage} inert={!lit || Boolean(selected) || changing || failed} className={`im-stage ${dragging ? 'is-dragging' : ''}`} tabIndex={lit && ready && !selected && !changing ? 0 : -1} aria-label={`${guide.title}场景，按住拖动、触控板双指滑动或用方向键探索，光点可打开讲解`} onDragStart={e => e.preventDefault()} onPointerDown={down} onPointerMove={move} onPointerUp={end} onPointerCancel={end} onLostPointerCapture={() => { gesture.current = null; setDragging(false); }} onKeyDown={e => {
       if (!lit || selected || changing || !ready || e.target !== e.currentTarget) return;
       const delta: Record<string, [number, number]> = { ArrowLeft: [-.025, 0], ArrowRight: [.025, 0], ArrowUp: [0, -.025], ArrowDown: [0, .025] };
       if (delta[e.key]) { e.preventDefault(); const [dx, dy] = delta[e.key]; setPose(p => bounded({ ...p, x: p.x + dx, y: p.y + dy })); }
     }}>
       <div ref={world} className="im-world" style={{ width: worldW, height: worldH, transform: `translate3d(${left}px, ${top}px, 0)` }}>
-        {/* Two distinct rectilinear images, never wrapped onto a sphere. */}
+        {/* Rectilinear scene backgrounds are never wrapped onto a sphere. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img key={imageSrc} ref={sceneImage} src={imageSrc} alt={scene.alt} draggable={false} fetchPriority="high" />
         {lit && ready && scene.points.map((p, i) => <button key={p.id} tabIndex={!selected && !changing && left + p.x * worldW > 16 && left + p.x * worldW < size.w - 16 && top + p.y * worldH > 80 && top + p.y * worldH < size.h - 90 ? 0 : -1} className={`im-hotspot ${selected?.id === p.id ? 'is-selected' : ''} ${visited.includes(p.id) ? 'is-visited' : ''}`} style={{ left: `${p.x * 100}%`, top: `${p.y * 100}%`, '--delay': `${i * .7}s` } as CSSProperties} onClick={e => openPoint(p, e.currentTarget)} aria-label={`查看${p.title}讲解`} aria-expanded={selected?.id === p.id} aria-controls="im-story">
@@ -292,20 +276,21 @@ export default function ImmersiveScene() {
 
     <header className="im-header" inert={Boolean(selected)}>
       <Link href="/" className="im-brand"><span>洛</span><div>iLuoyang<small>洛阳文化漫游</small></div></Link>
-      <div className="im-location"><span>龙门石窟</span><i /><span>奉先寺 · {scene.short}</span></div>
-      <div className="im-header-actions"><SiteNavigation currentPlace="longmen" currentStop="fengxian" onOpen={() => { stopAudio(); stopWheel(); setPointMenu(false); }} /><button aria-label={lit ? '调暗场景' : '点亮场景'} onClick={() => { if (ready && !failed && !changing) { if (lit) closePanel(); setLit(!lit); setPointMenu(false); } }} disabled={!ready || failed || changing} title="切换光影"><Glyph kind="sun" /></button></div>
+      <div className="im-location"><span>{place.title}</span><i /><span>{guide.title} · {scene.short}</span></div>
+      <div className="im-header-actions"><SiteNavigation currentPlace={guide.placeId} currentStop={guide.stopId} onOpen={() => { stopAudio(); stopWheel(); setPointMenu(false); }} /><button aria-label={lit ? '调暗场景' : '点亮场景'} onClick={() => { if (ready && !failed && !changing) { if (lit) closePanel(); setLit(!lit); setPointMenu(false); } }} disabled={!ready || failed || changing} title="切换光影"><Glyph kind="sun" /></button></div>
     </header>
 
-    {!lit && <section className="im-entrance" aria-label="进入奉先寺">
-      <span className="im-kicker">LONGMEN GROTTOES / A MOMENT IN STONE</span><div className="im-title-mark" aria-hidden="true">◈</div>
-      <h1>一眼千年<span>奉先寺</span></h1><p>让一束光，照见石壁上的时光。</p>
-      <button className="im-enter" disabled={!ready && !failed} onClick={() => { if (failed) retry(); else { setLit(true); later(() => stage.current?.focus({ preventScroll: true }), 80); } }}><Glyph kind="sun" /><span>{failed ? '画面未能加载，点击重试' : ready ? '点亮奉先寺' : '正在准备这段旅程…'}</span><span>→</span></button>
+    {!lit && <section className="im-entrance" aria-label={`进入${guide.title}`}>
+      <span className="im-kicker">{guide.kicker}</span><div className="im-title-mark" aria-hidden="true">◈</div>
+      <h1>{guide.motto}<span>{guide.title}</span></h1><p>{guide.line}</p>
+      {reconstructionNotice && <p className="im-reconstruction-note">{reconstructionNotice}</p>}
+      <button className="im-enter" disabled={!ready && !failed} onClick={() => { if (failed) retry(); else { setLit(true); later(() => stage.current?.focus({ preventScroll: true }), 80); } }}><Glyph kind="sun" /><span>{failed ? '画面未能加载，点击重试' : ready ? `点亮${guide.title}` : '正在准备这段旅程…'}</span><span>→</span></button>
       <small><span className="im-mouse-hint">移动鼠标，让光先走一步 · </span>点击点亮，开始探索</small>
     </section>}
 
     {lit && <>
-      <section className="im-heading" aria-label="场景介绍"><span className="im-kicker">{view === 0 ? '01 / THE CLIFF ENSEMBLE' : '02 / A CLOSER ENCOUNTER'}</span><h1>{scene.title}</h1><p>{view === 0 ? '先看群像，再把目光交给细节。' : '在面容与衣纹之间，停留片刻。'}</p></section>
-      {!selected && ready && <button className={`im-waypoint ${view === 1 ? 'return' : ''}`} disabled={changing} onClick={() => switchView(nextView)} aria-label={`切换场景至${scenes[nextView].title}`}><span className="im-waypoint-ring"><Glyph kind="arrow" /></span><span><small>{view === 0 ? '移步近观' : '回到崖前'}</small>{scenes[nextView].title}</span></button>}
+      <section className="im-heading" aria-label="场景介绍"><span className="im-kicker">{`${String(view + 1).padStart(2, '0')} / ${guide.kicker.split(' / ')[0]}`}</span><h1>{scene.title}</h1><p>{scene.subtitle ?? (view === 0 ? '先看群像，再把目光交给细节。' : '在面容与衣纹之间，停留片刻。')}</p></section>
+      {!selected && ready && scenes.length > 1 && <button className={`im-waypoint ${view === 1 ? 'return' : ''}`} disabled={changing} onClick={() => switchView(nextView)} aria-label={`切换场景至${scenes[nextView].title}`}><span className="im-waypoint-ring"><Glyph kind="arrow" /></span><span><small>{view === 0 ? '移步近观' : '回到崖前'}</small>{scenes[nextView].title}</span></button>}
       <footer className="im-bottom" inert={Boolean(selected) || changing}>
         <div className="im-drag-hint"><span>↔</span><div>双指滑动，或按住拖动<small>光点听故事 · 箭头换位置</small></div></div>
         <nav className="im-views" aria-label="选择观察位置">{scenes.map((s, i) => <button key={s.title} className={view === i ? 'active' : ''} disabled={changing} onClick={() => switchView(i)} aria-current={view === i ? 'location' : undefined}><small>0{i + 1}</small><span>{s.short}</span><i /></button>)}</nav>
@@ -326,23 +311,35 @@ export default function ImmersiveScene() {
 
     {lit && selected && <aside id="im-story" className="im-story" role="dialog" aria-modal="true" aria-labelledby="im-story-title" onKeyDown={e => {
       if (e.key !== 'Tab') return;
-      const controls = Array.from(e.currentTarget.querySelectorAll<HTMLElement>('button:not([disabled]),a[href],input:not([disabled])')).filter(el => el.getClientRects().length > 0);
+      const controls = Array.from(e.currentTarget.querySelectorAll<HTMLElement>('button:not([disabled]),a[href],input:not([disabled]),[tabindex="0"]')).filter(el => el.getClientRects().length > 0);
       const first = controls[0], last = controls[controls.length - 1];
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last?.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first?.focus(); }
     }}>
-      <div className="im-story-top"><span>石间拾光 / 0{scene.points.indexOf(selected) + 1}</span><button ref={closeButton} onClick={() => closePanel()} aria-label="关闭讲解，回到刚才的视角">×</button></div>
+      <div className="im-story-top"><span>{guide.title} / 0{scene.points.indexOf(selected) + 1}</span><button ref={closeButton} onClick={() => closePanel()} aria-label="关闭讲解，回到刚才的视角">×</button></div>
       <div ref={storyBody} className="im-story-scroll"><span className="im-kicker">{selected.en}</span><h2 id="im-story-title">{selected.title}</h2><p className="im-story-subtitle">{selected.note}</p><div className="im-story-rule"><span>◈</span></div>
+        {selected.media?.map(media => <figure key={media.image} className="im-media">
+          <figcaption><strong>真实影像 · 实拍资料</strong><span>{media.credit}</span></figcaption>
+          {mediaFailed ? <p role="alert">实拍图片加载失败，请查看下方图片来源。</p> : <>
+            <button className="im-media-zoom" aria-pressed={detailZoom} onClick={() => setDetailZoom(!detailZoom)}>{detailZoom ? '缩回全图' : '放大细看'}<span>{detailZoom ? '−' : '+'}</span></button>
+            <div className={`im-media-viewport ${detailZoom ? 'is-zoomed' : ''}`} tabIndex={0} aria-label="真实壁画图片；放大后可在此区域滚动查看">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={withBasePath(media.image)} alt={media.alt} loading="lazy" onError={() => setMediaFailed(true)} />
+            </div>
+          </>}
+          <a href={media.url} target="_blank" rel="noreferrer">图片来源与原图 ↗</a>
+        </figure>)}
         <p className="im-story-text">{selected.body}</p><div className="im-observe"><small>不妨这样看</small><p>{selected.look}</p></div>
         <button className={`im-listen ${speaking ? 'speaking' : ''}`} onClick={narrate}><Glyph kind="sound" /><span>{speaking ? '停止朗读' : '听听这段故事'}</span><small>浏览器语音</small></button>{audioNotice && <p className="im-audio-notice" role="status">{audioNotice}</p>}
         <div className="im-ask"><div><span>✧</span><h3>再问一句</h3></div><small>预设回答演示 · 尚未接入 AI</small><button className="im-suggest" onClick={() => ask(selected.question)}>{selected.question}<span>↗</span></button>
           <form onSubmit={e => { e.preventDefault(); ask(question); setQuestion(''); }}><input aria-label={`询问${selected.title}`} placeholder="关于这里，你还想知道…" value={question} maxLength={300} onChange={e => setQuestion(e.target.value)} onKeyDown={e => { if (e.key === 'Enter' && (e.nativeEvent.isComposing || e.nativeEvent.keyCode === 229)) e.preventDefault(); }} /><button aria-label="发送问题" disabled={!question.trim()}>↑</button></form>{answer && <p className="im-answer" aria-live="polite">{answer}</p>}
         </div>
-        <a className="im-source" href={place.source.url} target="_blank" rel="noreferrer">景点资料 · {place.source.title} ↗</a><p className="im-disclaimer">场景与局部细节为 AI 艺术化呈现。观察引导为示例，文物信息请核对正式资料。</p>
+        <Link className="im-source" href={`/explore/?${new URLSearchParams({place:guide.placeId,stop:guide.stopId})}`}>查看本主题的图文讲解 →</Link>
+        <a className="im-source" href={guide.source.url} target="_blank" rel="noreferrer">景点资料 · {guide.source.title} ↗</a><p className="im-disclaimer">{reconstructionNotice ?? '背景为 AI 艺术化示意，非精确复原。'} 实拍资料另行标注，热点位置仅用于讲解。</p>
       </div>
       <button className="im-continue" onClick={() => openPoint(scene.points[(scene.points.indexOf(selected) + 1) % scene.points.length], lastHotspot.current)}>下一处 · {scene.points[(scene.points.indexOf(selected) + 1) % scene.points.length].title}<Glyph kind="arrow" /></button>
     </aside>}
-    <div className="im-credit">AI 艺术化场景 · {view === 0 ? '崖前远观' : '主尊近观'}</div>
+    <div className="im-credit">{reconstructionNotice ? 'AI 辅助复原示意（非考古复原）' : 'AI 艺术化场景'} · {guide.title} · <a href={withBasePath('/scenes/CREDITS.md')} target="_blank" rel="noreferrer">素材说明 ↗</a></div>
     <span className="im-sr" role="status" aria-live="polite">{status}</span>
   </main>;
 }

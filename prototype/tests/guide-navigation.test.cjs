@@ -19,9 +19,15 @@ test('all twelve topics have distinct destinations and retain the chosen topic',
   assert.equal(new Set(destinations).size, 12);
 });
 
-test('only Fengxian links to its immersive scene', () => {
+test('each area has exactly one distinct immersive destination', () => {
   const immersive = places.flatMap(p => p.stops.filter(s => guideMode(p.id,s.id) === 'immersive').map(s => `${p.id}/${s.id}`));
-  assert.deepEqual(immersive, ['longmen/fengxian']);
+  assert.deepEqual(immersive, ['longmen/fengxian','museum/murals','temple/exchange','mountain/summit']);
+  for (const [place,stop] of [['museum','murals'],['temple','exchange'],['mountain','summit']]) {
+    const url = new URL(guideHref(place,stop),'http://localhost');
+    assert.equal(url.pathname, '/immersive/');
+    assert.equal(url.searchParams.get('place'),place);
+    assert.equal(url.searchParams.get('stop'),stop);
+  }
   assert.equal(guideHref('longmen','fengxian'), '/immersive/');
 });
 
@@ -36,4 +42,8 @@ test('topic identifiers cannot introduce extra URL parameters', () => {
   assert.equal(url.searchParams.get('place'), 'example&area=other');
   assert.equal(url.searchParams.get('stop'), 'story?next=/');
   assert.equal(url.searchParams.size, 2);
+});
+
+test('prototype and inherited keys cannot resolve to an immersive guide', () => {
+  for (const key of ['__proto__','constructor','toString']) assert.equal(guideMode(key,'summit'),'reading');
 });
