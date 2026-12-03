@@ -47,7 +47,7 @@ export default function HomeGallery() {
     <header className="overview-header">
       <Link href="/" className="overview-brand" aria-label="iLuoyang 首页"><span>洛</span><div>iLuoyang<small>洛阳文化漫游</small></div></Link>
       <span className="overview-header-line">一城山水 · 四段时光</span>
-      <div className="overview-header-actions"><Link className="overview-reading-link" href="/explore/">图文导览 <Arrow diagonal /></Link><SiteNavigation currentPlace={active ?? undefined} /></div>
+      <div className="overview-header-actions"><SiteNavigation currentPlace={active ?? undefined} /></div>
     </header>
 
     <section className="overview-intro">

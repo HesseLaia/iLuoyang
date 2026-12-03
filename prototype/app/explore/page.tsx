@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Landscape from '../../components/PlaceArtwork';
 import SiteNavigation from '../../components/SiteNavigation';
 import UrlStateSync from '../../components/UrlStateSync';
+import { withBasePath } from '../../lib/site-path';
 
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { demoReply, places, type Place, type Stop } from '../../lib/content';
@@ -33,10 +34,7 @@ type Route = { placeId?: string; stopId?: string };
 export default function Home() {
   const [routeReady, setRouteReady] = useState(false);
   const [route, setRoute] = useState<Route>({});
-  const [filter, setFilter] = useState('全部');
-  const [search, setSearch] = useState('');
   const [saved, setSaved] = useState<string[]>([]);
-  const [savedOnly, setSavedOnly] = useState(false);
   const [chat, setChat] = useState(false);
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState('');
@@ -57,7 +55,8 @@ export default function Home() {
 
   const syncUrl = useCallback((q: URLSearchParams) => {
     const p = places.find(x => x.id === q.get('place'));
-    const s = p?.stops.find(x => x.id === q.get('stop'));
+    if (!p) { setRouteReady(false); window.location.replace(withBasePath('/')); return; }
+    const s = p.stops.find(x => x.id === q.get('stop'));
     setRoute({ placeId: p?.id, stopId: s?.id });
     setRouteReady(true);
   }, []);
@@ -104,6 +103,7 @@ export default function Home() {
 
   function navigate(p?: string, s?: string) {
     stopSpeech(); setChat(false); setDialog(null);
+    if (!p) { window.location.assign(withBasePath('/')); return; }
     const q = new URLSearchParams(); if (p) q.set('place', p); if (s) q.set('stop', s);
     window.history.pushState({}, '', q.size ? `?${q}` : window.location.pathname);
     setRoute({ placeId: p, stopId: s }); window.scrollTo({ top: 0, behavior: 'instant' });
@@ -132,7 +132,6 @@ export default function Home() {
     answerTimer.current = setTimeout(() => { setMessages(m => [...m, { role: 'assistant', text: demoReply(trimmed, place, stop), source: true }]); setBusy(false); }, 650);
   }
 
-  const filtered = places.filter(p => (!savedOnly || saved.includes(p.id)) && (filter === '全部' || (filter === '山水自然' ? p.id === 'mountain' : p.id !== 'mountain')) && `${p.title}${p.tag}${p.english}`.toLowerCase().includes(search.trim().toLowerCase()));
   const mapUrl = place ? `https://uri.amap.com/search?keyword=${encodeURIComponent(place.title)}&city=洛阳&view=map` : '#';
 
   if (!routeReady) return <main className="page-width" style={{ minHeight: '100svh', display: 'grid', placeItems: 'center' }} role="status">正在展开这段风景…</main>;
@@ -141,29 +140,12 @@ export default function Home() {
     <Suspense fallback={null}><UrlStateSync onChange={syncUrl} /></Suspense>
     <header className="header guide-header">
       <Link className="brand" href="/" aria-label="iLuoyang 首页"><span className="seal">洛</span><span>iLuoyang<small>洛阳文化漫游</small></span></Link>
-      <nav aria-label="主导航"><button className={!place && !savedOnly ? 'active' : ''} onClick={() => { navigate(); setSavedOnly(false); }}>探索洛阳</button><button className={savedOnly && !place ? 'active' : ''} onClick={() => { navigate(); setSavedOnly(true); }}>我的收藏{saved.length > 0 && <sup>{saved.length}</sup>}</button><button onClick={() => setDialog('about')}>关于漫游</button></nav>
+      <nav aria-label="主导航"><Link href="/">探索洛阳</Link><button onClick={() => setDialog('about')}>关于漫游</button></nav>
       <SiteNavigation currentPlace={place?.id} currentStop={stop?.id} onOpen={stopSpeech} />
     </header>
 
     <main id="main">
-      {!place && !savedOnly && <div className="page-width" style={{ paddingTop: 18 }}><Link className="secondary" href="/immersive/">走进奉先寺 · 沉浸漫游 <Icon name="arrow" size={17} /></Link></div>}
-      {!place ? <>
-        {!savedOnly && <section className="hero">
-          <div className="hero-copy"><div className="eyebrow"><span />一城山水 · 千年回响</div><h1>在洛阳，<br />读懂<span className="accent">千年。</span></h1><p>让风景不止于看见。<br />跟随一段讲解，走近一座城的记忆。</p><button className="primary" onClick={() => document.getElementById('destinations')?.scrollIntoView({ behavior: 'smooth' })}>开启文化漫游 <Icon name="arrow" /></button><div className="hero-foot"><span>01 — 04</span><i />四处风景，四种走近历史的方式</div></div>
-          <div className="hero-art"><Landscape kind="longmen" large /><div className="vertical-poem">伊水流千载<br />石上见春秋</div><div className="art-caption"><span>龙门 · 伊阙</span><small>景观示意插画</small></div><span className="floating-seal">漫<br />游</span></div>
-        </section>}
-
-        <section className="destinations page-width" id="destinations">
-          <div className="section-heading"><div><div className="eyebrow">{savedOnly ? 'YOUR COLLECTION' : 'EXPLORE LUOYANG'}</div><h2>{savedOnly ? '把喜欢的风景，留在这里' : '择一处，慢慢看。'}</h2></div><p>{savedOnly ? '收藏保存在当前浏览器中' : '从石刻、寺院到山水，选择你的第一站'}</p></div>
-          <div className="filter-bar"><div className="filters">{['全部', '历史人文', '山水自然'].map(f => <button key={f} aria-pressed={filter === f} className={filter === f ? 'selected' : ''} onClick={() => setFilter(f)}>{f}</button>)}</div><label className="search"><Icon name="search" size={18} /><input value={search} onChange={e => setSearch(e.target.value)} placeholder="寻找一处风景" aria-label="搜索景点" /></label></div>
-          <div className="place-grid">{filtered.map(p => <article className="place-card" key={p.id}>
-            <div className="card-art"><button className="art-link" onClick={() => navigate(p.id)} aria-label={`探索${p.title}`}><Landscape kind={p.id} /></button><span className="tag">{p.tag}</span><button className={`save-button ${saved.includes(p.id) ? 'is-saved' : ''}`} aria-label={`${saved.includes(p.id) ? '取消收藏' : '收藏'}${p.title}`} aria-pressed={saved.includes(p.id)} onClick={() => toggleSave(p.id)}><Icon name={saved.includes(p.id) ? 'check' : 'bookmark'} size={18} /></button><small className="illustration-label">景观示意</small></div>
-            <button className="card-description" onClick={() => navigate(p.id)}><div className="card-number">0{places.indexOf(p) + 1}<span>{p.english}</span></div><h3>{p.title}<Icon name="arrow" /></h3><p>{p.intro.split('。')[0]}。</p><div className="card-meta"><span>{p.era}</span><span>{p.stops.length} 个演示讲解点</span></div></button>
-          </article>)}</div>
-          {!filtered.length && <div className="empty"><Icon name="bookmark" size={30} /><h3>{savedOnly && !saved.length ? '还没有收藏的风景' : '暂时没有找到这处风景'}</h3><p>{savedOnly && !saved.length ? '点击景点卡片右上角的书签，就能把它留在这里。' : '试试其他关键词，或重新查看全部景点。'}</p><button className="secondary" onClick={() => { setSavedOnly(false); setFilter('全部'); setSearch(''); }}>浏览全部景点 <Icon name="arrow" size={17} /></button></div>}
-        </section>
-        {!savedOnly && <section className="how page-width"><div className="how-heading"><span className="seal outline">游</span><h2>看见之后，<br />多懂一点。</h2></div>{[{n:'01', title:'选一处风景', text:'从四个景点出发，找到你感兴趣的文化主题。'}, {n:'02', title:'听一段故事', text:'看图、读文，或让讲解陪你慢慢欣赏。'}, {n:'03', title:'再问一个问题', text:'体验导游问答面板，让好奇心继续往前走。'}].map(x => <div className="how-step" key={x.n}><span>{x.n}</span><h3>{x.title}</h3><p>{x.text}</p></div>)}</section>}
-      </> : <div className="page-width detail-page">
+      {place && <div className="page-width detail-page">
         <div className="breadcrumbs"><button onClick={() => navigate()}>探索洛阳</button><span>/</span>{stop ? <><button onClick={() => navigate(place.id)}>{place.title}</button><span>/</span><span>{stop.title}</span></> : <span>{place.title}</span>}</div>
         {!stop ? <>
           <section className="place-hero"><div className="place-hero-art"><Landscape kind={place.id} large /><span className="image-note">景观示意插画 · 非现场照片</span></div><div className="place-intro"><div className="eyebrow">{place.english}</div><div className="intro-title"><h1>{place.title}</h1><button className={`round-button ${saved.includes(place.id) ? 'is-saved' : ''}`} onClick={() => toggleSave(place.id)} aria-label={saved.includes(place.id) ? '取消收藏' : '收藏景点'} aria-pressed={saved.includes(place.id)}><Icon name={saved.includes(place.id) ? 'check' : 'bookmark'} /></button></div><span className="inline-tag">{place.tag} / {place.era}</span><p>{place.intro}</p><div className="intro-facts"><span><Icon name="map" size={17} />{place.region}</span><span><Icon name="book" size={17} />{place.stops.length} 个讲解点</span></div><button className="primary" onClick={() => navigate(place.id, place.stops[0].id)}>开始听讲解 <Icon name="arrow" /></button><small className="subtle">以下为内容结构演示，非正式推荐游览路线。</small></div></section>
