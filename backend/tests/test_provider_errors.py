@@ -7,6 +7,25 @@ from backend.providers import ServiceError, post_service, upstream_error_summary
 
 
 class ProviderErrorTests(unittest.TestCase):
+    def test_official_overseas_endpoint_is_supported(self):
+        config = {'EMBEDDING_BASE_URL': 'https://api-st.siliconflow.cn/v1',
+                  'EMBEDDING_API_KEY': 'private-key'}
+        with patch('backend.providers.read_config', return_value=config), \
+                patch('backend.providers.httpx.post', return_value=httpx.Response(200, json={'data': []})) as send:
+            self.assertEqual(post_service('embedding', '/embeddings', {}), {'data': []})
+        self.assertEqual(send.call_args.args[0], 'https://api-st.siliconflow.cn/v1/embeddings')
+
+    def test_unlisted_endpoint_never_receives_credentials(self):
+        for base in ('https://api-st.siliconflow.cn.example.com/v1',
+                     'http://api-st.siliconflow.cn/v1'):
+            with self.subTest(base=base), \
+                    patch('backend.providers.read_config', return_value={
+                        'EMBEDDING_BASE_URL': base, 'EMBEDDING_API_KEY': 'private-key'}), \
+                    patch('backend.providers.httpx.post') as send:
+                with self.assertRaisesRegex(ServiceError, 'embedding_configuration_error'):
+                    post_service('embedding', '/embeddings', {})
+                send.assert_not_called()
+
     def test_structured_error_redacts_credentials(self):
         response = httpx.Response(403, json={'error': {
             'code': 'denied', 'message': 'Denied token private-key and Bearer other-token sk-test-secret'}})

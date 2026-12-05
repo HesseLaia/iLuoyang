@@ -42,8 +42,11 @@ def post_service(kind, path, payload):
     key = config.get(prefix + '_API_KEY')
     if kind == 'chat':
         key = key or config.get('DEEPSEEK_API_KEY')
-    expected = 'api.siliconflow.cn' if kind == 'embedding' else 'api.deepseek.com'
-    if urlparse(base).hostname != expected or not base.startswith('https://') or not key:
+    # Both embedding endpoints are published by SiliconFlow. Select explicitly
+    # through configuration; never switch models or paid tiers automatically.
+    expected = ({'api.siliconflow.cn', 'api-st.siliconflow.cn'} if kind == 'embedding'
+                else {'api.deepseek.com'})
+    if urlparse(base).hostname not in expected or not base.startswith('https://') or not key:
         raise ServiceError(kind + '_configuration_error')
     try:
         timeout = min(max(float(config.get('REQUEST_TIMEOUT_SECONDS', '30')), 1), 60)
