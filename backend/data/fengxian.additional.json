@@ -1,0 +1,508 @@
+{
+  "corpusVersion": "fengxian-2026-12-05-v4",
+  "sources": [
+    {
+      "sourceId": "paris-cultural-center",
+      "title": "龙门石窟 — 巴黎中国文化中心",
+      "url": "https://www.ccc-paris.org/zh/发现中国/龙门石窟/",
+      "publisher": "巴黎中国文化中心",
+      "language": "zh",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null,
+      "section": "主要景点／奉先寺",
+      "reviewStatus": "agent_checked_human_review_pending"
+    },
+    {
+      "sourceId": "yang-2019-protection",
+      "title": "龙门石窟历史保护痕迹的初步考察",
+      "url": "https://www.lmsk.org.cn/pdf/龙门石窟历史保护痕迹的初步考察-杨刚亮.pdf",
+      "publisher": "华夏考古／龙门石窟研究院托管",
+      "author": "杨刚亮",
+      "language": "zh",
+      "accessedAt": "2026-12-05",
+      "publishedAt": "2019",
+      "section": "2019(5), pp.93-101; sections 2.1.2 and 5.2.2",
+      "reviewStatus": "agent_checked_human_review_pending"
+    },
+    {
+      "sourceId": "longmen-protection-2025",
+      "title": "守护艺术宝库 赓续文明之光——2025石窟寺保护国际论坛侧记",
+      "url": "https://lmsk.cn/XsyjInfo_21.html",
+      "publisher": "龙门石窟官网，来源：国家文物局",
+      "language": "zh",
+      "accessedAt": "2026-12-05",
+      "publishedAt": "2025-08-26",
+      "section": "龙门预防性保护",
+      "reviewStatus": "agent_checked_human_review_pending"
+    },
+    {
+      "sourceId": "project-fengxian-boundary",
+      "title": "iLuoyang 场景配置与生成图声明",
+      "url": "https://github.com/HesseLaia/iLuoyang/blob/d2f2f9b/prototype/lib/immersive-guides.ts",
+      "publisher": "iLuoyang 项目组",
+      "sourceKind": "project_boundary",
+      "language": "zh",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null,
+      "section": "fengxianScenes／alt、look 字段",
+      "reviewStatus": "checked_against_local_code"
+    },
+    {
+      "sourceId": "fengxian-guo-2025",
+      "title": "从龙门奉先寺角度论卢舍那雕像非武则天模拟像",
+      "url": "https://ygx.sxu.edu.cn/portals/detail?id=34068&index=data_yg_wfqikan",
+      "publisher": "乾陵文化研究／山西大学云冈学知识库",
+      "publishedAt": "2025",
+      "language": "zh",
+      "accessedAt": "2026-12-05",
+      "section": "数据库摘要所引像龛记；非主代理全文复核",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "cctv-longmen-interpretation",
+      "title": "解读龙门",
+      "url": "https://news.cctv.com/lm/278/41/80941.html",
+      "publisher": "央视网",
+      "publishedAt": null,
+      "language": "zh",
+      "accessedAt": "2026-12-05",
+      "section": "奉先寺艺术赏析段落",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "gmw-fengxian-2024",
+      "title": "文物故事丨留存1300年的东方神秘微笑",
+      "url": "https://culture.neamco.com/2024-08/17/content_37506028.htm",
+      "publisher": "光明网",
+      "publishedAt": "2024-08-17",
+      "language": "zh",
+      "accessedAt": "2026-12-05",
+      "section": "记者王蕾、董大正图文，群像介绍段",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "fengxian-polychromy-2024",
+      "title": "龙门石窟菩萨造像的彩绘颜料考证",
+      "url": "https://www.thepaper.cn/newsDetail_forward_26509780",
+      "publisher": "澎湃新闻转载／朱佩、刘轶，龙门石窟研究院",
+      "publishedAt": "2024-03-01",
+      "language": "zh",
+      "accessedAt": "2026-12-05",
+      "section": "调查结果、无损检测及结论；已读正文",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    }
+  ],
+  "chunks": [
+    {
+      "chunkId": "fengxian-disciples-01",
+      "contentGroupId": "fengxian-disciples",
+      "sourceId": "paris-cultural-center",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "弟子",
+        "迦叶",
+        "阿难",
+        "disciples",
+        "Kashyapa",
+        "Ananda"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "奉先寺群像赏析",
+      "zh": "主佛两旁为弟子迦叶与阿难，分别呈现老者和年轻人的形象。",
+      "en": "The disciples Kashyapa and Ananda are represented as an older and a younger figure.",
+      "translation": {
+        "derivedFrom": "fengxian-disciples-01:zh",
+        "status": "project_translation_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-layout-01",
+      "contentGroupId": "fengxian-layout",
+      "sourceId": "longmen-official-overview",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "布局",
+        "马蹄形",
+        "三壁",
+        "layout",
+        "horseshoe"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "奉先寺段落",
+      "zh": "像龛平面近似马蹄形，造像分布于北、西、南三面崖壁。",
+      "en": "The niche is approximately horseshoe-shaped, with sculpture along its north, west and south walls.",
+      "translation": {
+        "derivedFrom": "fengxian-layout-01:zh",
+        "status": "project_translation_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-style-01",
+      "contentGroupId": "fengxian-style",
+      "sourceId": "paris-cultural-center",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "艺术",
+        "神情",
+        "面容",
+        "群像",
+        "style",
+        "expression",
+        "contrast"
+      ],
+      "kind": "source_interpretation",
+      "textType": "project_paraphrase",
+      "section": "奉先寺群像赏析",
+      "zh": "官网强调群像高低与刚柔的对比，并以庄重、慈和描述主尊。",
+      "en": "The official account contrasts the figures' scale and character, describing the main Buddha as dignified and compassionate.",
+      "translation": {
+        "derivedFrom": "fengxian-style-01:zh",
+        "status": "project_translation_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-completion-01",
+      "contentGroupId": "fengxian-completion",
+      "sourceId": "paris-cultural-center",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "建造",
+        "完成",
+        "675",
+        "672",
+        "武则天",
+        "捐资",
+        "completion",
+        "funding",
+        "Wu Zetian"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "奉先寺",
+      "zh": "文化中心介绍记载，武则天在672年资助两万贯，像龛工程在675年完成。这是造像工程的时间，不能据此认定今天所有寺院建筑都建于675年。",
+      "en": "The centre records Wu Zetian's donation of 20,000 strings of cash in 672 and completion of the sculptural project in 675. This does not date all temple buildings.",
+      "translation": {
+        "derivedFrom": "fengxian-completion-01:zh",
+        "status": "project_translation_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-name-01",
+      "contentGroupId": "fengxian-name",
+      "sourceId": "paris-cultural-center",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "名字",
+        "命名",
+        "大卢舍那像龛",
+        "光明遍照",
+        "name",
+        "meaning",
+        "Lushena"
+      ],
+      "kind": "source_interpretation",
+      "textType": "project_paraphrase",
+      "section": "奉先寺",
+      "zh": "文化中心解释，“奉先寺”的俗称与当时所属皇家寺院有关；题记称其为大卢舍那像龛，并将卢舍那释为光明遍照。",
+      "en": "The centre links the familiar name to its royal temple affiliation, gives the inscriptional name as the Great Lushena Buddha Niche, and explains Lushena as light shining everywhere.",
+      "translation": {
+        "derivedFrom": "fengxian-name-01:zh",
+        "status": "project_translation_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-drainage-01",
+      "contentGroupId": "fengxian-drainage",
+      "sourceId": "yang-2019-protection",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "排水",
+        "雨水",
+        "保护",
+        "水沟",
+        "drainage",
+        "rain",
+        "water"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "2.1.2 排水沟；期刊94页",
+      "zh": "杨刚亮的研究记录了奉先寺顶部随山势设置的人字形排水沟，作用包括排走降雨和拦截坡面落石。",
+      "en": "Yang records a drainage channel above Fengxian that follows the slope, diverting rainwater and intercepting falling stones.",
+      "translation": {
+        "derivedFrom": "fengxian-drainage-01:zh",
+        "status": "project_translation_human_review_pending"
+      },
+      "scopeNote": "Project limitation: a feature in our generated scene cannot be identified as an actual drainage facility using this paper."
+    },
+    {
+      "chunkId": "fengxian-beamholes-01",
+      "contentGroupId": "fengxian-beamholes",
+      "sourceId": "yang-2019-protection",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "梁孔",
+        "孔洞",
+        "木构",
+        "宋代",
+        "保护房",
+        "beam holes",
+        "wooden",
+        "shelter",
+        "人为",
+        "破坏",
+        "损伤",
+        "改建",
+        "human damage",
+        "alteration"
+      ],
+      "kind": "source_interpretation",
+      "textType": "project_paraphrase",
+      "section": "5.2.2; journal p.100",
+      "zh": "论文将奉先寺部分梁孔联系到宋代为遮护造像修建的木构房屋，并讨论其对原有雕刻的损伤。",
+      "en": "The paper links some beam holes at Fengxian to Song-period wooden shelters and discusses damage to earlier carving.",
+      "translation": {
+        "derivedFrom": "fengxian-beamholes-01:zh",
+        "status": "project_translation_human_review_pending"
+      },
+      "scopeNote": "Project limitation: this selected evidence does not identify the cause of every hole. Do not attribute this scope restriction to the paper as a quotation."
+    },
+    {
+      "chunkId": "longmen-prevention-01",
+      "contentGroupId": "longmen-prevention",
+      "sourceId": "longmen-protection-2025",
+      "areaId": "longmen",
+      "locationId": null,
+      "topics": [
+        "保护",
+        "监测",
+        "日常维护",
+        "预防",
+        "conservation",
+        "monitoring",
+        "maintenance"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "龙门石窟预防性保护体系",
+      "zh": "2025年官方报道介绍，龙门的保护工作兼顾抢救与预防，通过环境改善、监测预警和日常维护降低病害风险。这是景区层面的保护介绍，不是实时施工公告。",
+      "en": "The 2025 account describes Longmen's combination of emergency and preventive conservation, including environmental improvement, monitoring and routine maintenance. It is not a live construction notice.",
+      "translation": {
+        "derivedFrom": "longmen-prevention-01:zh",
+        "status": "project_translation_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-image-boundary-01",
+      "contentGroupId": "fengxian-image-boundary",
+      "sourceId": "project-fengxian-boundary",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "AI",
+        "生成图",
+        "复原",
+        "衣纹",
+        "残损",
+        "脸",
+        "image",
+        "reconstruction",
+        "crack",
+        "robe"
+      ],
+      "kind": "project_boundary",
+      "textType": "project_note",
+      "section": "奉先寺远观、近观场景声明",
+      "zh": "本项目奉先寺远近场景为AI艺术化图像，面容、衣纹、残损和空间关系可能变化。画面适合引导观察，不能证明文物原貌、某处残损成因或用户现场方位。",
+      "en": "The project's Fengxian scenes are AI-generated interpretations. Faces, robes, damage and spatial relationships may differ from the monument. They cannot establish original appearance, causes of damage or a visitor's position.",
+      "translation": {
+        "derivedFrom": "fengxian-image-boundary-01:zh",
+        "status": "project_translation_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-commission-01",
+      "contentGroupId": "fengxian-commission",
+      "sourceId": "fengxian-guo-2025",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "建造",
+        "营建",
+        "皇帝",
+        "发起",
+        "唐高宗",
+        "武则天",
+        "资金",
+        "commission",
+        "built",
+        "emperor",
+        "funding"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "皇家营建与寺院时间线",
+      "zh": "研究所引像龛记将大卢舍那像龛记为唐高宗所建，武氏于672年资助两万贯，造像于675年完工；679年才奉敕在大像南设大奉先寺，680年高宗题额。皇家营建、皇后赞助与寺院设立是不同环节，不能把赞助说成武氏亲自雕刻，也不能据此确定具体工匠、工具、脚手架或逐步施工方法。",
+      "en": "The inscription cited in the study credits Emperor Gaozong with the niche, records Wu’s donation in 672 and completion in 675. The temple south of the image was established in 679; Gaozong supplied its name plaque in 680. Commission, patronage and temple establishment are distinct. This evidence does not document individual artisans, tools, scaffolding or a step-by-step construction process.",
+      "translation": {
+        "derivedFrom": "fengxian-commission-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-niche-explained-01",
+      "contentGroupId": "fengxian-niche-explained",
+      "sourceId": "paris-cultural-center",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "大卢舍那像龛",
+        "是什么",
+        "像龛",
+        "名称",
+        "奉先寺",
+        "niche",
+        "meaning",
+        "definition"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "大卢舍那像龛与奉先寺的关系",
+      "zh": "“大卢舍那像龛”指奉先寺以卢舍那佛为中心的摩崖造像整体，不只是中央一尊佛。这里的像龛可理解为崖壁上容纳佛教造像的空间，九尊大像组成一组。中央主尊高17.14米，配有弟子、菩萨、天王与力士。“奉先寺”是这组造像因所属皇家寺院而形成的常用称呼；题记用“大卢舍那像龛”称它。",
+      "en": "The Great Lushena Buddha Niche refers to the cliff-carved ensemble commonly called Fengxian, rather than only the central Buddha. Here, niche means the rock setting housing the sculptures. Nine major figures form the group: the 17.14-metre main Buddha with disciples, bodhisattvas, heavenly kings and guardian warriors. The familiar name Fengxian comes from its royal temple affiliation; the inscription uses the niche name.",
+      "translation": {
+        "derivedFrom": "fengxian-niche-explained-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-viewing-01",
+      "contentGroupId": "fengxian-viewing",
+      "sourceId": "cctv-longmen-interpretation",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "奉先寺",
+        "展开",
+        "讲解",
+        "介绍",
+        "看点",
+        "整体",
+        "艺术",
+        "欣赏",
+        "guide",
+        "overview",
+        "look",
+        "appreciate"
+      ],
+      "kind": "source_interpretation",
+      "textType": "project_paraphrase",
+      "section": "群像的主次与观看线索",
+      "zh": "央视赏析将奉先寺视为整体群雕：主尊最高，两侧配像高低变化，形成主次和节奏；主尊安定柔和，配像各有性格。导览可先看群像整体，再看面容和姿态的对比，理解中央主尊如何被衬托。这个顺序是项目据赏析设计的观察建议，不是官方规定路线；亲切或震撼属于可讨论的审美感受，不要求人人感受相同，也不据生成图定位实物。",
+      "en": "CCTV’s interpretation highlights the tallest central figure and changing heights of the attendants, giving the ensemble hierarchy and rhythm. The calm main Buddha contrasts with the distinct characters of the surrounding figures. A project guide can invite viewers to consider the whole group, then compare faces and poses. This is an interpretive suggestion, not an official route or a guaranteed emotional response, and does not locate real sculpture in generated imagery.",
+      "translation": {
+        "derivedFrom": "fengxian-viewing-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-characters-01",
+      "contentGroupId": "fengxian-characters",
+      "sourceId": "gmw-fengxian-2024",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "人物",
+        "旁边",
+        "迦叶",
+        "阿难",
+        "菩萨",
+        "天王",
+        "力士",
+        "区别",
+        "看什么",
+        "characters",
+        "disciples",
+        "contrast"
+      ],
+      "kind": "source_interpretation",
+      "textType": "project_paraphrase",
+      "section": "弟子与护法的对比欣赏",
+      "zh": "光明网记者用人物气质串起群像：迦叶呈老成持重的长者形象，阿难年轻温顺，菩萨华贵，天王与力士表现力量感。不懂佛教也可以先比较安静与有力的姿态、年长与年轻的面容，再认识人物名称。它们共同构成有不同情态的群体，而不是九尊相同的佛；这些是艺术观察描述，不据此编造每位人物的故事或完整教义。",
+      "en": "The reporters describe an older, composed Kashyapa, a young and gentle Ananda, richly adorned bodhisattvas and powerful heavenly kings and guardian warriors. Viewers unfamiliar with Buddhism can compare calm and forceful poses and older and younger faces before learning the names. These form a varied ensemble, rather than nine identical Buddhas. Such artistic descriptions do not establish individual biographies or a full doctrinal explanation.",
+      "translation": {
+        "derivedFrom": "fengxian-characters-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-colour-eyes-01",
+      "contentGroupId": "fengxian-colour-eyes",
+      "sourceId": "fengxian-polychromy-2024",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "颜色",
+        "彩绘",
+        "灰色",
+        "以前",
+        "琉璃",
+        "眼睛",
+        "保护",
+        "研究",
+        "colour",
+        "color",
+        "glass",
+        "eyes",
+        "paint"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "普贤菩萨琉璃眼珠与彩绘证据",
+      "zh": "保护调查在普贤菩萨发现琉璃眼珠和头部彩绘残留，无损检测识别人造含铅琉璃及铅白、铁红等颜料。因此今天的石色不能代表全部历史外观，但残留不足以复原整组造像的准确配色。证据针对普贤菩萨，不能说所有佛像都保留琉璃眼珠；论文对大佛可能曾有类似眼部结构的说法是推断。保护也提供近距离调查和认识古代材料工艺的机会。",
+      "en": "Conservation investigation identified glass eyes and surviving head pigments on the Samantabhadra bodhisattva. Non-destructive analysis found artificial lead glass and pigments including lead white and iron red. Present stone colour does not represent the entire historical appearance; surviving traces do not establish the exact colours of the whole ensemble. The evidence concerns this bodhisattva, not glass surviving in every statue. Similar original eye construction for the main Buddha remains an inference.",
+      "translation": {
+        "derivedFrom": "fengxian-colour-eyes-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "fengxian-weathering-01",
+      "contentGroupId": "fengxian-weathering",
+      "sourceId": "fengxian-polychromy-2024",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": [
+        "自然",
+        "风化",
+        "磨损",
+        "破坏",
+        "残损",
+        "水害",
+        "脱落",
+        "weathering",
+        "damage",
+        "erosion",
+        "natural"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "调查结果；检测结果与分析，3、5、6号测点与颜料风化讨论",
+      "zh": "奉先寺普贤菩萨的调查记录了风化、裂隙和水痕；检测分析讨论了水害与风化对表面材料保存的影响。长期暴露在自然环境中，彩绘颜料会变色、风化脱落。这是自然因素影响文物的具体例子，不表示所有残缺都由自然因素造成。",
+      "en": "Investigation of the Samantabhadra bodhisattva at Fengxian records weathering, cracks and water marks. Analysis discusses water damage and weathering in the survival of surface materials. Long exposure can alter pigment colours and lead to flaking. This documents natural deterioration, rather than establishing the cause of every missing part.",
+      "translation": {
+        "derivedFrom": "fengxian-weathering-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "corpusVersion": "fengxian-seed-2026-12-05-v1",
+  "stage": "initial_project_notes_not_full_coverage",
+  "sources": [
+    {
+      "sourceId": "longmen-official-overview",
+      "title": "关于龙门 — 龙门石窟",
+      "url": "https://www.lmsk.cn/Gywm_id_5.html",
+      "publisher": "龙门石窟官网",
+      "language": "zh",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null,
+      "section": "奉先寺段落",
+      "reviewStatus": "agent_checked_against_web_source_human_review_pending"
+    }
+  ],
+  "chunks": [
+    {
+      "chunkId": "fengxian-period-01",
+      "contentGroupId": "fengxian-period",
+      "sourceId": "longmen-official-overview",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": ["年代", "朝代", "建造", "唐代", "history", "period", "built", "dynasty"],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "zh": "奉先寺造像群营建于唐高宗时期，是龙门石窟规模最大的摩崖像龛。",
+      "en": "The Fengxian sculptural ensemble was created during Emperor Gaozong's reign in the Tang dynasty. It is the largest cliff-carved niche at Longmen.",
+      "translation": {"derivedFrom": "fengxian-period-01:zh", "status": "project_translation_human_review_pending"}
+    },
+    {
+      "chunkId": "fengxian-buddha-01",
+      "contentGroupId": "fengxian-buddha",
+      "sourceId": "longmen-official-overview",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": ["主尊", "卢舍那", "高度", "buddha", "height", "tall", "central"],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "zh": "奉先寺的主尊为卢舍那佛。官网记载其通高17.14米。",
+      "en": "Lushena Buddha is the central figure at Fengxian. The official site gives its total height as 17.14 metres.",
+      "translation": {"derivedFrom": "fengxian-buddha-01:zh", "status": "project_translation_human_review_pending"}
+    },
+    {
+      "chunkId": "fengxian-ensemble-01",
+      "contentGroupId": "fengxian-ensemble",
+      "sourceId": "longmen-official-overview",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "topics": ["群像", "组成", "九尊", "ensemble", "figures", "statues", "composition"],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "zh": "像龛的九尊大像包括一佛、二弟子、二菩萨、二天王和二力士。",
+      "en": "The nine major figures comprise one Buddha, two disciples, two bodhisattvas, two heavenly kings and two guardian warriors.",
+      "translation": {"derivedFrom": "fengxian-ensemble-01:zh", "status": "project_translation_human_review_pending"}
+    }
+  ],
+  "terminology": [
+    {"canonical": "奉先寺", "aliases": ["Fengxian", "Fengxian Temple"]},
+    {"canonical": "卢舍那", "aliases": ["Lushena", "Vairocana", "卢舍那佛", "卢舍那大佛"], "note": "检索别名；英文显示名称仍需统一，不据此等同不同宗派的全部佛身概念。"},
+    {"canonical": "菩萨", "aliases": ["bodhisattva", "bodhisattvas"]}
+  ]
+}

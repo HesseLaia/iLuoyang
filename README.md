@@ -8,6 +8,8 @@ CSS5120 小组课程项目，使用 Next.js、React 和 TypeScript 实现文化�
 
 | 位置 | 内容 | 上传 GitHub |
 | --- | --- | --- |
+| `backend/` | 独立 FastAPI RAG 后端、语料与测试 | 是；密钥和生成文件除外 |
+| `extensions/` | 资料研究代理规范与记录 | 是 |
 | `prototype/` | 网站源码、测试、实际使用的场景图片 | 是；依赖和构建缓存除外 |
 | `docs/` | Proposal、PRD、课程要求和素材调研 | 是 |
 | `.github/workflows/` | GitHub Pages 自动部署 | 是 |
@@ -29,6 +31,14 @@ npm run dev
 ```
 
 已安装过依赖时只需运行 `npm run dev`。打开终端给出的地址。
+
+## RAG 后端与前后端分工
+
+正式前端源码及其静态资源已集中在 `prototype/`，后端独立放在 `backend/`，无需移动前端目录。`docs/` 保留共同的产品、研究与整合说明；研究代理记录位于 `extensions/cultural-researcher/`。
+
+RAG 已支持四景区12地点的讲解与自由问答，提供独立聊天验证页；主站前端仍待接入后端。后端配置、运行与索引构建见 [backend/README.md](backend/README.md)，接口对接见 [RAG_BACKEND_INTEGRATION.md](docs/RAG_BACKEND_INTEGRATION.md)。`backend/static/` 只是后端验证页面，不是另一套正式前端。
+
+GitHub Pages 工作流继续只构建 `prototype/`。Python 后端需要另行部署；推送代码不表示后端已经上线。`.env`、虚拟环境、本地索引及原始日志不上传。
 
 ## 项目资料
 

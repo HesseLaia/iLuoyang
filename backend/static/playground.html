@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>洛阳文化漫游 · 讲解与问答体验</title>
+<style>
+:root{color-scheme:light;--paper:#f6f3ec;--ink:#253d35;--muted:#737970;--line:#dcded4;--green:#345b47}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Microsoft YaHei",sans-serif}button,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:wait;opacity:.55}a{color:var(--green)}:focus-visible{outline:3px solid #a77a3f;outline-offset:3px}.shell{max-width:1050px;margin:auto;padding:35px 36px 70px}header{display:flex;justify-content:space-between;gap:20px;align-items:center;padding-bottom:24px;border-bottom:1px solid var(--line)}.brand{font:24px Georgia,serif;letter-spacing:1px}.muted{color:var(--muted)}.small{font-size:13px}.intro{margin:60px 0 35px;max-width:680px}h1{font-family:Georgia,"Songti SC",SimSun,serif;font-size:36px;font-weight:500;line-height:1.45;margin:0 0 18px}.grid{display:grid;grid-template-columns:1.2fr 1fr;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fffdf8}.scene{padding:36px;background:#e9ede2;min-height:340px;display:flex;flex-direction:column;align-items:flex-start}.scene h2{font:32px/1.4 Georgia,SimSun,serif;margin:20px 0 12px}.scene p{margin:0 0 30px;max-width:30em}.label{font-size:12px;letter-spacing:2px;color:#718373}.primary{background:var(--green);color:white;border:0;border-radius:9px;padding:12px 22px}.scene .primary{margin-top:auto}.settings{padding:32px}.settings label{display:block;margin-bottom:7px;font-size:14px}.settings select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);margin-bottom:20px}.coverage{border-top:1px solid var(--line);padding-top:20px;margin-top:8px;font-size:14px}.hint{margin-top:25px;font-size:14px;color:var(--muted)}dialog{width:min(740px,calc(100% - 28px));max-height:90dvh;padding:0;border:1px solid var(--line);border-radius:18px;background:#fffdf9;color:var(--ink);box-shadow:0 24px 90px #172b2b30}dialog::backdrop{background:#152b275e;backdrop-filter:blur(3px)}.chat{display:flex;flex-direction:column;height:min(750px,86dvh)}.chat-head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:18px 24px}.chat-head h2{font-size:20px;margin:0}.icon{border:0;background:transparent;font-size:25px;color:var(--muted);padding:0 7px}.scope{padding:10px 24px;background:#f1f4ed;font-size:13px;color:#546a5b}.messages{flex:1;min-height:100px;overflow-y:auto;padding:24px;scroll-behavior:smooth}.message{margin:0 0 23px}.who{font-size:12px;margin-bottom:7px;color:var(--muted)}.body{white-space:pre-wrap;overflow-wrap:anywhere}.user{margin-left:auto;max-width:86%;background:#e9efea;padding:12px 17px;border-radius:13px 13px 3px 13px}.assistant{padding-right:12px}.status{font-size:12px;color:#8b693b;margin-top:8px}.sources{margin-top:11px;font-size:13px;color:var(--muted)}.sources summary{cursor:pointer}.sources ol{padding-left:22px;margin:8px 0}.sources a{text-decoration-thickness:1px;text-underline-offset:3px}.cite{font-size:11px;vertical-align:super;text-decoration:none;margin:0 2px}.error .body{color:#8c4939}.retry{padding:4px 12px;font-size:13px;margin-top:9px;background:white;border:1px solid var(--line);border-radius:6px}.composer{border-top:1px solid var(--line);padding:16px 24px 18px}.compose-row{display:flex;align-items:flex-end;gap:10px}textarea{resize:vertical;min-height:56px;max-height:140px;width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--ink);background:white;line-height:1.5}.compose-row button{flex:none;padding:12px 18px}.compose-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:9px;font-size:12px;color:var(--muted)}.text-button{border:0;background:transparent;color:#657466;font-size:12px;text-decoration:underline;text-underline-offset:3px;padding:0}.pending .body{color:var(--muted)}@media(max-width:650px){.shell{padding:23px 18px 40px}header{align-items:flex-start}.brand{font-size:21px}header .small{max-width:110px;text-align:right}.intro{margin:34px 0 25px}h1{font-size:29px}.grid{grid-template-columns:1fr}.scene,.settings{padding:25px}.scene{min-height:275px}.chat-head,.composer{padding:14px 16px}.messages{padding:19px 16px}.scope{padding:9px 16px}.compose-foot{align-items:flex-start}.compose-foot span{max-width:74%}dialog{width:calc(100% - 16px);max-height:94dvh}.chat{height:89dvh}}@media(prefers-reduced-motion:reduce){.messages{scroll-behavior:auto}dialog::backdrop{backdrop-filter:none}}
+</style>
+</head>
+<body>
+<main class="shell">
+ <header><div class="brand">iLuoyang <span class="small muted">洛阳文化漫游</span></div><span class="small muted">讲解与问答体验页</span></header>
+ <section class="intro"><h1>从眼前的风景，<br>问到你感兴趣的地方。</h1><p class="muted">选择一个页面，打开 AI 导览。先听一段这里的介绍，再自由提问，也可以换个话题。</p></section>
+ <div class="grid">
+  <section class="scene"><span class="label" id="areaName">龙门石窟</span><h2 id="sceneTitle">奉先寺</h2><p id="sceneLine">走近崖壁上的造像，了解它们的历史与保护。</p><button class="primary" id="openGuide">打开 AI 导览 ↗</button></section>
+  <section class="settings"><label for="page">模拟当前所在页面</label><select id="page"><option value="longmen">龙门石窟 · 奉先寺</option><option value="museum">古墓博物馆 · 宋四郎墓壁画</option><option value="temple">白马寺 · 国际佛殿区</option><option value="mountain">老君山 · 金顶道观群</option></select><label for="narrationLanguage">开场讲解语言</label><select id="narrationLanguage"><option value="zh">中文</option><option value="en">English</option></select><div class="coverage">已整理四个景区的首批历史与导览资料，可切换页面，也可以在对话中跨景区提问。<br><span class="muted small">后续回答跟随你提问的语言，不受这里的讲解语言限制。</span></div></section>
+ </div>
+ <p class="hint">这是独立体验页，用来检查讲解、追问和资料来源。正式网页的地图与场景由前端同学继续制作。</p>
+</main>
+<dialog id="guide" aria-labelledby="guideTitle">
+ <div class="chat">
+  <div class="chat-head"><div><h2 id="guideTitle">AI 导览</h2><div class="small muted" id="currentPage">从奉先寺开始</div></div><button class="icon" id="closeGuide" aria-label="关闭导览">×</button></div>
+  <div class="scope">可以聊当前页面，也可以问其他景点；回答会附上实际使用的资料来源。</div>
+  <div class="messages" id="messages" role="log" aria-label="对话记录" aria-live="polite" aria-relevant="additions text"></div>
+  <form class="composer" id="form"><div class="compose-row"><textarea id="question" aria-label="你的问题" maxlength="1000" rows="2" placeholder="想了解什么？中文或英文都可以。"></textarea><button class="primary" id="send" type="submit">发送</button></div><div class="compose-foot"><span>按 Enter 发送，Shift + Enter 换行。资料不够时会说明。</span><button class="text-button" type="button" id="restart">重新开始</button></div></form>
+ </div>
+</dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const pages={longmen:{areaId:'longmen',locationId:'fengxian',area:'龙门石窟',name:'奉先寺',line:'走近崖壁上的造像，了解它们的历史与保护。'},museum:{areaId:'museum',locationId:'murals',area:'洛阳古墓博物馆',name:'宋四郎墓壁画',line:'从墓室壁画，走近古人对生活的表达。'},temple:{areaId:'temple',locationId:'exchange',area:'白马寺',name:'国际佛殿区',line:'在不同的建筑风格之间，了解文化交流。'},mountain:{areaId:'mountain',locationId:'summit',area:'老君山',name:'金顶道观群',line:'把山顶建筑放回山势，了解山岳文化。'}};
+let history=[],busy=false;
+function current(){return pages[$('page').value]}
+function scrollEnd(){$('messages').scrollTop=$('messages').scrollHeight}
+function setBusy(value){busy=value;for(const id of ['send','restart','page','narrationLanguage'])$(id).disabled=value;$('question').disabled=value}
+function bubble(role,text,extraClass=''){const block=document.createElement('article');block.className='message '+role+' '+extraClass;const label=document.createElement('div');label.className='who';label.textContent=role==='user'?'你':'AI 导览';const body=document.createElement('div');body.className='body';body.textContent=text;block.append(label,body);$('messages').append(block);scrollEnd();return block}
+function safeUrl(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}}
+function renderAnswer(block,result){
+ const body=block.querySelector('.body');body.replaceChildren();block.classList.remove('pending');
+ const groups=[],byChunk=new Map();
+ for(const source of result.sources||[]){const url=safeUrl(source.url);if(!url)continue;let item=groups.find(s=>s.url===url);if(!item){item={url,title:source.title,n:groups.length+1};groups.push(item)}byChunk.set(source.chunkId,item)}
+ for(const part of result.text.split(/(\[[^\[\]]+\])/g)){const item=byChunk.get(part.slice(1,-1));if(part.startsWith('[')&&item){const a=document.createElement('a');a.className='cite';a.textContent='['+item.n+']';a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';a.title=item.title;body.append(a)}else body.append(document.createTextNode(part))}
+ if(result.status==='insufficient_evidence'){const note=document.createElement('div');note.className='status';note.textContent='现有资料暂不能完整回答，可以换个问题继续聊。';block.append(note)}
+ if(groups.length){const details=document.createElement('details');details.className='sources';const summary=document.createElement('summary');summary.textContent='查看资料来源（'+groups.length+'）';const list=document.createElement('ol');for(const item of groups){const li=document.createElement('li'),a=document.createElement('a');a.textContent=item.title;a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);list.append(li)}details.append(summary,list);block.append(details)}
+ scrollEnd();
+}
+function remember(role,content,page){history.push({role,content:content.slice(0,1000),areaId:page.areaId,locationId:page.locationId});history=history.slice(-6)}
+async function request(mode,question='',retryBlock=null){
+ if(busy)return;const page={...current()};setBusy(true);
+ if(mode==='chat'&&!retryBlock)bubble('user',question);
+ const block=retryBlock||bubble('assistant',mode==='narration'?'正在整理这里的讲解…':'正在查找资料并组织回答…','pending');
+ if(retryBlock){block.className='message assistant pending';block.replaceChildren();const label=document.createElement('div');label.className='who';label.textContent='AI 导览';const b=document.createElement('div');b.className='body';b.textContent='正在重试…';block.append(label,b)}
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),115000);
+ try{
+  const payload={areaId:page.areaId,locationId:page.locationId};
+  if(mode==='narration')payload.narrationLanguage=$('narrationLanguage').value;else{payload.question=question;payload.history=history}
+  const response=await fetch(mode==='narration'?'/narration':'/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:controller.signal});
+  const result=await response.json();
+  if(!response.ok)throw new Error(result.errorCode==='demo_limit'?'这次体验的请求次数已用完，请告诉我以便继续调整测试。':result.message||'暂时没有取得回答，请稍后重试。');
+  renderAnswer(block,result);
+  if(mode==='chat')remember('user',question,page);remember('assistant',result.text,page);
+ }catch(error){block.className='message assistant error';block.querySelector('.body').textContent=error.name==='AbortError'?'等待时间较长，请稍后重试。':error.message||'连接暂时中断，请重试。';const retry=document.createElement('button');retry.className='retry';retry.textContent='重试';retry.type='button';retry.onclick=()=>request(mode,question,block);block.append(retry);scrollEnd()}
+ finally{clearTimeout(timer);setBusy(false);if($('guide').open)$('question').focus()}
+}
+function reset(){history=[];$('messages').replaceChildren();const p=current();$('currentPage').textContent='从'+p.name+'开始';$('areaName').textContent=p.area;$('sceneTitle').textContent=p.name;$('sceneLine').textContent=p.line;if($('guide').open)request('narration')}
+$('openGuide').onclick=()=>{$('guide').showModal();if(!$('messages').children.length)request('narration');else $('question').focus()};
+$('closeGuide').onclick=()=>$('guide').close();$('guide').addEventListener('click',e=>{if(e.target===$('guide')){const r=$('guide').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('guide').close()}});
+$('page').onchange=reset;$('narrationLanguage').onchange=reset;$('restart').onclick=()=>{if(!busy)reset()};
+$('form').onsubmit=e=>{e.preventDefault();const text=$('question').value.trim();if(text&&!busy){$('question').value='';request('chat',text)}};
+$('question').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();$('form').requestSubmit()}};
+</script>
+</body></html>
