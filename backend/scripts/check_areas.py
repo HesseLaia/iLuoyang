@@ -21,7 +21,7 @@ def run():
    for n,s in enumerate(r['sources'],1):body=body.replace('['+s['chunkId']+']','['+str(n)+']('+s['url']+')')
    lines+=['## '+(q or area+' 页面开场讲解'),'',body,'','检查：'+json.dumps(row['checks'],ensure_ascii=False),''];print(json.dumps(dict(question=q or area,checks=row['checks'],text=r['text']),ensure_ascii=False),flush=True)
   except ServiceError as exc:row['errorCode']=exc.code;lines+=['## '+(q or area),'','运行失败：'+exc.code,''];print(json.dumps(row,ensure_ascii=False),flush=True)
-  rows.append(row);(ROOT/'artifacts'/'areas-v5.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');(ROOT.parent/'docs'/'MULTI_AREA_ANSWERS.md').write_text('\n'.join(lines),encoding='utf-8')
+  rows.append(row);(ROOT/'artifacts'/'areas-v5.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');(ROOT.parent/'docs'/'rag'/'evaluation'/'MULTI_AREA_ANSWERS.md').write_text('\n'.join(lines),encoding='utf-8')
  return report
 if __name__=='__main__':
  sys.stdout.reconfigure(encoding='utf-8');run()

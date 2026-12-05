@@ -10,4 +10,4 @@
 
 对比式问题允许检索五段，避免漏掉另一种原因。本轮从已核读的普贤调查补充自然风化、水害资料，增至十八段；不是从常识直接生成原因。人为活动的证据是历史木构改建与雕刻损伤，不能顺势编成某次砸毁、盗凿或断头事件。
 
-实测记录见 [FENGXIAN_STYLE_ANSWERS.md](FENGXIAN_STYLE_ANSWERS.md)。第一轮四题发现了跑题和证据不全，再收紧提示词并复测两题；原结果保存在忽略目录 artifacts 中。样本是开发检查，未做泛化准确率评估。
+实测记录见 [FENGXIAN_STYLE_ANSWERS.md](evaluation/FENGXIAN_STYLE_ANSWERS.md)。第一轮四题发现了跑题和证据不全，再收紧提示词并复测两题；原结果保存在忽略目录 artifacts 中。样本是开发检查，未做泛化准确率评估。

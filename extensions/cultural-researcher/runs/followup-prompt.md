@@ -1,3 +1,5 @@
+> 路径迁移说明：本文件保留实际运行时的原始输入与路径，不改写历史任务。现行文件位置见 [RAG 文档目录](../../../docs/rag/README.md)。
+
 # 实际追加任务文本
 
 调用：`collaboration.followup_task`，target 为 `fengxian_research`。

@@ -34,7 +34,7 @@ def run():
   except ServiceError as exc:
    row.update(errorCode=exc.code,httpStatus=exc.http_status);lines+=['## '+(q or '初始讲解'),'','运行失败：'+exc.code,''];print(json.dumps(row,ensure_ascii=False),flush=True)
   report['cases'].append(row);out.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-  (ROOT.parent/'docs'/'FENGXIAN_V3_ANSWERS.md').write_text('\n'.join(lines),encoding='utf-8')
+  (ROOT.parent/'docs'/'rag'/'evaluation'/'FENGXIAN_V3_ANSWERS.md').write_text('\n'.join(lines),encoding='utf-8')
  return report
 if __name__=='__main__':
  sys.stdout.reconfigure(encoding='utf-8');r=run();sys.exit(0 if all(all(c.get('checks',{'error':False}).values()) for c in r['cases']) else 2)

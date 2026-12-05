@@ -1,10 +1,10 @@
 # 奉先寺补充资料研究草稿
 
-> 后续状态：主代理已选择部分材料加入 v3 正式语料；本稿整体仍为研究记录，不能视为全部审核通过。采用范围与实测见 `FENGXIAN_CORPUS.md`、`FENGXIAN_V3_ANSWERS.md`。
+> 后续状态：主代理已选择部分材料加入 v3 正式语料；本稿整体仍为研究记录，不能视为全部审核通过。采用范围与实测见 `../CORPUS_COVERAGE.md`、`../evaluation/FENGXIAN_V3_ANSWERS.md`。
 
 **待主代理审核，未入库。** 研究日期：2026-12-05。本文不代表已验证的问答效果，也没有修改正式语料、索引或程序。
 
-已对照 `docs/RAG_FLOW.md`、`docs/FENGXIAN_CORPUS.md`、`backend/data/fengxian.seed.json`、`backend/data/fengxian.additional.json`。现有 12 组内容已经覆盖高度、基本身份、时代、布局、资助与竣工、排水和部分历史保护痕迹，以下优先补充能支持自然解释及连续追问的材料。当前页面只决定开场讲解语境，不应成为后续提问的检索范围限制。
+已对照 `docs/rag/RAG_FLOW.md`、`docs/rag/history/CORPUS_HISTORY.md`、`backend/data/fengxian.seed.json`、`backend/data/fengxian.additional.json`。现有 12 组内容已经覆盖高度、基本身份、时代、布局、资助与竣工、排水和部分历史保护痕迹，以下优先补充能支持自然解释及连续追问的材料。当前页面只决定开场讲解语境，不应成为后续提问的检索范围限制。
 
 ## 来源与阅读状态
 

@@ -10,11 +10,11 @@
 | `runs/initial-prompt.md` | 首次实际传给子代理的完整任务文本 |
 | `runs/followup-prompt.md` | 用户提供三个真实问题后的实际追加任务 |
 
-研究产出：[奉先寺研究草稿](../../docs/FENGXIAN_RESEARCH_DRAFT.md)。草稿状态是待主代理审核，保存该文档不代表正式知识库已更新。
+研究产出：[奉先寺研究草稿](../../docs/rag/research/FENGXIAN_RESEARCH_DRAFT.md)。草稿状态是待主代理审核，保存该文档不代表正式知识库已更新。
 
 ## 如何再次使用
 
-研究范围、停止条件与评估方案见 [四景区研究与评估](../../docs/RAG_RESEARCH_AND_EVALUATION.md)。默认同一代理分两轮完成，按大景区归档，不依赖网页小景点是否保留。当前旅游补充已产出 [待审核草稿](../../docs/FENGXIAN_TOURISM_DRAFT.md)，尚未进入正式语料。
+研究范围、停止条件与评估方案见 [四景区研究与评估](../../docs/rag/RAG_RESEARCH_AND_EVALUATION.md)。默认同一代理分两轮完成，按大景区归档，不依赖网页小景点是否保留。当前旅游补充已产出 [待审核草稿](../../docs/rag/research/FENGXIAN_TOURISM_DRAFT.md)，尚未进入正式语料。
 
 在具有协作工具的Coding Agent会话中，让主代理读取 `instructions.md`，指定一个地点、现有语料、用户问题和输出文件，再调用 `collaboration.spawn_agent`。`agent-config.json` 中的 invocationTemplate 记录了工具参数结构。已有同一子代理时，可使用 `collaboration.followup_task` 继续研究。
 

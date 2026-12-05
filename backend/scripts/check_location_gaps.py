@@ -23,7 +23,7 @@ def run():
    lines+=['## '+q,'',body,''];print(json.dumps(row,ensure_ascii=False),flush=True)
   except ServiceError as e:row['errorCode']=e.code;lines+=['## '+q,'','运行失败：'+e.code,'']
   report['generation'].append(row);out.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-  (ROOT.parent/'docs'/'LOCATION_GAP_ANSWERS.md').write_text('\n'.join(lines),encoding='utf-8')
+  (ROOT.parent/'docs'/'rag'/'evaluation'/'LOCATION_GAP_ANSWERS.md').write_text('\n'.join(lines),encoding='utf-8')
  return report
 if __name__=='__main__':
  sys.stdout.reconfigure(encoding='utf-8');run()

@@ -7,7 +7,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[2]
-DOCS = ['BAIMA_RESEARCH_DRAFT.md', 'FENGXIAN_CORPUS.md', 'FENGXIAN_RESEARCH_DRAFT.md', 'FENGXIAN_STYLE_ANSWERS.md', 'FENGXIAN_TOURISM_DRAFT.md', 'FENGXIAN_V3_ANSWERS.md', 'LAOJUN_RESEARCH_DRAFT.md', 'LOCATION_COVERAGE.md', 'LOCATION_GAP_ANSWERS.md', 'LOCATION_GAP_RESEARCH_DRAFT.md', 'MULTI_AREA_ANSWERS.md', 'MULTI_AREA_CORPUS.md', 'OTHER_AREAS_RESEARCH.md', 'RAG_ACTIONS_PLAN.md', 'RAG_ANSWER_STYLE.md', 'RAG_BACKEND_INTEGRATION.md', 'RAG_FLOW.md', 'RAG_PROGRESS.md', 'RAG_RESEARCH_AND_EVALUATION.md', 'RAG_TASK_PROMPT.md', 'RAG_USER_FEEDBACK.md', 'RAG_VALIDATION_2026-12-05.md', 'TOMB_MUSEUM_RESEARCH_DRAFT.md', 'VISIT_ORDER_RESEARCH.md']
+DOCS = sorted(p.relative_to(ROOT/'docs').as_posix() for p in (ROOT/'docs'/'rag').rglob('*.md'))
 
 def git(*args, data=None):
     result = subprocess.run(['git', *args], cwd=ROOT, input=data, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
@@ -46,8 +46,10 @@ def run(push):
     readme = readme_for_commit()
     print(f'Reviewed {len(files)} RAG files plus a scoped README update. Frontend source and docs/HANDOVER.md excluded.')
     if not push:
-        print('Read-only review complete. Use --push in your normal terminal to commit and push.')
+        print('Read-only review complete. For existing backend updates use git add/commit/push; see docs/rag/README.md.')
         return
+    if git('ls-tree', 'HEAD', 'backend/rag.py'):
+        raise RuntimeError('Backend already committed. For updates use git add/commit/push; see docs/rag/README.md.')
     if git('diff', '--cached', '--name-only'):
         raise RuntimeError('Existing staged changes detected. Unstage or commit those separately first.')
     git('fetch', 'origin')

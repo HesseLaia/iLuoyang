@@ -6,7 +6,7 @@
 - 正式语料 v7 共45个中英片段；英文为项目译文，中文进入向量索引。索引按32条分批构建。
 - 事实问答最多取3段，解释性问题最多5段；开场按地点选取，后续问答面向全库。
 - 已通过30项核心/API/配置自动检查；真实小样本记录包含失败与限制，不当作普遍准确率。
-- 地图未接入；前端按钮待整合。12地点ID、actions字段与票务核验边界见 [后端整合约定](../docs/RAG_BACKEND_INTEGRATION.md)。
+- 地图未接入；前端按钮待整合。12地点ID、actions字段与票务核验边界见 [后端整合约定](../docs/rag/RAG_BACKEND_INTEGRATION.md)。
 
 目录已分离：`prototype/` 是正式前端，`backend/` 是本后端，`extensions/cultural-researcher/` 是研究代理角色与记录。GitHub Pages 只构建前端，不能运行此 Python 服务。
 

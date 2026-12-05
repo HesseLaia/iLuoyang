@@ -25,5 +25,7 @@
   "reviewOwner": "main agent",
   "firstObservedTask": "/root/fengxian_research",
   "firstOutput": "docs/FENGXIAN_RESEARCH_DRAFT.md",
-  "workflowFile": "docs/RAG_RESEARCH_AND_EVALUATION.md"
+  "workflowFile": "docs/rag/RAG_RESEARCH_AND_EVALUATION.md",
+  "currentFirstOutput": "docs/rag/research/FENGXIAN_RESEARCH_DRAFT.md",
+  "pathNotes": "firstOutput preserves its historical path; use currentFirstOutput for the current document location."
 }

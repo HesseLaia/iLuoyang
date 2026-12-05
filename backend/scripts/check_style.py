@@ -22,6 +22,6 @@ def run():
    row['errorCode']=e.code;lines+=['## '+q,'','运行失败：'+e.code,''];print(e.code,flush=True)
   rows.append(row)
   (ROOT/'artifacts'/'fengxian-style.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-  (ROOT.parent/'docs'/'FENGXIAN_STYLE_ANSWERS.md').write_text('\n'.join(lines),encoding='utf-8')
+  (ROOT.parent/'docs'/'rag'/'evaluation'/'FENGXIAN_STYLE_ANSWERS.md').write_text('\n'.join(lines),encoding='utf-8')
 if __name__=='__main__':
  sys.stdout.reconfigure(encoding='utf-8');run()

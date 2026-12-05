@@ -33,4 +33,4 @@
 
 ## 旅游导览口吻调整
 
-用户指出残损问题回答充斥防御性说明及无关 AI 图声明。已修改生成提示词：先直接回答、压缩不确定性说明、不自动追加年代或材料限制，取消最低篇幅要求。补充已核读的风化水害片段，语料 v4 共 18 段；具体规则及开发实测见 [RAG_ANSWER_STYLE.md](RAG_ANSWER_STYLE.md) 和 [FENGXIAN_STYLE_ANSWERS.md](FENGXIAN_STYLE_ANSWERS.md)。
+用户指出残损问题回答充斥防御性说明及无关 AI 图声明。已修改生成提示词：先直接回答、压缩不确定性说明、不自动追加年代或材料限制，取消最低篇幅要求。补充已核读的风化水害片段，语料 v4 共 18 段；具体规则及开发实测见 [RAG_ANSWER_STYLE.md](../RAG_ANSWER_STYLE.md) 和 [FENGXIAN_STYLE_ANSWERS.md](FENGXIAN_STYLE_ANSWERS.md)。
