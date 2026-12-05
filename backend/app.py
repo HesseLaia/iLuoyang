@@ -79,6 +79,7 @@ def execute(payload, question=None, history=(), narration_language='zh'):
             '请检查地点与输入内容。' if lang == 'zh' else 'Please check the location and input.'})
     except ServiceError as exc:
         return JSONResponse(status_code=503, content={'errorCode': exc.code, 'answerLanguage': lang,
+            'upstreamStatus': exc.http_status,
             'message': '服务暂时不可用，请稍后重试。' if lang == 'zh' else 'The service is temporarily unavailable. Please try again later.'})
     finally:
         gate.release()

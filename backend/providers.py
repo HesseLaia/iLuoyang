@@ -1,10 +1,31 @@
 """Small API clients with bounded requests and redacted errors."""
+import logging
 import math
+import re
 from urllib.parse import urlparse
 
 import httpx
 
 from backend.scripts.check_environment import read_config
+
+logger = logging.getLogger('uvicorn.error')
+
+
+def upstream_error_summary(response, secret):
+    """Only log structured provider errors, never HTML pages or request payloads."""
+    try:
+        body = response.json()
+    except ValueError:
+        return 'non-JSON upstream error'
+    if not isinstance(body, dict):
+        return 'unrecognized upstream error'
+    error = body.get('error', body)
+    if not isinstance(error, dict):
+        return 'unrecognized upstream error'
+    summary = ' '.join(str(error.get(field, '')) for field in ('code', 'type', 'message'))
+    summary = summary.replace(secret, '[REDACTED]') if secret else summary
+    summary = re.sub(r'(?i)bearer\s+\S+|sk-[A-Za-z0-9_-]+', '[REDACTED]', summary)
+    return summary[:500].strip() or 'unspecified upstream error'
 
 
 class ServiceError(Exception):
@@ -29,6 +50,8 @@ def post_service(kind, path, payload):
         response = httpx.post(base + path, headers={'Authorization': f'Bearer {key}'},
                               json=payload, timeout=timeout, follow_redirects=False)
         if response.status_code != 200:
+            logger.warning('Upstream %s HTTP %s: %r', kind, response.status_code,
+                           upstream_error_summary(response, key))
             raise ServiceError(kind + '_http_error', response.status_code)
         return response.json()
     except httpx.TimeoutException:

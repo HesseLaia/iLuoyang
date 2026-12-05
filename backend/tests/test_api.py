@@ -48,6 +48,13 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(result.status_code, 200)
         self.assertNotIn('debug', result.json())
 
+    def test_upstream_status_is_available_without_provider_body(self):
+        with patch.object(api, 'answer', side_effect=ServiceError('embedding_http_error', 403)):
+            result = self.client.post('/chat', json=self.payload)
+        self.assertEqual(result.status_code, 503)
+        self.assertEqual(result.json()['upstreamStatus'], 403)
+        self.assertNotIn('upstreamMessage', result.json())
+
     def test_missing_corpus_returns_200_insufficient(self):
         with patch('backend.rag.retrieve', return_value=([], {})):
             result = self.client.post('/narration', json={'areaId': 'museum', 'locationId': 'murals'})
