@@ -1,0 +1,344 @@
+{
+  "corpusVersion": "iluoyang-2026-12-05-v6",
+  "sources": [
+    {
+      "sourceId": "gap-jingling-2016",
+      "title": "洛阳：北魏宣武帝“景陵”墓室地宫开放",
+      "url": "https://hn.cnr.cn/jdt/20161206/t20161206_523306421.shtml",
+      "publisher": "央广网转载新华网",
+      "publishedAt": "2016-12-06",
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "地宫组成与砖砌空间正文",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "gap-buqianqiu-2022",
+      "title": "西汉卜千秋壁画墓",
+      "url": "https://www.gumumuseum.com/relic/186",
+      "publisher": "洛阳古墓博物馆",
+      "publishedAt": "2022-07-05",
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "发现、壁画分布与馆方解释",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "gap-baima-buildings-2023",
+      "title": "文化瀍河：白马寺（寺院建筑）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_24544491",
+      "publisher": "美丽新瀍河／澎湃号·政务",
+      "publishedAt": "2023-09-07",
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "山门、天王殿段；非澎湃记者原创",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "gap-thai-2014",
+      "title": "洛阳白马寺泰国风格佛殿落成",
+      "url": "https://news.cnr.cn/native/city/201409/t20140926_516514663.shtml",
+      "publisher": "央广网，胡晓辉、李凡",
+      "publishedAt": "2014-09-26",
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "初建与扩建段",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "gap-myanmar-2020",
+      "title": "人文交流让胞波情谊历久弥新",
+      "url": "https://www.mct.gov.cn/whzx/whyw/202001/t20200117_850403.htm",
+      "publisher": "文化和旅游部转载中国文化报，宋佳烜",
+      "publishedAt": "2020-01-17",
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "白马寺缅甸佛殿段",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "gap-lao-plaza-2026",
+      "title": "除了金顶云海，老君山这几处小众宝藏，90%的人都错过了",
+      "url": "https://www.laojunshan.cn/nd.jsp?groupId=1&id=2471",
+      "publisher": "老君山景区官网",
+      "publishedAt": "2026-03-29",
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "第一站老子文化苑；未采用宣传排名及建筑年代",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    }
+  ],
+  "chunks": [
+    {
+      "chunkId": "binyang-overview-01",
+      "contentGroupId": "binyang-overview",
+      "sourceId": "paris-cultural-center",
+      "areaId": "longmen",
+      "locationId": "binyang",
+      "topics": [
+        "宾阳中洞",
+        "北魏",
+        "宣武帝",
+        "孝文帝",
+        "飞天",
+        "莲花",
+        "Binyang",
+        "cave"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "宾阳洞",
+      "zh": "宾阳中洞是北魏代表洞窟，宣武帝为孝文帝做功德而营建。窟内马蹄形平面、穹窿顶，主佛为释迦牟尼，身形清瘦；窟顶莲花周围有飞天。可比较它与奉先寺唐代造像的风格。",
+      "en": "Binyang Central Cave is a Northern Wei cave commissioned under Emperor Xuanwu in honour of Xiaowen. It has a horseshoe plan, domed ceiling, slender Shakyamuni and flying figures around a ceiling lotus. Comparing it with Tang-period Fengxian offers a way to observe stylistic differences.",
+      "translation": {
+        "derivedFrom": "binyang-overview-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "lotus-overview-01",
+      "contentGroupId": "lotus-overview",
+      "sourceId": "paris-cultural-center",
+      "areaId": "longmen",
+      "locationId": "lotus",
+      "topics": [
+        "莲花洞",
+        "北魏",
+        "窟顶",
+        "莲花",
+        "飞天",
+        "立像",
+        "Lotus",
+        "ceiling"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "莲花洞",
+      "zh": "莲花洞约开凿于北魏，因窟顶高浮雕大莲花得名，莲花周围有飞天。正壁主像为释迦牟尼立像，配二弟子、二菩萨。可先看窟顶，再看主像的站姿，区别于奉先寺坐佛。",
+      "en": "Lotus Cave dates approximately to the Northern Wei and takes its name from the large high-relief ceiling lotus surrounded by flying figures. Its main wall has a standing Shakyamuni with two disciples and two bodhisattvas. The ceiling and standing figure provide two viewing clues.",
+      "translation": {
+        "derivedFrom": "lotus-overview-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "jingling-space-01",
+      "contentGroupId": "jingling-space",
+      "sourceId": "gap-jingling-2016",
+      "areaId": "museum",
+      "locationId": "jingling",
+      "topics": [
+        "景陵",
+        "地宫",
+        "北魏",
+        "宣武帝",
+        "元恪",
+        "墓室",
+        "Jingling",
+        "Xuanwu"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "地宫组成与砖砌空间正文",
+      "zh": "景陵为北魏宣武帝元恪陵墓，地宫在封丘之下，由墓道、前甬道、后甬道和墓室组成。报道记墓道壁前段为土坯、后段为砖，石棺所在墓室为青砖逐层砌筑的大空间。导览可留意通道与墓室的变化和砌筑材料；报道的2016年开放消息不是当前开放公告。",
+      "en": "Jingling is the tomb of Northern Wei Emperor Xuanwu, Yuan Ke. Beneath its mound are an approach, front and rear passages and a chamber. The account describes mud-brick and brick walls and the brick-built space housing the stone coffin. Materials and changing spaces offer viewing clues; the 2016 reopening report is not a current access notice.",
+      "translation": {
+        "derivedFrom": "jingling-space-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "buqianqiu-murals-01",
+      "contentGroupId": "buqianqiu-murals",
+      "sourceId": "gap-buqianqiu-2022",
+      "areaId": "museum",
+      "locationId": "buqianqiu",
+      "topics": [
+        "卜千秋",
+        "壁画墓",
+        "西汉",
+        "日月",
+        "神兽",
+        "升仙",
+        "Bu Qianqiu",
+        "murals"
+      ],
+      "kind": "source_interpretation",
+      "textType": "project_paraphrase",
+      "section": "发现、壁画分布与馆方解释",
+      "zh": "西汉卜千秋壁画墓因出土“卜千秋印”得知墓主。壁画位于后壁山墙、墓顶和门额，墓顶长卷以流云联系日月、伏羲女娲及神兽等形象。馆方将其解释为引魂升天、趋吉辟邪的丧葬观念。可看图像如何连成一幅天界想象；部分形象身份有不同解释，不逐一作唯一认定。",
+      "en": "The Western Han tomb is identified by a seal naming Bu Qianqiu. Murals cover the rear gable, roof and entrance; clouds connect the sun, moon, Fuxi, Nüwa and mythical creatures. The museum interprets these as beliefs about ascent and protection. Compare the linked imagery; some figures have disputed identities.",
+      "translation": {
+        "derivedFrom": "buqianqiu-murals-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "baima-gate-01",
+      "contentGroupId": "baima-gate",
+      "sourceId": "gap-baima-buildings-2023",
+      "areaId": "temple",
+      "locationId": "gate",
+      "topics": [
+        "山门",
+        "石马",
+        "三门洞",
+        "白马寺",
+        "入口",
+        "gate",
+        "horses"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "山门、天王殿段；非澎湃记者原创",
+      "zh": "白马寺山门为砖石混建的拱券三门洞，屋顶为单檐歇山式，来源将三个门洞联系到“三解脱门”。可先看入口的开口与屋顶，再联系白马驮经的寺名故事。石马的制作年代和迁置来源本批未核实，不能用寺名传说代替实物考证。",
+      "en": "White Horse Temple’s gate has three arched openings in brick and stone beneath a single-eaved hip-and-gable roof. The account associates the openings with the three gates of liberation. The openings and roof provide viewing clues. This research does not establish the stone horses’ dates or provenance from the temple’s naming legend.",
+      "translation": {
+        "derivedFrom": "baima-gate-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "baima-heavenly-kings-01",
+      "contentGroupId": "baima-heavenly-kings",
+      "sourceId": "gap-baima-buildings-2023",
+      "areaId": "temple",
+      "locationId": "forecourt",
+      "topics": [
+        "天王殿",
+        "前院",
+        "弥勒",
+        "四大天王",
+        "韦驮",
+        "hall",
+        "forecourt"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "山门、天王殿段；非澎湃记者原创",
+      "zh": "天王殿是白马寺第一重大殿，因殿内四大天王得名，为单檐歇山顶；殿内还有弥勒佛和韦驮造像。前院页面可先看殿堂外观，再了解殿名所指的内部造像。殿内造像不能说成露天立在前院，也不保证当前画面能看到全部内部对象。",
+      "en": "The Heavenly Kings Hall is the first principal hall at White Horse Temple, named for its four heavenly kings. Beneath its hip-and-gable roof are also Maitreya and Weituo. A forecourt guide can connect the exterior with the hall’s name; the interior figures should not be described as standing outdoors.",
+      "translation": {
+        "derivedFrom": "baima-heavenly-kings-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "baima-thai-01",
+      "contentGroupId": "baima-thai",
+      "sourceId": "gap-thai-2014",
+      "areaId": "temple",
+      "locationId": "exchange",
+      "topics": [
+        "泰国",
+        "佛殿",
+        "国际佛殿",
+        "舍利塔",
+        "扩建",
+        "Thai",
+        "Thailand"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "初建与扩建段",
+      "zh": "白马寺泰国风格佛殿始建于20世纪90年代，后又扩建，2014年扩建工程完成；新增设施包括舍利塔、藏经阁和钟鼓楼等。导览可将佛殿与佛塔作为建筑组合观察，这是现代文化交流项目，不是东汉原构；初建和扩建时间不能混为一谈。",
+      "en": "The Thai-style hall at White Horse Temple originated in the 1990s and was later expanded, with the expansion completed in 2014. Added facilities included a relic tower, scripture library and bell and drum towers. View the halls and towers as an ensemble. It is a modern exchange project; initial construction and expansion are different phases.",
+      "translation": {
+        "derivedFrom": "baima-thai-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "baima-myanmar-01",
+      "contentGroupId": "baima-myanmar",
+      "sourceId": "gap-myanmar-2020",
+      "areaId": "temple",
+      "locationId": "exchange",
+      "topics": [
+        "缅甸",
+        "国际佛殿",
+        "瑞大光塔",
+        "大金塔",
+        "Myanmar",
+        "Shwedagon"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "白马寺缅甸佛殿段",
+      "zh": "白马寺缅甸风格佛殿区于2014年5月落成，其中大金塔以仰光瑞大光塔为原型缩建，另有博物馆、佛殿等建筑。可比较它的塔体与印度圆形佛塔及泰国佛殿建筑组合，理解不同建筑传统的呈现；不据此扩写各国全部教义。",
+      "en": "The Myanmar-style complex at White Horse Temple was inaugurated in May 2014. Its golden pagoda is a scaled interpretation of Yangon’s Shwedagon, accompanied by a museum and halls. Its tower offers a comparison with the Indian stupa and Thai ensemble without implying a complete account of their doctrines.",
+      "translation": {
+        "derivedFrom": "baima-myanmar-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "laozi-plaza-01",
+      "contentGroupId": "laozi-plaza",
+      "sourceId": "gap-lao-plaza-2026",
+      "areaId": "mountain",
+      "locationId": "laozi-plaza",
+      "topics": [
+        "老子文化苑",
+        "广场",
+        "铜像",
+        "老子",
+        "Laozi",
+        "plaza"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "第一站老子文化苑；未采用宣传排名及建筑年代",
+      "zh": "老子文化苑是老君山山下的文化游览点，苑内广场有老子铜像。项目导览可从雕像与广场空间认识景区如何呈现老子形象，再与山顶金顶建筑群、十里画屏自然峰林作比较。本条不采用未经核验的铜像高度、世界排名或建筑断代。",
+      "en": "Laozi Cultural Garden is a cultural attraction below Mount Laojun, with a bronze statue of Laozi in its plaza. A project guide can compare this cultural space with the summit architecture and the natural peaks of the Ten-Mile Gallery. No unverified statue height, ranking or construction date is supplied.",
+      "translation": {
+        "derivedFrom": "laozi-plaza-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    }
+  ],
+  "terminology": [
+    {
+      "canonical": "宾阳中洞",
+      "aliases": [
+        "Binyang Central Cave",
+        "Binyang Middle Cave"
+      ]
+    },
+    {
+      "canonical": "莲花洞",
+      "aliases": [
+        "Lotus Cave",
+        "Lianhua Cave"
+      ]
+    },
+    {
+      "canonical": "景陵",
+      "aliases": [
+        "Jingling",
+        "Emperor Xuanwu Tomb",
+        "北魏宣武帝景陵"
+      ]
+    },
+    {
+      "canonical": "卜千秋",
+      "aliases": [
+        "Bu Qianqiu",
+        "Bu Qianqiu Tomb"
+      ]
+    },
+    {
+      "canonical": "天王殿",
+      "aliases": [
+        "Heavenly Kings Hall"
+      ]
+    },
+    {
+      "canonical": "老子文化苑",
+      "aliases": [
+        "Laozi Cultural Garden",
+        "Laozi Cultural Park"
+      ]
+    }
+  ]
+}

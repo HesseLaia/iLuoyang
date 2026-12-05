@@ -1,0 +1,396 @@
+{
+  "configVersion": "guide-2026-12-05-v1",
+  "verifiedAt": "2026-12-05",
+  "mapsEnabled": false,
+  "areas": {
+    "longmen": {
+      "name": {
+        "zh": "龙门石窟",
+        "en": "Longmen Grottoes"
+      },
+      "aliases": [
+        "龙门石窟",
+        "Longmen Grottoes",
+        "Longmen"
+      ],
+      "defaultLocationId": "fengxian",
+      "ticket": {
+        "type": "open_url",
+        "label": {
+          "zh": "官方票务说明",
+          "en": "Official ticket information"
+        },
+        "url": "https://www.lmsk.cn/Pwxx_id_2.html",
+        "description": {
+          "zh": "官网票务页提供预约二维码，按页面指引办理。",
+          "en": "Use the booking QR code and instructions on the official ticket page."
+        },
+        "sourceUrl": "https://www.lmsk.cn/",
+        "verification": "official_navigation_verified"
+      }
+    },
+    "museum": {
+      "name": {
+        "zh": "洛阳古墓博物馆",
+        "en": "Luoyang Ancient Tombs Museum"
+      },
+      "aliases": [
+        "古墓博物馆",
+        "古代艺术博物馆",
+        "河南古代壁画馆",
+        "Luoyang Ancient Tombs Museum",
+        "Luoyang Museum of Ancient Tombs"
+      ],
+      "defaultLocationId": "murals",
+      "ticket": {
+        "type": "open_url",
+        "label": {
+          "zh": "官方参观预约说明",
+          "en": "Official reservation information"
+        },
+        "url": "https://www.gumumuseum.com/guide",
+        "description": {
+          "zh": "从馆方导览页选择“参观预约”；预约子站已由官网链接，但本次未能验证其页面加载。",
+          "en": "Choose the reservation link on the museum guide page. The linked booking subsite was not independently load-verified."
+        },
+        "sourceUrl": "https://www.gumumuseum.com/guide",
+        "verification": "official_navigation_verified_booking_target_unread"
+      }
+    },
+    "mountain": {
+      "name": {
+        "zh": "老君山",
+        "en": "Mount Laojun"
+      },
+      "aliases": [
+        "老君山",
+        "Mount Laojun",
+        "Laojun Mountain",
+        "Laojunshan"
+      ],
+      "defaultLocationId": "summit",
+      "ticket": {
+        "type": "open_url",
+        "label": {
+          "zh": "官方预约渠道说明",
+          "en": "Official booking instructions"
+        },
+        "url": "https://www.laojunshan.cn/nd.jsp?groupId=1&id=2482",
+        "description": {
+          "zh": "在官方微信公众号“老君山风景名胜区”选择“预约购票”。链接为官方渠道说明，文中节假日价格与时间不视为当前承诺。",
+          "en": "Use the official WeChat account 老君山风景名胜区 and its booking menu. This is a channel guide; holiday prices and schedules are not current guarantees."
+        },
+        "sourceUrl": "https://www.laojunshan.cn/nd.jsp?groupId=1&id=2482",
+        "verification": "official_channel_instructions_verified"
+      }
+    },
+    "temple": {
+      "name": {
+        "zh": "白马寺",
+        "en": "White Horse Temple"
+      },
+      "aliases": [
+        "白马寺",
+        "White Horse Temple",
+        "Baima Temple",
+        "Baimasi"
+      ],
+      "defaultLocationId": "exchange",
+      "ticket": {
+        "type": "show_info",
+        "label": {
+          "zh": "如何预约白马寺",
+          "en": "How to reserve White Horse Temple"
+        },
+        "text": {
+          "zh": "请在微信搜索官方微信公众号“洛阳白马寺”，通过其票务菜单预约。当前没有已核验的直接网页购票链接。",
+          "en": "Search WeChat for the official account 洛阳白马寺 and use its ticket-booking menu. A direct web booking link has not been verified."
+        },
+        "sourceUrl": "https://www.luoyangmudan.cn/t/953",
+        "verification": "named_temple_notice_republished_direct_link_unverified"
+      }
+    }
+  },
+  "locations": [
+    {
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "name": {
+        "zh": "奉先寺造像群",
+        "en": "Fengxian Sculptural Ensemble"
+      },
+      "aliases": [
+        "奉先寺",
+        "大卢舍那像龛",
+        "Fengxian"
+      ],
+      "questions": [
+        {
+          "zh": "奉先寺的九尊大像各有什么特点？",
+          "en": "How do the nine major figures at Fengxian differ?"
+        },
+        {
+          "zh": "介绍一下奉先寺造像群的主要看点。",
+          "en": "Introduce the main things to notice at Fengxian Sculptural Ensemble."
+        }
+      ]
+    },
+    {
+      "areaId": "longmen",
+      "locationId": "binyang",
+      "name": {
+        "zh": "宾阳中洞",
+        "en": "Binyang Central Cave"
+      },
+      "aliases": [
+        "宾阳中洞",
+        "Binyang Central Cave",
+        "Binyang Middle Cave"
+      ],
+      "questions": [
+        {
+          "zh": "宾阳中洞和奉先寺的造像风格有什么不同？",
+          "en": "How do Binyang Central Cave and Fengxian differ in style?"
+        },
+        {
+          "zh": "介绍一下宾阳中洞的主要看点。",
+          "en": "Introduce the main things to notice at Binyang Central Cave."
+        }
+      ]
+    },
+    {
+      "areaId": "longmen",
+      "locationId": "lotus",
+      "name": {
+        "zh": "莲花洞",
+        "en": "Lotus Cave"
+      },
+      "aliases": [
+        "莲花洞",
+        "Lotus Cave",
+        "Lianhua Cave"
+      ],
+      "questions": [
+        {
+          "zh": "莲花洞为什么叫这个名字？",
+          "en": "Why is it called Lotus Cave?"
+        },
+        {
+          "zh": "介绍一下莲花洞的主要看点。",
+          "en": "Introduce the main things to notice at Lotus Cave."
+        }
+      ]
+    },
+    {
+      "areaId": "museum",
+      "locationId": "murals",
+      "name": {
+        "zh": "北宋宋四郎墓",
+        "en": "Song Silang Tomb"
+      },
+      "aliases": [
+        "宋四郎",
+        "Song Silang"
+      ],
+      "questions": [
+        {
+          "zh": "宋四郎墓里的宴饮和厨房图表达了什么？",
+          "en": "What do the banquet and kitchen scenes in Song Silang’s tomb express?"
+        },
+        {
+          "zh": "介绍一下北宋宋四郎墓的主要看点。",
+          "en": "Introduce the main things to notice at Song Silang Tomb."
+        }
+      ]
+    },
+    {
+      "areaId": "museum",
+      "locationId": "jingling",
+      "name": {
+        "zh": "北魏宣武帝景陵地宫",
+        "en": "Emperor Xuanwu’s Jingling Tomb"
+      },
+      "aliases": [
+        "景陵",
+        "宣武帝陵",
+        "Jingling",
+        "Emperor Xuanwu"
+      ],
+      "questions": [
+        {
+          "zh": "景陵地宫有什么建筑特点？",
+          "en": "What architectural features can I notice in Jingling?"
+        },
+        {
+          "zh": "介绍一下北魏宣武帝景陵地宫的主要看点。",
+          "en": "Introduce the main things to notice at Emperor Xuanwu’s Jingling Tomb."
+        }
+      ]
+    },
+    {
+      "areaId": "museum",
+      "locationId": "buqianqiu",
+      "name": {
+        "zh": "西汉卜千秋壁画墓",
+        "en": "Bu Qianqiu Mural Tomb"
+      },
+      "aliases": [
+        "卜千秋",
+        "Bu Qianqiu"
+      ],
+      "questions": [
+        {
+          "zh": "卜千秋墓里的神兽和日月表达了什么？",
+          "en": "What do the sun, moon and mythical creatures in Bu Qianqiu’s tomb express?"
+        },
+        {
+          "zh": "介绍一下西汉卜千秋壁画墓的主要看点。",
+          "en": "Introduce the main things to notice at Bu Qianqiu Mural Tomb."
+        }
+      ]
+    },
+    {
+      "areaId": "temple",
+      "locationId": "gate",
+      "name": {
+        "zh": "山门与石马",
+        "en": "Temple Gate and Stone Horses"
+      },
+      "aliases": [
+        "山门与石马",
+        "山门",
+        "石马",
+        "stone horses",
+        "temple gate"
+      ],
+      "questions": [
+        {
+          "zh": "白马寺山门的三个门洞有什么含义？",
+          "en": "What do the three openings of White Horse Temple’s gate mean?"
+        },
+        {
+          "zh": "介绍一下山门与石马的主要看点。",
+          "en": "Introduce the main things to notice at Temple Gate and Stone Horses."
+        }
+      ]
+    },
+    {
+      "areaId": "temple",
+      "locationId": "forecourt",
+      "name": {
+        "zh": "天王殿前院",
+        "en": "Heavenly Kings Hall Forecourt"
+      },
+      "aliases": [
+        "天王殿",
+        "Heavenly Kings Hall"
+      ],
+      "questions": [
+        {
+          "zh": "天王殿为什么叫这个名字？",
+          "en": "Why is it called the Heavenly Kings Hall?"
+        },
+        {
+          "zh": "介绍一下天王殿前院的主要看点。",
+          "en": "Introduce the main things to notice at Heavenly Kings Hall Forecourt."
+        }
+      ]
+    },
+    {
+      "areaId": "temple",
+      "locationId": "exchange",
+      "name": {
+        "zh": "国际佛殿区",
+        "en": "International Buddhist Halls"
+      },
+      "aliases": [
+        "国际佛殿",
+        "印度佛殿",
+        "泰国佛殿",
+        "缅甸佛殿",
+        "Indian hall",
+        "Thai hall",
+        "Myanmar hall",
+        "international Buddhist"
+      ],
+      "questions": [
+        {
+          "zh": "印度、泰国和缅甸佛殿各有什么看点？",
+          "en": "What can I notice in the Indian, Thai and Myanmar halls?"
+        },
+        {
+          "zh": "介绍一下国际佛殿区的主要看点。",
+          "en": "Introduce the main things to notice at International Buddhist Halls."
+        }
+      ]
+    },
+    {
+      "areaId": "mountain",
+      "locationId": "summit",
+      "name": {
+        "zh": "金顶道观群",
+        "en": "Golden Summit Temples"
+      },
+      "aliases": [
+        "金顶",
+        "Golden Summit"
+      ],
+      "questions": [
+        {
+          "zh": "老君山金顶有哪些代表建筑？",
+          "en": "What are the main buildings on Mount Laojun’s Golden Summit?"
+        },
+        {
+          "zh": "介绍一下金顶道观群的主要看点。",
+          "en": "Introduce the main things to notice at Golden Summit Temples."
+        }
+      ]
+    },
+    {
+      "areaId": "mountain",
+      "locationId": "gallery",
+      "name": {
+        "zh": "十里画屏",
+        "en": "Ten-Mile Gallery"
+      },
+      "aliases": [
+        "十里画屏",
+        "Ten-Mile Gallery",
+        "Shili Huaping"
+      ],
+      "questions": [
+        {
+          "zh": "十里画屏为什么像一幅画？",
+          "en": "What makes the Ten-Mile Gallery resemble a painting?"
+        },
+        {
+          "zh": "介绍一下十里画屏的主要看点。",
+          "en": "Introduce the main things to notice at Ten-Mile Gallery."
+        }
+      ]
+    },
+    {
+      "areaId": "mountain",
+      "locationId": "laozi-plaza",
+      "name": {
+        "zh": "老子文化苑广场",
+        "en": "Laozi Cultural Garden Plaza"
+      },
+      "aliases": [
+        "老子文化苑",
+        "Laozi Cultural Garden",
+        "Laozi Cultural Park"
+      ],
+      "questions": [
+        {
+          "zh": "老子文化苑和金顶有什么不同？",
+          "en": "How does Laozi Cultural Garden differ from the Golden Summit?"
+        },
+        {
+          "zh": "介绍一下老子文化苑广场的主要看点。",
+          "en": "Introduce the main things to notice at Laozi Cultural Garden Plaza."
+        }
+      ]
+    }
+  ]
+}

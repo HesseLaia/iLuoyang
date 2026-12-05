@@ -1,0 +1,121 @@
+{
+  "corpusVersion": "iluoyang-2026-12-05-v7",
+  "sources": [
+    {
+      "sourceId": "longmen-visit-order",
+      "title": "参观指南：使用方法",
+      "url": "https://www.lmsk.cn/Pwxx_id_4.html",
+      "publisher": "龙门石窟官网",
+      "publishedAt": null,
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "使用方法的大区域顺序；不采用时刻表与实时单线推断",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    }
+  ],
+  "chunks": [
+    {
+      "chunkId": "longmen-visit-order-01",
+      "contentGroupId": "longmen-visit-order",
+      "sourceId": "longmen-visit-order",
+      "areaId": "longmen",
+      "locationId": null,
+      "topics": [
+        "位置",
+        "顺序",
+        "游览",
+        "先去",
+        "路线",
+        "route",
+        "order"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "zh": "龙门官网参观指南列出景区大区域顺序：西山石窟、东山石窟、香山寺、白园。这是大区域安排，不等于每个洞窟的先后或当前折返政策；本条没有洞窟间的距离和步行时间。",
+      "en": "The official visitor guide lists the broad sequence as West Hill caves, East Hill caves, Xiangshan Temple and Bai Garden. This does not establish the order between individual caves or current backtracking rules, distances or walking times.",
+      "translation": {
+        "derivedFrom": "longmen-visit-order-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "longmen-theme-order-01",
+      "contentGroupId": "longmen-theme-order",
+      "sourceId": "paris-cultural-center",
+      "areaId": "longmen",
+      "locationId": null,
+      "topics": [
+        "奉先寺",
+        "宾阳中洞",
+        "莲花洞",
+        "位置",
+        "远吗",
+        "先去哪里",
+        "顺序",
+        "route",
+        "Fengxian",
+        "Binyang"
+      ],
+      "kind": "project_interpretation",
+      "textType": "project_paraphrase",
+      "zh": "宾阳中洞、莲花洞和奉先寺属于龙门西山的洞窟与造像。宾阳中洞、莲花洞体现北魏造像，奉先寺体现唐代造像。项目建议：若想比较时代风格，可先看宾阳中洞再看奉先寺；若重点是卢舍那大佛，可优先奉先寺。这是按兴趣组织的讲解顺序，不是核验过的最短步行路线，没有距离或耗时数据。",
+      "en": "Binyang Central Cave, Lotus Cave and Fengxian are on Longmen’s West Hill. The first two represent Northern Wei sculpture and Fengxian the Tang. A project interpretation suggests Binyang before Fengxian for stylistic comparison, or prioritising Fengxian for its main Buddha. This is an interest-based sequence, not a verified shortest walking route; no distance or duration is supplied.",
+      "translation": {
+        "derivedFrom": "longmen-theme-order-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "baima-position-01",
+      "contentGroupId": "baima-position",
+      "sourceId": "gap-baima-buildings-2023",
+      "areaId": "temple",
+      "locationId": null,
+      "topics": [
+        "山门",
+        "天王殿",
+        "前院",
+        "位置",
+        "顺序",
+        "先去",
+        "gate",
+        "hall",
+        "order"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "zh": "白马寺传统寺院中轴建筑由山门接天王殿，再有大佛殿、大雄殿、接引殿和毗卢阁。天王殿是第一重大殿；从山门进入观察前院与天王殿，可按这一建筑层次理解寺院。国际佛殿区是另一主题，本条没有它与各殿之间的实际步行距离或最省脚程顺序。",
+      "en": "White Horse Temple’s traditional axial sequence connects the gate, Heavenly Kings Hall, Great Buddha Hall, Mahavira Hall, Reception Hall and Pilu Pavilion. The Heavenly Kings Hall is the first principal hall. This gives an architectural viewing sequence, not distances or an optimised walking itinerary to the international halls.",
+      "translation": {
+        "derivedFrom": "baima-position-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "laojun-position-01",
+      "contentGroupId": "laojun-position",
+      "sourceId": "gap-lao-plaza-2026",
+      "areaId": "mountain",
+      "locationId": null,
+      "topics": [
+        "位置",
+        "山下",
+        "山上",
+        "老子文化苑",
+        "金顶",
+        "先去",
+        "route",
+        "Laozi",
+        "summit"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "zh": "老子文化苑在老君山山下，金顶建筑群在山顶，两者不是同一处广场或相邻的一组殿堂。可在山下先了解老子文化，再把山上峰林与道教建筑作为另一个游览主题；本条不保证索道运行、最短路径或上山耗时。",
+      "en": "Laozi Cultural Garden is below Mount Laojun, while the Golden Summit ensemble is on the summit. They are not one plaza or a single adjacent group of halls. A thematic visit can connect Laozi culture below with mountain scenery and summit architecture, without implying cable-car availability, an optimised route or travel duration.",
+      "translation": {
+        "derivedFrom": "laojun-position-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    }
+  ]
+}

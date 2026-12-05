@@ -1,0 +1,495 @@
+{
+  "corpusVersion": "iluoyang-2026-12-05-v5",
+  "sources": [
+    {
+      "sourceId": "baima-mct-2012",
+      "title": "白马寺",
+      "url": "https://www.mct.gov.cn/preview/special/3578/3597/201203/t20120330_235404.html",
+      "publisher": "文化部",
+      "publishedAt": "2012-03-30",
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "创建、名称、重修及建筑群正文",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "baima-india-2006",
+      "title": "印度佛殿“落户”洛阳白马寺",
+      "url": "https://in.china-embassy.gov.cn/ssygd/zyyhn/whjl/200604/t20060426_2364675.htm",
+      "publisher": "驻印度使馆转载新华社，记者王颂",
+      "publishedAt": "2006-04-26",
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "现代佛殿奠基、设计与资金；不采用文中早期抵洛纪年",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "baima-india-2020",
+      "title": "相互尊重，相互理解，搭建中印人文交流桥梁",
+      "url": "https://www.fmprc.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_677220/1206x2_677240/202008/t20200825_8010496.shtml",
+      "publisher": "外交部／孙卫东讲话",
+      "publishedAt": "2020-08-20",
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "第四点感想中2010年印度佛殿落成回忆",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "laojun-guide-2023",
+      "title": "走进老君山",
+      "url": "https://www.laojunshan.cn/nd.jsp?id=1332",
+      "publisher": "老君山景区官网，导游部王紫蕾",
+      "publishedAt": "2023-05-30",
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "山名、观看方式、金顶建筑；体验不作为天气保证",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "laojun-stone-official",
+      "title": "十里画屏",
+      "url": "https://www.laojunshan.cn/pd.jsp?id=2",
+      "publisher": "老君山景区官网",
+      "publishedAt": null,
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "简介的花岗岩峰林类别；不采用地质年代及世界之最",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "museum-about",
+      "title": "古博概况与大事记",
+      "url": "https://www.gumumuseum.com/about",
+      "publisher": "洛阳古墓博物馆",
+      "publishedAt": null,
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "概况及本页大事记第1、3项；不用运营页脚",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    },
+    {
+      "sourceId": "museum-song-2022",
+      "title": "北宋宋四郎墓",
+      "url": "https://www.gumumuseum.com/relic/205",
+      "publisher": "洛阳古墓博物馆",
+      "publishedAt": "2022-07-05",
+      "accessedAt": "2026-12-05",
+      "language": "zh",
+      "section": "发现、结构、铭砖、宴饮与庖厨图段落",
+      "reviewStatus": "main_agent_checked_selected_passages_human_review_pending"
+    }
+  ],
+  "chunks": [
+    {
+      "chunkId": "baima-origin-01",
+      "contentGroupId": "baima-origin",
+      "sourceId": "baima-mct-2012",
+      "areaId": "temple",
+      "locationId": null,
+      "topics": [
+        "白马寺",
+        "历史",
+        "第一古刹",
+        "创建",
+        "68",
+        "origin",
+        "history",
+        "first"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "创建段",
+      "zh": "白马寺位于洛阳，创建于东汉永平十一年，即公元68年。它被称为佛教传入中国后第一座官办寺院，“释源”“祖庭”强调它在中国佛教传播史中的地位。",
+      "en": "White Horse Temple in Luoyang was founded in AD 68, during the Eastern Han. The ministry describes it as the first officially established Buddhist monastery in China; its traditional titles refer to its foundational role in the transmission of Buddhism.",
+      "translation": {
+        "derivedFrom": "baima-origin-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "baima-name-01",
+      "contentGroupId": "baima-name",
+      "sourceId": "baima-mct-2012",
+      "areaId": "temple",
+      "locationId": null,
+      "topics": [
+        "白马寺",
+        "名称",
+        "为什么",
+        "白马",
+        "传说",
+        "name",
+        "legend"
+      ],
+      "kind": "source_interpretation",
+      "textType": "project_paraphrase",
+      "section": "寺名与永平求法叙事",
+      "zh": "“白马寺”的名字与白马驮经的传统故事相连：使者迎来印度僧人，用白马驮载佛经、佛像，寺名纪念白马。汉明帝梦金人后求法是这段叙事中的传说，不当作梦境已被实证。",
+      "en": "The name recalls the traditional story of a white horse carrying scriptures and images with monks arriving from India. Emperor Ming’s dream in the associated account is a legend, rather than an independently established event.",
+      "translation": {
+        "derivedFrom": "baima-name-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "baima-buildings-01",
+      "contentGroupId": "baima-buildings",
+      "sourceId": "baima-mct-2012",
+      "areaId": "temple",
+      "locationId": null,
+      "topics": [
+        "白马寺",
+        "殿堂",
+        "建筑",
+        "重修",
+        "东汉",
+        "看点",
+        "buildings",
+        "courtyards"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "建筑群与兴废重修段",
+      "zh": "白马寺多次兴废重修，创建于东汉不等于眼前殿堂都是东汉原物。主要建筑包括天王殿、大佛殿、大雄殿、接引殿、毗卢阁和齐云塔。项目导览可先看院落与殿堂组成的整体，再留意建筑和造像细节。",
+      "en": "Repeated rebuilding means the temple’s founding date does not date every surviving building. Major structures include the Heavenly Kings Hall, Great Buddha Hall, Mahavira Hall, Reception Hall, Pilu Pavilion and Qiyun Pagoda. A project viewing suggestion is to consider courtyards and halls together before individual details.",
+      "translation": {
+        "derivedFrom": "baima-buildings-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "baima-indian-hall-01",
+      "contentGroupId": "baima-indian-hall",
+      "sourceId": "baima-india-2006",
+      "areaId": "temple",
+      "locationId": "exchange",
+      "topics": [
+        "白马寺",
+        "国际佛殿",
+        "印度佛殿",
+        "圆形佛塔",
+        "文化交流",
+        "Indian",
+        "international",
+        "exchange"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "2006奠基与设计",
+      "zh": "白马寺印度佛殿是现代中印文化交流项目，2006年举行奠基，方案和资金由印方提供，主体为圆形佛塔。观察时可留意圆形塔体与寺院殿堂的形态差别。这不是东汉原建佛殿，也不能由印度佛殿资料推断泰国、缅甸佛殿的细节。",
+      "en": "The Indian hall is a modern cultural-exchange project: its foundation ceremony took place in 2006, with design and funding supplied by India and a circular stupa as its main form. Its silhouette offers a comparison with the temple halls. It is not an Eastern Han original; this account does not describe the Thai or Myanmar halls.",
+      "translation": {
+        "derivedFrom": "baima-indian-hall-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "laojun-name-01",
+      "contentGroupId": "laojun-name",
+      "sourceId": "laojun-guide-2023",
+      "areaId": "mountain",
+      "locationId": null,
+      "topics": [
+        "老君山",
+        "洛阳",
+        "栾川",
+        "山名",
+        "道教",
+        "老子",
+        "Laojun",
+        "name",
+        "Taoism"
+      ],
+      "kind": "source_interpretation",
+      "textType": "project_paraphrase",
+      "section": "开头山名段",
+      "zh": "洛阳栾川的老君山原名景室山，山名联系太上老君在此修炼的传说。可从山岳景观与道教文化两条线认识它；传说不等于已证实老子的实际行踪。",
+      "en": "Mount Laojun in Luanchuan, Luoyang, was formerly called Jingshi Mountain. Its name is associated with a tradition about Lord Lao practising there. Landscape and Daoist culture provide two ways to understand the site; the tradition does not establish Laozi’s actual movements.",
+      "translation": {
+        "derivedFrom": "laojun-name-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "laojun-golden-summit-01",
+      "contentGroupId": "laojun-golden-summit",
+      "sourceId": "laojun-guide-2023",
+      "areaId": "mountain",
+      "locationId": "summit",
+      "topics": [
+        "老君山",
+        "金顶",
+        "建筑",
+        "五母金殿",
+        "亮宝台",
+        "玉皇顶",
+        "古建筑",
+        "golden",
+        "summit",
+        "buildings"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "金顶末段",
+      "zh": "老君山金顶是一组依山顶布置的道教建筑，包括五母金殿、亮宝台、玉皇顶、钟鼓楼和南天门等，采用明清皇家宫殿式建筑形式。可把建筑轮廓与山势一起看；采用古代样式不等于全部为明清原建，本文未给逐栋建造年表。",
+      "en": "The Golden Summit is a Daoist architectural ensemble including Wumu Golden Hall, Liangbao Terrace, Yuhuang Summit, bell and drum towers and Nantian Gate. The guide describes Ming–Qing imperial-palace styling. Compare the architecture’s silhouette with the peaks; styling alone does not establish construction dates.",
+      "translation": {
+        "derivedFrom": "laojun-golden-summit-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "laojun-gallery-01",
+      "contentGroupId": "laojun-gallery",
+      "sourceId": "laojun-stone-official",
+      "areaId": "mountain",
+      "locationId": "gallery",
+      "topics": [
+        "老君山",
+        "十里画屏",
+        "石林",
+        "峰林",
+        "花岗岩",
+        "gallery",
+        "granite",
+        "peaks"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "简介",
+      "zh": "十里画屏又称石林，是老君山的花岗岩峰林景观。观看对象是形态各异、连续展开的山峰与山谷，而非绘画展板；项目建议留意峰林轮廓的变化。",
+      "en": "The Ten-Mile Gallery, also called the Stone Forest, is a granite peak-forest landscape at Mount Laojun. Its varied peaks and valleys form the visual subject, rather than literal painted panels. A project suggestion is to compare the changing outlines of the peaks.",
+      "translation": {
+        "derivedFrom": "laojun-gallery-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "laojun-viewing-01",
+      "contentGroupId": "laojun-viewing",
+      "sourceId": "laojun-guide-2023",
+      "areaId": "mountain",
+      "locationId": "gallery",
+      "topics": [
+        "老君山",
+        "十里画屏",
+        "观景",
+        "看点",
+        "云海",
+        "日落",
+        "view",
+        "landscape",
+        "sunset"
+      ],
+      "kind": "source_interpretation",
+      "textType": "project_paraphrase",
+      "section": "沿途与十里画屏段",
+      "zh": "景区导游文章用沿途景致不断变化解释“十里画屏”的画意。项目导览可依次关注整体山势、峰林形态与金顶轮廓。文中的云雾、晚霞是游览体验描写，不能保证任何日期都会出现，也不提供当前亮灯或索道时间。",
+      "en": "The guide evokes a sequence of changing mountain scenes in explaining the gallery imagery. A project interpretation can connect the mountain outline, peak shapes and summit architecture. Clouds and sunset colours in the account are experiences, not forecasts or current lighting and cable-car schedules.",
+      "translation": {
+        "derivedFrom": "laojun-viewing-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "museum-identity-01",
+      "contentGroupId": "museum-identity",
+      "sourceId": "museum-about",
+      "areaId": "museum",
+      "locationId": null,
+      "topics": [
+        "古墓博物馆",
+        "古代艺术博物馆",
+        "河南古代壁画馆",
+        "名称",
+        "name",
+        "museum"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "概况与大事记第3项",
+      "zh": "官网现称洛阳古墓博物馆（河南古代壁画馆）。大事记记载2008年更名为洛阳古代艺术博物馆，2011年加挂河南古代壁画馆牌子；旧名称不是另一家馆。恢复现名的确切日期本条不提供。",
+      "en": "The official site uses Luoyang Ancient Tombs Museum (Henan Ancient Murals Museum). Its chronology records the Ancient Art Museum name in 2008 and the additional murals-museum title in 2011. These names do not identify separate museums; this note does not date the return to the present name.",
+      "translation": {
+        "derivedFrom": "museum-identity-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "museum-exhibitions-01",
+      "contentGroupId": "museum-exhibitions",
+      "sourceId": "museum-about",
+      "areaId": "museum",
+      "locationId": null,
+      "topics": [
+        "古墓博物馆",
+        "展览",
+        "看点",
+        "墓葬",
+        "壁画",
+        "雕砖",
+        "visit",
+        "exhibitions",
+        "murals"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "概况展陈分项",
+      "zh": "馆内内容包括历代墓葬、北魏帝陵和宋金雕砖，兼看墓葬文化、墓室空间及壁画。导览可从建筑、图像、铭文三个入口观察古人的生活表达与精神愿望。",
+      "en": "The museum presents tombs across periods, Northern Wei imperial burial and Song–Jin carved bricks, bringing together burial culture, spaces and murals. A project viewing approach compares architecture, images and inscriptions as expressions of life and belief.",
+      "translation": {
+        "derivedFrom": "museum-exhibitions-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "museum-relocation-01",
+      "contentGroupId": "museum-relocation",
+      "sourceId": "museum-about",
+      "areaId": "museum",
+      "locationId": null,
+      "topics": [
+        "古墓博物馆",
+        "搬迁",
+        "复原",
+        "原址",
+        "1987",
+        "original",
+        "relocated",
+        "reconstruction"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "大事记建馆段",
+      "zh": "古墓博物馆1987年建成开放，典型墓葬陈列包含搬迁复原的墓葬，不能把馆内墓室一概说成原址。馆方另记景陵发掘保护史，具体展品应按各自记录理解。",
+      "en": "The museum opened in 1987 and its representative tomb collection includes relocated and reassembled tombs. The site also records the investigation and conservation of Jingling. Individual displays require their own records; not every tomb is in its original location.",
+      "translation": {
+        "derivedFrom": "museum-relocation-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "museum-song-structure-01",
+      "contentGroupId": "museum-song-structure",
+      "sourceId": "museum-song-2022",
+      "areaId": "museum",
+      "locationId": "murals",
+      "topics": [
+        "宋四郎墓",
+        "北宋",
+        "墓室",
+        "八角",
+        "仿木",
+        "结构",
+        "Song Silang",
+        "tomb",
+        "structure"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "发现与结构段",
+      "zh": "北宋宋四郎墓1983年发现于新安县李村，是仿木结构砖室墓，含墓道、墓门、甬道和墓室。墓室八角形，砖柱、斗拱和砖雕门窗营造建筑感。可先看墓室如何以砖模仿地上居所。",
+      "en": "Song Silang’s Northern Song tomb was discovered in Licun, Xin’an, in 1983. Its brick construction imitates timber architecture and includes an approach, entrance, passage and octagonal chamber. Brick columns, brackets, doors and windows offer clues to its architectural imagery.",
+      "translation": {
+        "derivedFrom": "museum-song-structure-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "museum-song-scenes-01",
+      "contentGroupId": "museum-song-scenes",
+      "sourceId": "museum-song-2022",
+      "areaId": "museum",
+      "locationId": "murals",
+      "topics": [
+        "宋四郎墓",
+        "壁画",
+        "宴饮",
+        "厨房",
+        "开芳宴",
+        "夫妇对饮",
+        "庖厨",
+        "吃饭",
+        "murals",
+        "banquet",
+        "kitchen"
+      ],
+      "kind": "source_interpretation",
+      "textType": "project_paraphrase",
+      "section": "壁画与开芳宴段",
+      "zh": "宋四郎墓的主体壁画为“夫妇对饮图”，又称“开芳宴”，还有庖厨、杂剧等题材。馆方将宴饮图解释为家庭和美、夫妻相爱的愿望；可联系厨房和表演图像欣赏，不当作某场真实宴会的逐项实录。",
+      "en": "The principal mural shows a couple at a banquet, also called Kaifangyan; other subjects include kitchen work and theatrical performance. The museum interprets the banquet as wishes for marital and family harmony. These linked subjects are not a documentary record of one particular meal.",
+      "translation": {
+        "derivedFrom": "museum-song-scenes-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    },
+    {
+      "chunkId": "baima-indian-completion-01",
+      "contentGroupId": "baima-indian-completion",
+      "sourceId": "baima-india-2020",
+      "areaId": "temple",
+      "locationId": "exchange",
+      "topics": [
+        "白马寺",
+        "印度佛殿",
+        "2010",
+        "落成",
+        "international",
+        "inauguration",
+        "built"
+      ],
+      "kind": "fact",
+      "textType": "project_paraphrase",
+      "section": "第四点感想",
+      "zh": "孙卫东在外交部刊载的讲话中回忆，白马寺印度风格佛殿于2010年举行落成典礼。他将佛殿大门的观感与印度桑奇大塔联系起来；这是当事人的观赏描述，可作为建筑比较的线索。",
+      "en": "In a speech published by the Foreign Ministry, Sun Weidong recalls the Indian hall’s inauguration in 2010. His comparison of its gateway with Sanchi Stupa is a personal observation and a possible architectural viewing clue.",
+      "translation": {
+        "derivedFrom": "baima-indian-completion-01:zh",
+        "status": "project_translation_agent_checked_human_review_pending"
+      }
+    }
+  ],
+  "terminology": [
+    {
+      "canonical": "白马寺",
+      "aliases": [
+        "White Horse Temple",
+        "Baima Temple",
+        "Baimasi"
+      ]
+    },
+    {
+      "canonical": "老君山",
+      "aliases": [
+        "Laojun Mountain",
+        "Mount Laojun",
+        "Laojunshan"
+      ]
+    },
+    {
+      "canonical": "十里画屏",
+      "aliases": [
+        "Ten-Mile Gallery",
+        "Shili Huaping"
+      ]
+    },
+    {
+      "canonical": "洛阳古墓博物馆",
+      "aliases": [
+        "Luoyang Ancient Tombs Museum",
+        "Luoyang Museum of Ancient Tombs",
+        "古代艺术博物馆",
+        "河南古代壁画馆"
+      ]
+    },
+    {
+      "canonical": "宋四郎墓",
+      "aliases": [
+        "Song Silang Tomb",
+        "Song Silang",
+        "宋四郎"
+      ]
+    }
+  ]
+}

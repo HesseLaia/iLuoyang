@@ -1,0 +1,29 @@
+{
+  "name": "cultural-researcher",
+  "type": "sub-agent",
+  "version": "1.2",
+  "runtime": "Codex collaboration tools",
+  "instructionsFile": "extensions/cultural-researcher/instructions.md",
+  "registration": "Main agent reads the instructions file and passes its content plus the concrete assignment as the message argument to collaboration.spawn_agent. This manifest is a project record; it is not automatically loaded by the runtime.",
+  "invocationTemplate": {
+    "tool": "collaboration.spawn_agent",
+    "arguments": {
+      "task_name": "cultural_source_research",
+      "fork_turns": "all",
+      "message": "Read extensions/cultural-researcher/instructions.md and follow that research role. Read the current RAG flow and corpus documents. Research the location and questions supplied by the main agent, and write only the assigned review draft. Report provenance, useful new information, and evidence limitations. Do not modify production corpus or code."
+    }
+  },
+  "modelSelection": "inherit the main agent; no explicit model or reasoning override",
+  "capabilitiesUsed": [
+    "web search",
+    "source reading",
+    "local project file reading",
+    "assigned draft writing"
+  ],
+  "productionCorpusWrite": false,
+  "paidModelApiUse": false,
+  "reviewOwner": "main agent",
+  "firstObservedTask": "/root/fengxian_research",
+  "firstOutput": "docs/FENGXIAN_RESEARCH_DRAFT.md",
+  "workflowFile": "docs/RAG_RESEARCH_AND_EVALUATION.md"
+}
