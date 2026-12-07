@@ -57,7 +57,7 @@ class CoreTests(unittest.TestCase):
 
     def test_cross_page_history_can_rewrite(self):
         foreign = [{'areaId': 'longmen', 'locationId': 'fengxian', 'role': 'user', 'content': 'Who is Lushena?'}]
-        with patch.object(rag, 'retrieve', return_value=([], {})) as retrieval, patch.object(rag, 'chat', return_value=('{"query":"Lushena Buddha height"}', {})) as upstream:
+        with patch.object(rag, 'retrieve', return_value=([], {})) as retrieval, patch.object(rag, 'chat', return_value=('{"query":"Lushena Buddha height"}', {})) as upstream, patch.object(rag, 'model_supplement', return_value={}):
             rag.answer('museum', 'murals', 'How tall is he?', history=foreign)
             upstream.assert_called_once()
             self.assertEqual(retrieval.call_args.args[0], 'Lushena Buddha height')
@@ -66,7 +66,7 @@ class CoreTests(unittest.TestCase):
     def test_same_location_followup_rewrites(self):
         history = [{'areaId': 'longmen', 'locationId': 'fengxian', 'role': 'user', 'content': 'Who is the Buddha?'}]
         with patch.object(rag, 'chat', return_value=('{"query":"Lushena Buddha meaning"}', {})), \
-                patch.object(rag, 'retrieve', return_value=([], {})) as retrieval:
+                patch.object(rag, 'retrieve', return_value=([], {})) as retrieval, patch.object(rag, 'model_supplement', return_value={'answerLanguage':'en'}):
             result = rag.answer('longmen', 'fengxian', 'Why?', history=history)
             self.assertEqual(result['answerLanguage'], 'en')
             self.assertEqual(retrieval.call_args.args[0], 'Lushena Buddha meaning')

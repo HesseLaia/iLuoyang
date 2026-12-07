@@ -139,7 +139,7 @@ export default function Home() {
   return <>
     <Suspense fallback={null}><UrlStateSync onChange={syncUrl} /></Suspense>
     <header className="header guide-header">
-      <Link className="brand" href="/" aria-label="iLuoyang 首页"><span className="seal">洛</span><span>iLuoyang<small>洛阳文化漫游</small></span></Link>
+      <Link className="brand site-brand" href="/" aria-label="iLuoyang 首页"><span className="seal">洛</span><span>iLuoyang<small>洛阳文化漫游</small></span></Link>
       <nav aria-label="主导航"><Link href="/">探索洛阳</Link><button onClick={() => setDialog('about')}>关于漫游</button></nav>
       <SiteNavigation currentPlace={place?.id} currentStop={stop?.id} onOpen={stopSpeech} />
     </header>

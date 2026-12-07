@@ -58,6 +58,89 @@
 .im-refined .im-media-viewport{max-height:330px;overflow:auto;overscroll-behavior:contain;touch-action:pan-x pan-y;background:#0e1d17}
 .im-refined .im-media-viewport img{display:block;width:100%;max-width:none;height:auto;user-select:none}
 .im-refined .im-media-viewport.is-zoomed img{width:250%}
+.im-refined .im-media-crop-frame{position:relative;width:100%;overflow:hidden}
+.im-refined .im-media-crop-frame>img{position:absolute;max-width:none;height:auto}
+.im-refined .im-media-viewport.has-crop.is-zoomed>img{width:100%}
 .im-refined .im-media>a{display:block;padding:10px 14px;color:#c4b78d;font-size:10px;text-decoration:underline;text-underline-offset:3px}
 .im-refined .im-media>p{padding:14px;font-size:12px}
 @media(max-width:760px){.im-refined .im-media-viewport{max-height:270px}.im-refined .im-location{max-width:40vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+
+/* Fengxian extended descriptions; other guides retain their existing layout. */
+.im-refined[data-guide="longmen"] .im-fengxian-prose .im-story-text{font-size:14px;line-height:2;text-align:left}
+.im-refined[data-guide="longmen"] .im-fengxian-prose .im-story-text+.im-story-text{margin-top:16px}
+
+/* Native language menu: a compact, keyboard- and touch-accessible dropdown. */
+.im-language{display:inline-flex;align-items:center;gap:5px;flex:none;min-height:35px;border:1px solid #d4c79d55;border-radius:5px;background:#17221988;color:#e6dfc6;padding:0 7px;font:11px Georgia,serif}
+.im-language select{appearance:auto;max-width:90px;border:0;background:transparent;color:inherit;font:inherit;min-height:33px;cursor:pointer;outline-offset:3px;padding:0 2px}
+.im-language option{background:#20382e;color:#f3ecd6}
+.im-language:focus-within{outline:2px solid #d4c79d;outline-offset:3px}
+.im-refined .im-story-top>.im-language{margin-left:auto;margin-right:9px;min-height:29px}
+.im-refined .im-story-top .im-language select{min-height:29px}
+.im-refined[lang=en] .im-heading{max-width:min(540px,47vw)}
+.im-refined[lang=en] .im-heading h1{font-size:clamp(22px,2.4vw,35px);line-height:1.25;letter-spacing:.02em}
+.im-refined[lang=en] .im-story h2{letter-spacing:.01em;line-height:1.2}
+.im-refined[lang=en] .im-story-text{letter-spacing:0;line-height:1.85}
+.im-refined[lang=en] .im-location{letter-spacing:.4px;max-width:38vw}
+.im-refined[lang=en] .im-entrance h1{font-size:clamp(30px,5vw,70px);letter-spacing:.02em}
+@media(max-width:760px){
+  .im-refined .im-header-actions{gap:7px}
+  .im-language{gap:3px;padding:0 4px;font-size:10px;min-height:32px}
+  .im-language select{min-height:30px;max-width:74px}
+  .im-refined .im-brand small{letter-spacing:1px}
+  .im-refined[lang=en] .im-heading{max-width:80vw}
+  .im-refined[lang=en] .im-heading h1{font-size:23px}
+  .im-refined[lang=en] .im-entrance h1{font-size:36px}
+  .im-refined[lang=en] .im-header .im-brand small{font-size:6px;letter-spacing:.2px}
+}
+@media(max-width:390px){.im-refined .im-brand>span{display:none}.im-refined .im-brand>div{font-size:17px}.im-refined .im-header-actions{gap:6px}.im-refined .im-header{padding-left:14px;padding-right:14px}}
+.im-scene {
+  --serif: var(--body-song);
+  --sans: var(--body-song);
+  font-family: var(--body-song);
+}
+.im-scene :is(h1, h2, h3, p, figcaption, button, a, select, input, .im-language, .im-language select, .im-brand div, .im-pin-label small, .im-views button small, .im-counter) {
+  font-family: var(--body-song);
+}
+.im-scene h1:lang(zh) { font-family: var(--body-song); }
+.im-scene .im-world-photo > img { object-fit: cover; }
+.im-scene .im-world-photo-study {
+  background: radial-gradient(ellipse at center, #685949, #393127 80%);
+}
+.im-scene .im-world-photo-study > img { object-fit: contain; }
+
+.im-world-laojun { --mural-grade: saturate(1.1) contrast(.95) brightness(1.1); }
+.im-world-museum { --mural-grade: saturate(1.12) contrast(.92) brightness(1.18); }
+.im-world-whitehorse { --mural-grade: saturate(1.05) contrast(.96) brightness(1.07); }
+
+.im-scene :is(.im-world-laojun, .im-world-museum, .im-world-whitehorse) > img {
+  filter: var(--mural-grade);
+}
+.im-scene :is(.im-world-laojun, .im-world-museum, .im-world-whitehorse)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 48% 40%, #ffe5b52b, #fff0d10d 48%, transparent 76%);
+  pointer-events: none;
+}
+.im-refined[data-guide]:not([data-guide="longmen"]) .im-shade {
+  background: linear-gradient(180deg, #1a1b178f, transparent 26%, transparent 71%, #191b188c);
+}
+.im-refined[data-guide]:not([data-guide="longmen"]) .im-light {
+  background: radial-gradient(circle 170px at var(--light-x,50%) var(--light-y,45%), #ffebc00d 5%, #32291b3b 56%, #201c17bc 100%);
+}
+
+.im-refined .im-heading {
+  text-shadow: 0 1px 2px #17120ee8, 0 2px 5px #17120e80;
+}
+.im-refined .im-heading h1 {
+  -webkit-text-stroke: 1px #2b211bb3;
+  paint-order: stroke fill;
+}
+.im-refined .im-heading p {
+  color: #fff8ed;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  line-height: 1.55;
+}
+.im-refined .im-heading .im-kicker { font-weight: 600; }

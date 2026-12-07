@@ -1,0 +1,218 @@
+{
+  "museum": {
+    "placeId": "museum",
+    "stopId": "murals",
+    "title": "宋四郎墓壁画",
+    "kicker": "SONG SILANG / STORIES ON THE WALL",
+    "motto": "壁上人间",
+    "line": "从一场家宴，走近宋人的日常想象。",
+    "source": {
+      "title": "洛阳古墓博物馆 · 宋四郎墓",
+      "url": "https://www.gumumuseum.com/relic/205"
+    },
+    "scenes": [
+      {
+        "title": "宋四郎墓 · 壁上生活",
+        "short": "墓室与壁画",
+        "image": "/scenes/songsilang-feast-clear.jpg",
+        "alt": "宋四郎墓夫妇对饮图实拍：中央帷幔、桌案与两侧人物，墙面有明显残损",
+        "initial": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        },
+        "minZoom": 1.02,
+        "maxZoom": 1.4,
+        "subtitle": "真实照片保留了壁画现存的残损。热点位置用于组织讲解。",
+        "credit": "宋四郎墓壁画实拍 · Gary Todd / Wikimedia Commons · CC0",
+        "notice": "真实照片保留了壁画现存的残损。热点位置用于组织讲解。",
+        "points": [
+          {
+            "id": "feast",
+            "title": "夫妇对饮图",
+            "en": "A BANQUET ON THE WALL",
+            "x": 0.5,
+            "y": 0.62,
+            "note": "在实拍原作中观察帷幔下的家宴",
+            "body": "宋四郎墓正对墓门的一壁绘有“夫妇对饮图”，又称“开芳宴”，是整墓壁画的主体。画中夫妇分坐两侧，桌上陈列果品与酒器，并有侍从相伴。请看下方实拍照片，先找帷幔和桌案，再辨认人物。",
+            "look": "留意现存的帷幔和桌案。",
+            "question": "这幅壁画为什么叫夫妇对饮图？",
+            "media": [
+              {
+                "image": "/scenes/songsilang-feast-clear.jpg",
+                "alt": "宋四郎墓夫妇对饮图实拍：中央帷幔、桌案与两侧人物，墙面有明显残损",
+                "credit": "实拍摄影：Gary Todd / Wikimedia Commons · CC0；保留原有残损，未用 AI 补画",
+                "url": "https://commons.wikimedia.org/wiki/File:Northern_Song_Fresco_Tomb_of_Song_Silang_03.jpg"
+              }
+            ],
+            "sources": [
+              {
+                "title": "洛阳古墓博物馆 · 宋四郎墓",
+                "url": "https://www.gumumuseum.com/relic/205"
+              }
+            ]
+          },
+          {
+            "id": "daily-life",
+            "title": "壁画里的日常",
+            "en": "IMAGINING EVERYDAY LIFE",
+            "x": 0.24,
+            "y": 0.66,
+            "note": "把家宴放回整间墓室的叙事中",
+            "body": "博物馆介绍，墓室其他墙面还绘有交租、庖厨、杂剧和牡丹等题材，生活场景与砖雕门窗共同组织空间。这些画面展示的是墓葬中的生活表达，不能直接当作所有宋人生活的完整记录。",
+            "look": "在馆方资料中查找其他墙面的题材。",
+            "question": "墓室里为什么会画日常生活？",
+            "sources": [
+              {
+                "title": "洛阳古墓博物馆 · 宋四郎墓",
+                "url": "https://www.gumumuseum.com/relic/205"
+              }
+            ]
+          },
+          {
+            "id": "brick-room",
+            "title": "砖室里的宅院",
+            "en": "A HOUSE BUILT IN BRICK",
+            "x": 0.76,
+            "y": 0.29,
+            "note": "从壁画向上看，发现砖雕门窗与斗拱",
+            "body": "宋四郎墓为仿木结构砖室墓，墓室平面呈八角形，转角砌砖柱，柱上有砖雕斗拱。砖砌构件与彩绘共同营造近似宅院的空间感，壁画并非孤立悬挂的画作。",
+            "look": "对比实拍中上部的砖雕与下方壁画，观察它们怎样分隔墙面。生成背景的尺寸与纹样不作为复原依据。",
+            "question": "墓室的砖雕和壁画有什么关系？",
+            "media": [
+              {
+                "image": "/scenes/songsilang-brackets-clear.jpg",
+                "alt": "宋四郎墓仿木构砖雕斗拱与彩绘实拍",
+                "credit": "实拍摄影：Gary Todd / Wikimedia Commons · CC0；未经 AI 重绘",
+                "url": "https://commons.wikimedia.org/wiki/File:Northern_Song_Fresco_Tomb_of_Song_Silang_07.jpg"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "museum-jingling": {
+    "placeId": "museum",
+    "stopId": "jingling",
+    "title": "北魏宣武帝景陵地宫",
+    "kicker": "JINGLING / A NORTHERN WEI IMPERIAL TOMB",
+    "motto": "邙山之下",
+    "line": "从地表陵冢走向地下空间，了解景陵如何被辨识。",
+    "source": {
+      "title": "洛阳古墓博物馆 · 北魏宣武帝景陵",
+      "url": "https://www.gumumuseum.com/about"
+    },
+    "scenes": [
+      {
+        "title": "景陵 · 地面入口",
+        "short": "景陵入口",
+        "image": "/scenes/museum/jingling-entrance-enhanced.png",
+        "alt": "景陵地面入口实拍",
+        "credit": "景陵入口实拍 · 用户提供，AI 清晰度增强",
+        "initial": {
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.04
+        },
+        "minZoom": 1.02,
+        "maxZoom": 1.42,
+        "points": [
+          {
+            "id": "entrance",
+            "x": 0.5,
+            "y": 0.51,
+            "title": "景陵入口",
+            "en": "Jingling Entrance",
+            "note": "从地面入口走向地宫",
+            "body": "这里是景陵在地面的入口。切换到地宫总览，可以继续观察墓室。",
+            "bodyEn": "This is the above-ground entrance to Jingling. Switch to the underground overview to explore the chamber.",
+            "sources": [
+              {
+                "title": "洛阳古墓博物馆 · 北魏宣武帝景陵",
+                "url": "https://www.gumumuseum.com/about"
+              }
+            ],
+            "look": "",
+            "question": ""
+          }
+        ]
+      },
+      {
+        "title": "景陵 · 地下空间",
+        "short": "地宫总览",
+        "image": "/scenes/museum/jingling-chamber-clear.jpg",
+        "alt": "北魏宣武帝景陵墓室内景实拍",
+        "credit": "景陵墓室实拍 · Gary Todd，CC0",
+        "notice": "主画面为景陵墓室实拍。光点按讲解顺序布置。",
+        "initial": {
+          "x": 0.5,
+          "y": 0.46,
+          "zoom": 1.1
+        },
+        "minZoom": 1.02,
+        "maxZoom": 1.42,
+        "points": [
+          {
+            "id": "mound",
+            "x": 0.3,
+            "y": 0.48,
+            "title": "地表陵冢",
+            "en": "The Burial Mound",
+            "note": "从地上的大冢进入景陵的故事",
+            "body": "景陵位于博物馆西侧。认识这处遗址，可以先把地表的陵冢和下方的遗存放在一起理解。地上的大冢提供了辨认陵址的线索，地下空间则是考古发掘和展陈解释关注的部分。",
+            "bodyEn": "Jingling lies on the west side of the museum. Consider the mound above ground and the remains below together. The mound provides a clue to the mausoleum’s location, while the underground remains are studied through excavation and interpreted in the museum.",
+            "sources": [
+              {
+                "title": "洛阳古墓博物馆 · 北魏宣武帝景陵",
+                "url": "https://www.gumumuseum.com/about"
+              }
+            ],
+            "look": "",
+            "question": ""
+          },
+          {
+            "id": "identification",
+            "x": 0.49,
+            "y": 0.47,
+            "title": "发掘与辨识",
+            "en": "Excavation and Identification",
+            "note": "1991 年的抢救性发掘",
+            "body": "1991 年，洛阳古墓博物馆和中国社会科学院考古研究所的考古人员对馆西的大冢开展抢救性发掘，确认这里是北魏宣武帝的景陵。主画面是墓室内景实拍，陵址的辨识过程可对照馆方发掘记录。",
+            "bodyEn": "In 1991, archaeologists from the museum and the Institute of Archaeology of the Chinese Academy of Social Sciences carried out a rescue excavation and identified the mound as the mausoleum of Emperor Xuanwu of the Northern Wei. The main view shows the inner chamber. The museum’s excavation record documents its identification.",
+            "sources": [
+              {
+                "title": "洛阳古墓博物馆 · 建馆与景陵发掘记录",
+                "url": "https://www.gumumuseum.com/detail/294"
+              },
+              {
+                "title": "景陵墓室实拍 · Gary Todd，CC0",
+                "url": "https://commons.wikimedia.org/wiki/File:Northern_Wei_Tomb_of_Emperor_Xuanwu,_499-515_AD_(07)_-_Inner_Chamber.jpg"
+              }
+            ],
+            "look": "",
+            "question": ""
+          },
+          {
+            "id": "exhibition",
+            "x": 0.7,
+            "y": 0.49,
+            "title": "帝陵展区",
+            "en": "The Imperial Mausoleum Exhibition",
+            "note": "把景陵放回古墓博物馆的展陈中",
+            "body": "景陵构成博物馆北魏帝王陵展区的重要部分。与馆内集中陈列的历代墓葬相比，这里从一处帝陵遗址展开，便于对照不同墓葬的规模、地表标志和展示方式。",
+            "bodyEn": "Jingling is central to the museum’s Northern Wei imperial mausoleum exhibition. It offers a point of comparison with the museum’s display of tombs from other periods, particularly in scale, above-ground features, and exhibition context.",
+            "sources": [
+              {
+                "title": "洛阳市人民政府 · 古墓博物馆展区介绍",
+                "url": "https://www.ly.gov.cn/public-jc/2024/06-13/6103.html"
+              }
+            ],
+            "look": "",
+            "question": ""
+          }
+        ]
+      }
+    ]
+  }
+}

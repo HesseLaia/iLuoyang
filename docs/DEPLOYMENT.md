@@ -1,47 +1,92 @@
-# GitHub Pages 部署
+# 运行与部署
 
-本仓库根目录是 `GroupProject`，网站位于 `prototype/`。自动部署工作流已经指定在 `prototype/` 内安装依赖与构建，不要再单独给这个子文件夹建立另一层仓库。
+更新：2026-12-07。仓库根目录管理整个项目，Next.js 在 `prototype/`，FastAPI 在 `backend/`。不需要重新创建 GitHub 仓库或 remote。
 
-## 第一次发布
+## 本地首次准备
 
-1. 在 GitHub 创建空仓库，建议名称 `iLuoyang`。使用 GitHub Free 时选择 Public，以使用 GitHub Pages。不要预先生成 README、gitignore 或 license，避免与本地首次提交冲突。
-2. 将本地项目提交并推送到仓库 `main` 分支。
-3. 在 GitHub 仓库打开 **Settings → Pages → Build and deployment → Source**，选择 **GitHub Actions**。
-4. 打开 **Actions → Deploy iLuoyang to GitHub Pages**。如果首次推送发生在设置 Pages 之前，可在此点击 **Run workflow** 重新运行。
-5. 等待 build 和 deploy 都成功。从 **Settings → Pages** 或部署记录获取网站地址。
-
-当前已创建的仓库：`https://github.com/HesseLaia/iLuoyang.git`。
-
-本地仓库已初始化为 `main`。在电脑的 PowerShell 中运行以下命令，将已准备好的文件提交、上传：
+使用 Node.js 24 和 Python 3.11+。
 
 ```powershell
-cd C:\Users\86137\Desktop\5120\GroupProject
-git remote add origin https://github.com/HesseLaia/iLuoyang.git
-git add .
-git commit -m "Initial iLuoyang prototype"
-git push -u origin main
+python -m venv backend/.venv
+backend/.venv/Scripts/python -m pip install -r backend/requirements.lock.txt
+Copy-Item backend/.env.example backend/.env
+cd prototype
+npm ci
 ```
 
-若 Git 提示登录，按 Git Credential Manager 的提示完成 GitHub 登录，无需将密码或令牌发到聊天中。若提示 origin 已存在，使用 `git remote -v` 检查已有地址，勿盲目覆盖。
+只有尚无 `.env` 时才复制；本机已有配置时不要覆盖。将 DeepSeek 和硅基流动密钥填入 `backend/.env`，不要写进前端或提交 Git。
 
-首次上传后，按上述步骤将 Pages 的 Source 设为 GitHub Actions。首次任务若因尚未启用 Pages 而失败，设置完成后在 Actions 页面重新运行。
+从仓库根目录构建索引并启动：
 
-成功后的预期地址：`https://hesselaia.github.io/iLuoyang/`；最终以 GitHub Pages 显示的地址为准。
+```powershell
+backend/.venv/Scripts/python backend/scripts/build_index.py
+backend/.venv/Scripts/python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000
+```
 
-默认仓库网站地址为 `https://你的用户名.github.io/仓库名/`。工作流会自动读取仓库名称作为路径前缀，图片、脚本和导航无需手动修改。后续每次推送到 `main` 会自动更新网站。
+另开终端：
 
-## 本地与线上
+```powershell
+cd prototype
+npm run dev -- --port 5120
+```
 
-本地运行依然使用 `cd prototype`、`npm run dev`，默认不设置路径前缀。
+默认本地允许 3000、5120、5121、5122 的 localhost/127.0.0.1 来源。显式配置的 `CORS_ORIGINS` 会替换默认值；新增端口需同时更新它。
 
-网站采用静态导出，Pages 仅托管页面和静态资源。当前预设问答可正常展示，未来真实 AI 接入需要单独的后端；不能将 API 密钥放入前端或 `NEXT_PUBLIC_` 环境变量。
+## Render 后端（现有服务）
 
-## 发布后抽查
+保持现有 `iluoyang` 服务，分支 `main`。Root Directory 留空。
 
-- 首页四栏和图片是否显示。
-- 龙门石窟 → 奉先寺 → 点亮 → 远观／近观切换是否正常。
-- “全部景点”是否能切换到其他景区的图文内容。
-- 直接刷新 `/immersive/`、`/explore/` 子页面是否正常。
-- 手机打开链接时是否可操作。
+| 配置 | 值 |
+| --- | --- |
+| Runtime | Python 3 |
+| Python 版本 | 环境变量 `PYTHON_VERSION=3.11.11` |
+| Build Command | `pip install -r backend/requirements.lock.txt && python backend/scripts/build_index.py` |
+| Start Command | `python -m uvicorn backend.app:app --host 0.0.0.0 --port $PORT --workers 1` |
+| Health Check | `/health` |
 
-参考视频、参考图片、旧 ZIP、临时分析、依赖和构建缓存均由根目录 `.gitignore` 排除。网页实际使用的两张场景图片和 `docs/` 会上传。
+环境变量以 `backend/.env.example` 为清单；Render 不会读取你电脑上的 `.env`。
+
+- `EMBEDDING_BASE_URL=https://api-st.siliconflow.cn/v1`。此官方备用入口已在此前部署中解决原入口对 Render 持续返回 429 的问题；保留现有配置。
+- `EMBEDDING_MODEL=BAAI/bge-m3`，密钥继续用原硅基流动账号密钥。
+- DeepSeek 配置沿用现有服务；所有模型密钥只保存在后端。
+- `CORS_ORIGINS` 至少包含 `https://hesselaia.github.io`，不包含 `/iLuoyang/` 路径。需要本地前端访问时同时列出本地来源。
+- `DEMO_MAX_REQUESTS` 默认 20，含失败的生成尝试。可按本次体验需要明确调高（如 200）；每次进程重启归零。继续保持单 worker；此限制不是共享或持久化账本。
+
+索引在构建时生成，跟随该部署使用；更新语料后要重新构建。无需上传本地 `backend/artifacts/`。`/health` 为 200 且 `indexExists=true` 只证明服务和文件存在，仍需实际问答检查上游模型。
+
+## GitHub Pages 前端
+
+仓库 Settings → Pages 的 Source 保持 GitHub Actions。推送 `main` 后，`.github/workflows/pages.yml` 构建 `prototype/` 并发布。
+
+构建变量 `NEXT_PUBLIC_RAG_API_BASE_URL` 读取仓库 Actions Variable；未设置时工作流使用当前后端 `https://iluoyang.onrender.com`。如以后换后端，在 Settings → Secrets and variables → Actions → Variables 中设置该变量，然后重建前端。它只是公开后端地址，不能放模型密钥。
+
+工作流自动设置 `NEXT_PUBLIC_BASE_PATH=/iLuoyang`，执行全部前端测试，并上传 `prototype/.next-build`。本项目的 Next.js 16.4.6 在 `output: export` 与自定义 `distDir` 配合时，静态导出目录为 `.next-build`；本次生产构建已核实其中存在 `index.html`、`immersive/index.html` 和静态资源。
+
+## 本次本地改动推送
+
+先在项目根目录检查，再提交当前整合结果：
+
+```powershell
+git status --short
+git diff --stat
+git add README.md .github backend prototype docs extensions skills .gitignore
+git diff --cached --stat
+git commit -m "Integrate map frontend and RAG backend"
+git fetch origin
+git merge origin/main --no-edit
+git push origin HEAD:main
+```
+
+若 merge 产生冲突，先解决再继续，不要强推。当前工作分支仍是原 RAG 分支；`HEAD:main` 表示把它的当前提交正常推向远端 main，不会自动切换本地分支。
+
+`archives/`、`references/`、`tmp/`、`.env`、`.venv`、依赖和索引应被忽略。提交前确认 staged 清单没有上述内容。权限限制使本轮无法代为写入 `.git`；源码、检查和目录整理已经在当前目录完成。
+
+## 发布后验证
+
+1. 等 Render 新版后端和 Pages 新版前端均部署成功。
+2. 打开首页，从地图进入各景区，检查图片、热点、中英文和返回导航。
+3. 打开 AI 讲解，问一次中文、一次英文并点开来源。
+4. 测试跨景区问题和票价问题；核实不同回答方式、官方入口和日期显示。
+5. Render 免费实例若休眠需等待唤醒；演示前提前访问后端并实际试问一次。
+
+本次本地通过测试、生产构建和一条真实英文 RAG 请求；尚未替用户推送或宣称新版线上验证通过。

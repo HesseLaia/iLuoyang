@@ -6,6 +6,7 @@
     "dev": "next dev --webpack --hostname 127.0.0.1",
     "build": "next build --webpack",
     "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.cjs",
     "test:camera": "node --experimental-strip-types --test tests/scene-camera.test.cjs",
     "test:navigation": "node --experimental-strip-types --test tests/guide-navigation.test.cjs",
     "test:paths": "node --experimental-strip-types --test tests/site-path.test.cjs"

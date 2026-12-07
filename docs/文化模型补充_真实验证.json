@@ -1,0 +1,53 @@
+{
+  "question": "介绍古希腊建筑中的多立克柱式。",
+  "httpStatus": 200,
+  "result": {
+    "areaId": "museum",
+    "locationId": "buqianqiu",
+    "answerLanguage": "zh",
+    "status": "insufficient_evidence",
+    "answerMode": "model_supplement",
+    "text": "模型补充，未经项目资料核验。\n\n多立克柱式是古希腊建筑主要柱式之一，一般认为形成于公元前7世纪前后，盛行于古希腊本土及大希腊地区。其特征包括：无柱础，柱身直接立于台基上；柱身有纵向凹槽，通常20条；柱头由简单的圆盘与方形顶板组成；檐部有交替的三陇板和陇间壁。比例上趋于粗壮，柱高与直径之比常见约6:1。雅典帕特农神庙是古典时期多立克柱式的代表实例。以上为一般性建筑史知识，与西汉卜千秋壁画墓无直接关联。",
+    "sources": [],
+    "actions": [
+      {
+        "id": "ticket:museum",
+        "type": "open_url",
+        "label": "官方参观预约说明",
+        "areaId": "museum",
+        "locationId": "buqianqiu",
+        "verifiedAt": "2026-12-05",
+        "sourceUrl": "https://www.gumumuseum.com/guide",
+        "verification": "official_navigation_verified_booking_target_unread",
+        "url": "https://www.gumumuseum.com/guide",
+        "description": "从馆方导览页选择“参观预约”；预约子站已由官网链接，但本次未能验证其页面加载。"
+      },
+      {
+        "id": "ask:museum:buqianqiu:0",
+        "type": "ask",
+        "label": "卜千秋墓里的神兽和日月表达了什么？",
+        "question": "卜千秋墓里的神兽和日月表达了什么？",
+        "areaId": "museum",
+        "locationId": "buqianqiu"
+      },
+      {
+        "id": "ask:museum:buqianqiu:1",
+        "type": "ask",
+        "label": "介绍一下西汉卜千秋壁画墓的主要看点。",
+        "question": "介绍一下西汉卜千秋壁画墓的主要看点。",
+        "areaId": "museum",
+        "locationId": "buqianqiu"
+      }
+    ],
+    "actionContext": {
+      "basis": "page",
+      "targets": [
+        {
+          "areaId": "museum",
+          "locationId": "buqianqiu"
+        }
+      ]
+    },
+    "guideConfigVersion": "guide-2026-12-05-v1"
+  }
+}

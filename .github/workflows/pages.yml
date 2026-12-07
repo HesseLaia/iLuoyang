@@ -38,13 +38,12 @@ jobs:
           fi
       - run: npm ci
       - run: npm run typecheck
-      - run: npm run test:camera
-      - run: npm run test:navigation
-      - run: npm run test:paths
+      - run: npm test
       - name: Build static site
         run: npm run build
         env:
           NEXT_TELEMETRY_DISABLED: '1'
+          NEXT_PUBLIC_RAG_API_BASE_URL: ${{ vars.NEXT_PUBLIC_RAG_API_BASE_URL || 'https://iluoyang.onrender.com' }}
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:

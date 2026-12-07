@@ -14,12 +14,20 @@ from backend.guide import build_actions, guide_config, inventory
 from backend.scripts.check_environment import read_config
 
 app = FastAPI(title='iLuoyang RAG', version='0.1.0')
+# A fresh checkout works with the documented local frontend ports. An explicit
+# CORS_ORIGINS (including an empty value) still replaces this local-only default.
+LOCAL_FRONTEND_ORIGINS = ','.join(
+    f'http://{host}:{port}'
+    for host in ('localhost', '127.0.0.1')
+    for port in (3000, 5120, 5121, 5122)
+)
 app.add_middleware(CORSMiddleware,
-    allow_origins=[o.strip() for o in read_config().get('CORS_ORIGINS', '').split(',') if o.strip()],
+    allow_origins=[o.strip() for o in read_config().get('CORS_ORIGINS', LOCAL_FRONTEND_ORIGINS).split(',') if o.strip()],
     allow_methods=['GET', 'POST'], allow_headers=['Content-Type'])
 gate = threading.BoundedSemaphore(1)
 counter_lock = threading.Lock()
 calls = 0
+max_calls = max(1, int(read_config().get('DEMO_MAX_REQUESTS', '20')))
 
 
 class Location(BaseModel):
@@ -64,7 +72,7 @@ def execute(payload, question=None, history=(), narration_language='zh'):
     try:
         # Local single-process demonstration cap; no private token in the frontend.
         with counter_lock:
-            if calls >= 20:
+            if calls >= max_calls:
                 return JSONResponse(status_code=429, content={'errorCode': 'demo_limit', 'message':
                     '本次演示请求次数已用完。' if lang == 'zh' else 'The demonstration request limit has been reached.'})
             calls += 1

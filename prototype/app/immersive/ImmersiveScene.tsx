@@ -2,10 +2,13 @@
 
 import Link from 'next/link';
 import SiteNavigation from '../../components/SiteNavigation';
-import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent } from 'react';
 import { demoReply, places, type Stop } from '../../lib/content';
 import { boundCamera, type CameraPose as Pose } from '../../lib/scene-camera';
 import { withBasePath } from '../../lib/site-path';
+import { LANGUAGE_KEY, localizeGuide, translate, type Language } from '../../lib/immersive-language';
+import LanguageSelect from '../../components/LanguageSelect';
+import RagGuide from '../../components/RagGuide';
 import './scene.css';
 import './refined.css';
 
@@ -22,19 +25,41 @@ function Glyph({ kind }: { kind: 'sun' | 'reset' | 'full' | 'sound' | 'arrow' })
   </svg>;
 }
 
-export default function ImmersiveScene({ guideId = 'longmen' }: { guideId?: string }) {
-  const guide = immersiveGuides[guideId] ?? immersiveGuides.longmen;
+export default function ImmersiveScene({ guideId = 'longmen', initialSceneId = '', mapPoint }: { guideId?: string; initialSceneId?: string; mapPoint?: string | null }) {
+  const [language, setLanguage] = useState<Language>('zh');
+  const [ragOpen, setRagOpen] = useState(false);
+  function openRag() { stopAudio(); stopWheel(); setRagOpen(true); }
+  const guide = useMemo(() => localizeGuide(immersiveGuides[guideId] ?? immersiveGuides.longmen, language), [guideId, language]);
+  const mountainPhoto = guide.placeId === 'mountain';
+  const templePhoto = guide.placeId === 'temple';
+  const compactGuide = mountainPhoto || templePhoto || guide.placeId === 'longmen' || guide.placeId === 'museum';
+  const tr = (text: string) => translate(text, language);
+  useEffect(() => {
+    try {
+      const requested = new URLSearchParams(window.location.search).get('lang');
+      const saved = requested ?? localStorage.getItem(LANGUAGE_KEY);
+      if (saved === 'en' || saved === 'zh') setLanguage(saved);
+    } catch { /* Storage may be disabled; switching still works in this page. */ }
+    const previous = document.documentElement.lang;
+    return () => { document.documentElement.lang = previous; };
+  }, []);
+  useEffect(() => { document.documentElement.lang = language === 'en' ? 'en' : 'zh-CN'; }, [language]);
+  function changeLanguage(next: Language) {
+    stopAudio(); setAudioNotice(''); setAnswer(''); setQuestion(''); setStatus(''); setLanguage(next);
+    try { localStorage.setItem(LANGUAGE_KEY, next); } catch { /* In-memory choice remains available. */ }
+    const url = new URL(window.location.href);
+    if (url.searchParams.has('lang')) { url.searchParams.set('lang', next); window.history.replaceState(null, '', url); }
+  }
   const place = places.find(p => p.id === guide.placeId)!;
   const introduction = place.stops.find(s => s.id === guide.stopId)!;
   const scenes = guide.scenes;
-  const reconstructionNotice = guide.placeId === 'museum' ? 'AI 辅助复原示意 · 非考古复原；人物、色彩及磨损为艺术化演绎。' : null;
+  const initialView = Math.max(0, scenes.findIndex(s => s.id === initialSceneId));
   const root = useRef<HTMLElement>(null);
   const stage = useRef<HTMLDivElement>(null);
   const world = useRef<HTMLDivElement>(null);
   const sceneImage = useRef<HTMLImageElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
   const storyBody = useRef<HTMLDivElement>(null);
-  const pointMenuButton = useRef<HTMLButtonElement>(null);
   const lastHotspot = useRef<HTMLButtonElement | null>(null);
   const returnPose = useRef<Pose | null>(null);
   const remembered = useRef(scenes.map(s => s.initial));
@@ -52,12 +77,11 @@ export default function ImmersiveScene({ guideId = 'longmen' }: { guideId?: stri
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [lit, setLit] = useState(false);
-  const [pose, setPose] = useState<Pose>(scenes[0].initial);
+  const [pose, setPose] = useState<Pose>(scenes[initialView].initial);
   const [dragging, setDragging] = useState(false);
-  const [selected, setSelected] = useState<Point | null>(null);
-  const [view, setView] = useState(0);
+  const [selectedPoint, setSelected] = useState<Point | null>(null);
+  const [view, setView] = useState(initialView);
   const [changing, setChanging] = useState(false);
-  const [pointMenu, setPointMenu] = useState(false);
   const [speaking, setSpeaking] = useState(false);
   const [audioNotice, setAudioNotice] = useState('');
   const [question, setQuestion] = useState('');
@@ -67,7 +91,12 @@ export default function ImmersiveScene({ guideId = 'longmen' }: { guideId?: stri
   const [mediaFailed, setMediaFailed] = useState(false);
   const [visited, setVisited] = useState<string[]>([]);
   const scene = scenes[view];
+  const selected = selectedPoint ? scene.points.find(p => p.id === selectedPoint.id) ?? null : null;
+  const reconstructionNotice = scene.notice ?? guide.sceneNotice ?? (guide.placeId === 'museum' ? tr("AI 辅助复原示意 · 非考古复原；人物、色彩及磨损为艺术化演绎。") : null);
   const imageSrc = withBasePath(scene.image) + (attempt ? `?retry=${attempt}` : '');
+  const worldClass = templePhoto ? 'im-world im-world-photo im-world-whitehorse' :
+    mountainPhoto ? 'im-world im-world-photo im-world-laojun' : guide.placeId !== 'museum' ? 'im-world' :
+    'im-world im-world-museum im-world-photo';
   const baseWidth = Math.max(size.w, size.h * 2);
   const worldW = baseWidth * pose.zoom, worldH = worldW / 2;
   const left = clamp(size.w / 2 - pose.x * worldW, size.w - worldW, 0);
@@ -89,7 +118,7 @@ export default function ImmersiveScene({ guideId = 'longmen' }: { guideId?: stri
     function error() {
       if (!active || version !== loadVersion.current) return;
       clearTimeout(timeout); clearTimeout(reveal); switching.current = false;
-      stopAudio(); stopWheel(); setSelected(null); setPointMenu(false); returnPose.current = null;
+      stopAudio(); stopWheel(); setSelected(null); returnPose.current = null;
       setReady(false); setFailed(true); setChanging(false);
     }
     img.addEventListener('load', loaded); img.addEventListener('error', error);
@@ -113,10 +142,10 @@ export default function ImmersiveScene({ guideId = 'longmen' }: { guideId?: stri
     }
     else if (restoreFocus.current) {
       restoreFocus.current = false;
-      const target = lastHotspot.current?.isConnected ? lastHotspot.current : pointMenuButton.current ?? stage.current;
+      const target = lastHotspot.current?.isConnected ? lastHotspot.current : stage.current;
       target?.focus({ preventScroll: true });
     }
-  }, [selected]);
+  }, [selected?.id]);
   useEffect(() => {
     const finishDrag = () => { gesture.current = null; stopWheel(); };
     const pauseWhenHidden = () => { if (document.hidden) { finishDrag(); stopAudio(); } };
@@ -178,7 +207,7 @@ export default function ImmersiveScene({ guideId = 'longmen' }: { guideId?: stri
     stopWheel();
     if (!selected) returnPose.current = actualPose();
     if (button) lastHotspot.current = button;
-    stopAudio(); setAudioNotice(''); setDetailZoom(false); setMediaFailed(false); setSelected(p); setPointMenu(false); setAnswer(''); setQuestion('');
+    stopAudio(); setAudioNotice(''); setDetailZoom(false); setMediaFailed(false); setSelected(p); setAnswer(''); setQuestion('');
     setVisited(current => current.includes(p.id) ? current : [...current, p.id]);
     const zoom = Math.min(scene.maxZoom, Math.max(pose.zoom, view === 0 ? 1.33 : 1.16));
     const w = baseWidth * zoom, h = w / 2;
@@ -193,10 +222,10 @@ export default function ImmersiveScene({ guideId = 'longmen' }: { guideId?: stri
     ++loadVersion.current;
     stopWheel();
     remembered.current[view] = returnPose.current ?? actualPose();
-    closePanel(false, false); setPointMenu(false); setChanging(true); gesture.current = null; setDragging(false);
+    closePanel(false, false); setChanging(true); gesture.current = null; setDragging(false);
     later(() => {
       setReady(false); setFailed(false); setView(index); setAttempt(0); setPose(bounded(remembered.current[index], scenes[index]));
-      setStatus(`已到达${scenes[index].title}`);
+      setStatus(`${tr("已到达")}${scenes[index].title}`);
       stage.current?.focus({ preventScroll: true });
     }, 380);
   }
@@ -205,7 +234,7 @@ export default function ImmersiveScene({ guideId = 'longmen' }: { guideId?: stri
     if (!lit || !ready || changing || selected || (e.target as HTMLElement).closest('button,a') || (e.pointerType === 'mouse' && e.button !== 0)) return;
     e.preventDefault();
     stopWheel();
-    setPointMenu(false); e.currentTarget.focus({ preventScroll: true });
+    e.currentTarget.focus({ preventScroll: true });
     const start = actualPose();
     gesture.current = { id: e.pointerId, x: e.clientX, y: e.clientY, pose: start };
     // Freeze an in-flight camera animation at its visible position before dragging.
@@ -224,122 +253,138 @@ export default function ImmersiveScene({ guideId = 'longmen' }: { guideId?: stri
     if (e.currentTarget.hasPointerCapture(e.pointerId)) e.currentTarget.releasePointerCapture(e.pointerId);
   }
   function pointContext(p: Point): Stop { return { ...introduction, title: p.title, text: p.body, look: p.look, question: p.question }; }
-  function ask(text: string) { if (selected && text.trim()) setAnswer(demoReply(text.trim(), place, pointContext(selected))); }
+  function ask(text: string) { if (selected && text.trim()) setAnswer(language === 'en' ? `Demo response based on this hotspot. No live AI is connected.\n\n${selected.body}` : demoReply(text.trim(), place, pointContext(selected))); }
   function narrate() {
     if (speaking) { stopAudio(); return; }
     if (!selected) return;
-    if (!('speechSynthesis' in window)) { setAudioNotice('当前浏览器暂不支持朗读。'); return; }
+    if (!('speechSynthesis' in window)) { setAudioNotice(tr("当前浏览器暂不支持朗读。")); return; }
     stopAudio(); setAudioNotice('');
-    const utterance = new SpeechSynthesisUtterance(`${selected.title}。${selected.body}。${selected.look}`);
-    speech.current = utterance; utterance.lang = 'zh-CN'; utterance.rate = .88;
-    const voice = window.speechSynthesis.getVoices().find(v => /^zh(?:-|_)/i.test(v.lang));
+    const utterance = new SpeechSynthesisUtterance(`${selected.title}。${selected.body}${compactGuide ? '' : `。${selected.look}`}`);
+    speech.current = utterance; utterance.lang = language === 'en' ? 'en-US' : 'zh-CN'; utterance.rate = .88;
+    const voice = window.speechSynthesis.getVoices().find(v => (language === 'en' ? /^en(?:-|_)/i : /^zh(?:-|_)/i).test(v.lang));
     if (voice) utterance.voice = voice;
     utterance.onstart = () => { if (audioTimer.current) clearTimeout(audioTimer.current); };
     utterance.onend = () => { if (speech.current === utterance) { setSpeaking(false); speech.current = null; } };
-    utterance.onerror = () => { if (speech.current === utterance) { setSpeaking(false); setAudioNotice('朗读未能开始，请检查设备语音设置。'); speech.current = null; } };
+    utterance.onerror = () => { if (speech.current === utterance) { setSpeaking(false); setAudioNotice(tr("朗读未能开始，请检查设备语音设置。")); speech.current = null; } };
     setSpeaking(true);
     audioTimer.current = setTimeout(() => {
-      if (speech.current === utterance) { stopAudio(); setAudioNotice('朗读未能开始。可重试，或直接阅读上方文字。'); }
+      if (speech.current === utterance) { stopAudio(); setAudioNotice(tr("朗读未能开始。可重试，或直接阅读上方文字。")); }
     }, 12000);
     try { window.speechSynthesis.speak(utterance); }
-    catch { stopAudio(); setAudioNotice('当前设备无法启动朗读，可直接阅读文字。'); }
+    catch { stopAudio(); setAudioNotice(tr("当前设备无法启动朗读，可直接阅读文字。")); }
   }
   async function fullscreen() {
     try { if (document.fullscreenElement) await document.exitFullscreen(); else await root.current?.requestFullscreen(); }
-    catch { setStatus('当前浏览器不支持全屏，可使用浏览器全屏快捷键。'); }
+    catch { setStatus(tr("当前浏览器不支持全屏，可使用浏览器全屏快捷键。")); }
   }
 
-  return <main ref={root} aria-busy={changing || (!ready && !failed)} className={`im-scene im-refined ${lit ? 'is-lit' : ''} ${selected ? 'has-panel' : ''} ${changing ? 'is-changing' : ''} ${view === 1 ? 'is-close' : ''}`} onPointerMove={e => {
+  return <main lang={language === 'en' ? 'en' : 'zh-CN'} data-guide={guide.placeId} ref={root} aria-busy={changing || (!ready && !failed)} className={`im-scene im-refined ${lit ? 'is-lit' : ''} ${selected ? 'has-panel' : ''} ${changing ? 'is-changing' : ''} ${view === 1 ? 'is-close' : ''}`} onPointerMove={e => {
     if (lit || e.pointerType === 'touch' || !root.current) return;
     const box = root.current.getBoundingClientRect();
     root.current.style.setProperty('--light-x', `${e.clientX - box.left}px`);
     root.current.style.setProperty('--light-y', `${e.clientY - box.top}px`);
   }} onKeyDown={e => {
-    if (e.key === 'Escape') { if (selected) closePanel(); else { setPointMenu(false); pointMenuButton.current?.focus({ preventScroll: true }); } }
+    if (e.key === 'Escape') { if (ragOpen) return; if (selected) closePanel(); else { stage.current?.focus({ preventScroll: true }); } }
   }}>
-    <div ref={stage} inert={!lit || Boolean(selected) || changing || failed} className={`im-stage ${dragging ? 'is-dragging' : ''}`} tabIndex={lit && ready && !selected && !changing ? 0 : -1} aria-label={`${guide.title}场景，按住拖动、触控板双指滑动或用方向键探索，光点可打开讲解`} onDragStart={e => e.preventDefault()} onPointerDown={down} onPointerMove={move} onPointerUp={end} onPointerCancel={end} onLostPointerCapture={() => { gesture.current = null; setDragging(false); }} onKeyDown={e => {
+    <div ref={stage} inert={!lit || Boolean(selected) || ragOpen || changing || failed} className={`im-stage ${dragging ? 'is-dragging' : ''}`} tabIndex={lit && ready && !selected && !changing ? 0 : -1} aria-label={`${guide.title}${tr("场景，按住拖动、触控板双指滑动或用方向键探索，光点可打开讲解")}`} onDragStart={e => e.preventDefault()} onPointerDown={down} onPointerMove={move} onPointerUp={end} onPointerCancel={end} onLostPointerCapture={() => { gesture.current = null; setDragging(false); }} onKeyDown={e => {
       if (!lit || selected || changing || !ready || e.target !== e.currentTarget) return;
       const delta: Record<string, [number, number]> = { ArrowLeft: [-.025, 0], ArrowRight: [.025, 0], ArrowUp: [0, -.025], ArrowDown: [0, .025] };
       if (delta[e.key]) { e.preventDefault(); const [dx, dy] = delta[e.key]; setPose(p => bounded({ ...p, x: p.x + dx, y: p.y + dy })); }
     }}>
-      <div ref={world} className="im-world" style={{ width: worldW, height: worldH, transform: `translate3d(${left}px, ${top}px, 0)` }}>
+      <div ref={world} className={worldClass} style={{ width: worldW, height: worldH, transform: `translate3d(${left}px, ${top}px, 0)` }}>
         {/* Rectilinear scene backgrounds are never wrapped onto a sphere. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img key={imageSrc} ref={sceneImage} src={imageSrc} alt={scene.alt} draggable={false} fetchPriority="high" />
-        {lit && ready && scene.points.map((p, i) => <button key={p.id} tabIndex={!selected && !changing && left + p.x * worldW > 16 && left + p.x * worldW < size.w - 16 && top + p.y * worldH > 80 && top + p.y * worldH < size.h - 90 ? 0 : -1} className={`im-hotspot ${selected?.id === p.id ? 'is-selected' : ''} ${visited.includes(p.id) ? 'is-visited' : ''}`} style={{ left: `${p.x * 100}%`, top: `${p.y * 100}%`, '--delay': `${i * .7}s` } as CSSProperties} onClick={e => openPoint(p, e.currentTarget)} aria-label={`查看${p.title}讲解`} aria-expanded={selected?.id === p.id} aria-controls="im-story">
+        {lit && ready && scene.points.map((p, i) => <button key={p.id} tabIndex={!selected && !changing && left + p.x * worldW > 16 && left + p.x * worldW < size.w - 16 && top + p.y * worldH > 80 && top + p.y * worldH < size.h - 90 ? 0 : -1} className={`im-hotspot ${selected?.id === p.id ? 'is-selected' : ''} ${visited.includes(p.id) ? 'is-visited' : ''}`} style={{ left: `${p.x * 100}%`, top: `${p.y * 100}%`, '--delay': `${i * .7}s` } as CSSProperties} onClick={e => openPoint(p, e.currentTarget)} aria-label={`${tr("查看讲解：")}${p.title}`} aria-expanded={selected?.id === p.id} aria-controls="im-story">
           <span className="im-pin"><span /></span><span className="im-pin-label"><small>0{i + 1}</small>{p.title}<span>↗</span></span>
         </button>)}
       </div>
     </div>
     <div className="im-shade" aria-hidden="true" /><div className="im-light" aria-hidden="true" /><div className="im-transition" aria-hidden="true" />
-    {changing && <div className="im-travel-status" role="status"><span>◈</span>移步之间，换一眼风景</div>}
+    {changing && <div className="im-travel-status" role="status"><span>◈</span>{tr("移步之间，换一眼风景")}</div>}
 
     <header className="im-header" inert={Boolean(selected)}>
-      <Link href="/" className="im-brand"><span>洛</span><div>iLuoyang<small>洛阳文化漫游</small></div></Link>
-      <div className="im-location"><span>{place.title}</span><i /><span>{guide.title} · {scene.short}</span></div>
-      <div className="im-header-actions"><SiteNavigation currentPlace={guide.placeId} currentStop={guide.stopId} onOpen={() => { stopAudio(); stopWheel(); setPointMenu(false); }} /><button aria-label={lit ? '调暗场景' : '点亮场景'} onClick={() => { if (ready && !failed && !changing) { if (lit) closePanel(); setLit(!lit); setPointMenu(false); } }} disabled={!ready || failed || changing} title="切换光影"><Glyph kind="sun" /></button></div>
+      <Link href={{ pathname: '/', query: { lang: language, region: guide.placeId } }} className="im-brand site-brand"><span>{tr("洛")}</span><div>iLuoyang<small>{language === 'en' ? 'Back to map' : '返回景区地图'}</small></div></Link>
+      <div className="im-location"><span>{tr(place.title)}</span><i /><span>{guide.title} · {scene.short}</span></div>
+      <div className="im-header-actions"><SiteNavigation language={language} currentPlace={guide.placeId} currentStop={guide.stopId} onOpen={() => { stopAudio(); stopWheel(); }} /><button className="rag-trigger" type="button" onClick={openRag}>✧ {language === 'en' ? 'AI Guide' : 'AI 讲解'}</button><LanguageSelect value={language} onChange={changeLanguage} /><button aria-label={lit ? tr("调暗场景") : tr("点亮场景")} onClick={() => { if (ready && !failed && !changing) { if (lit) closePanel(); setLit(!lit); } }} disabled={!ready || failed || changing} title={tr("切换光影")}><Glyph kind="sun" /></button></div>
     </header>
 
-    {!lit && <section className="im-entrance" aria-label={`进入${guide.title}`}>
+    {!lit && <section className="im-entrance" aria-label={`${tr("进入")}${guide.title}`}>
       <span className="im-kicker">{guide.kicker}</span><div className="im-title-mark" aria-hidden="true">◈</div>
-      <h1>{guide.motto}<span>{guide.title}</span></h1><p>{guide.line}</p>
+      <h1>{guide.motto}</h1><span className="im-entrance-subtitle">{guide.title}</span><p>{guide.line}</p>
       {reconstructionNotice && <p className="im-reconstruction-note">{reconstructionNotice}</p>}
-      <button className="im-enter" disabled={!ready && !failed} onClick={() => { if (failed) retry(); else { setLit(true); later(() => stage.current?.focus({ preventScroll: true }), 80); } }}><Glyph kind="sun" /><span>{failed ? '画面未能加载，点击重试' : ready ? `点亮${guide.title}` : '正在准备这段旅程…'}</span><span>→</span></button>
-      <small><span className="im-mouse-hint">移动鼠标，让光先走一步 · </span>点击点亮，开始探索</small>
+      <button className="im-enter" disabled={!ready && !failed} onClick={() => {
+        if (failed) { retry(); return; }
+        setLit(true);
+        const point = scene.points.find(item => item.id === mapPoint);
+        if (point) openPoint(point, null);
+        else later(() => stage.current?.focus({ preventScroll: true }), 80);
+      }}><Glyph kind="sun" /><span>{failed ? tr("画面未能加载，点击重试") : ready ? `${tr("点亮")}${guide.title}` : tr("正在准备这段旅程…")}</span><span>→</span></button>
+      <small><span className="im-mouse-hint">{tr("移动鼠标，让光先走一步 · ")}</span>{tr("点击点亮，开始探索")}</small>
     </section>}
 
     {lit && <>
-      <section className="im-heading" aria-label="场景介绍"><span className="im-kicker">{`${String(view + 1).padStart(2, '0')} / ${guide.kicker.split(' / ')[0]}`}</span><h1>{scene.title}</h1><p>{scene.subtitle ?? (view === 0 ? '先看群像，再把目光交给细节。' : '在面容与衣纹之间，停留片刻。')}</p></section>
-      {!selected && ready && scenes.length > 1 && <button className={`im-waypoint ${view === 1 ? 'return' : ''}`} disabled={changing} onClick={() => switchView(nextView)} aria-label={`切换场景至${scenes[nextView].title}`}><span className="im-waypoint-ring"><Glyph kind="arrow" /></span><span><small>{view === 0 ? '移步近观' : '回到崖前'}</small>{scenes[nextView].title}</span></button>}
+      <section className="im-heading" aria-label={tr("场景介绍")}><span className="im-kicker">{`${String(view + 1).padStart(2, '0')} / ${guide.kicker.split(' / ')[0]}`}</span><h1>{scene.title}</h1><p>{scene.subtitle ?? (guide.placeId !== 'longmen' ? reconstructionNotice : view === 0 ? tr("先看群像，再把目光交给细节。") : tr("在面容与衣纹之间，停留片刻。"))}</p></section>
+      {!selected && ready && scenes.length > 1 && <button className={`im-waypoint ${view === 1 ? 'return' : ''}`} disabled={changing} onClick={() => switchView(nextView)} aria-label={`${tr("切换场景至")}${scenes[nextView].title}`}><span className="im-waypoint-ring"><Glyph kind="arrow" /></span><span><small>{scene.travelLabel ?? (view === 0 ? tr("移步近观") : tr("回到崖前"))}</small>{scenes[nextView].title}</span></button>}
       <footer className="im-bottom" inert={Boolean(selected) || changing}>
-        <div className="im-drag-hint"><span>↔</span><div>双指滑动，或按住拖动<small>光点听故事 · 箭头换位置</small></div></div>
-        <nav className="im-views" aria-label="选择观察位置">{scenes.map((s, i) => <button key={s.title} className={view === i ? 'active' : ''} disabled={changing} onClick={() => switchView(i)} aria-current={view === i ? 'location' : undefined}><small>0{i + 1}</small><span>{s.short}</span><i /></button>)}</nav>
-        <div className="im-tools" aria-label="场景工具">
-          <button aria-label="放大场景" disabled={changing || !ready || pose.zoom >= scene.maxZoom} onClick={() => setPose(p => bounded({ ...p, zoom: Math.min(scene.maxZoom, +(p.zoom + .08).toFixed(2)) }))}>＋</button>
-          <button aria-label="缩小场景" disabled={changing || !ready || pose.zoom <= scene.minZoom} onClick={() => setPose(p => bounded({ ...p, zoom: Math.max(scene.minZoom, +(p.zoom - .08).toFixed(2)) }))}>−</button>
-          <button aria-label="恢复当前场景视角" disabled={changing || !ready} onClick={() => { closePanel(false); setPose(bounded(scene.initial)); }}><Glyph kind="reset" /></button>
-          <button aria-label="切换全屏" onClick={fullscreen}><Glyph kind="full" /></button>
+        <div className="im-drag-hint"><span>↔</span><div>{tr("双指滑动，或按住拖动")}<small>{tr("光点听故事 · 箭头换位置")}</small></div></div>
+        <nav className="im-views" aria-label={tr("选择观察位置")}>{scenes.map((s, i) => <button key={s.title} className={view === i ? 'active' : ''} disabled={changing} onClick={() => switchView(i)} aria-current={view === i ? 'location' : undefined}><small>0{i + 1}</small><span>{s.short}</span><i /></button>)}</nav>
+        <div className="im-tools" aria-label={tr("场景工具")}>
+          <button aria-label={tr("放大场景")} disabled={changing || !ready || pose.zoom >= scene.maxZoom} onClick={() => setPose(p => bounded({ ...p, zoom: Math.min(scene.maxZoom, +(p.zoom + .08).toFixed(2)) }))}>＋</button>
+          <button aria-label={tr("缩小场景")} disabled={changing || !ready || pose.zoom <= scene.minZoom} onClick={() => setPose(p => bounded({ ...p, zoom: Math.max(scene.minZoom, +(p.zoom - .08).toFixed(2)) }))}>−</button>
+          <button aria-label={tr("恢复当前场景视角")} disabled={changing || !ready} onClick={() => { closePanel(false); setPose(bounded(scene.initial)); }}><Glyph kind="reset" /></button>
+          <button aria-label={tr("切换全屏")} onClick={fullscreen}><Glyph kind="full" /></button>
         </div>
       </footer>
-      {!selected && <div className="im-point-nav">
-        {pointMenu && <div id="im-point-menu" className="im-point-menu" aria-label="当前场景的讲解点">{scene.points.map((p, i) => <button key={p.id} disabled={!ready || changing} onClick={() => openPoint(p, pointMenuButton.current)}><small>{visited.includes(p.id) ? '✓' : `0${i + 1}`}</small><span>{p.title}</span><span>↗</span></button>)}</div>}
-        <button ref={pointMenuButton} className="im-point-toggle" aria-expanded={pointMenu} aria-controls="im-point-menu" onClick={() => setPointMenu(!pointMenu)}>◌ <span>讲解点</span><small>{scene.points.filter(p => visited.includes(p.id)).length} / {scene.points.length}</small><span>{pointMenu ? '−' : '+'}</span></button>
-      </div>}
+
     </>}
 
-    {lit && failed && <section className="im-error" role="alert"><h2>这处风景还没准备好</h2><p>图片加载失败或等待超时，可以重试。</p><button className="im-enter" onClick={retry}>重新加载 →</button>{view !== 0 && <button onClick={() => switchView(0)}>返回远观场景</button>}</section>}
+    {lit && failed && <section className="im-error" role="alert"><h2>{tr("这处风景还没准备好")}</h2><p>{tr("图片加载失败或等待超时，可以重试。")}</p><button className="im-enter" onClick={retry}>{tr("重新加载 →")}</button>{view !== 0 && <button onClick={() => switchView(0)}>{tr("返回")}{scenes[0].short}</button>}</section>}
 
     {lit && selected && <aside id="im-story" className="im-story" role="dialog" aria-modal="true" aria-labelledby="im-story-title" onKeyDown={e => {
       if (e.key !== 'Tab') return;
-      const controls = Array.from(e.currentTarget.querySelectorAll<HTMLElement>('button:not([disabled]),a[href],input:not([disabled]),[tabindex="0"]')).filter(el => el.getClientRects().length > 0);
+      const controls = Array.from(e.currentTarget.querySelectorAll<HTMLElement>('button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),[tabindex="0"]')).filter(el => el.getClientRects().length > 0);
       const first = controls[0], last = controls[controls.length - 1];
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last?.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first?.focus(); }
     }}>
-      <div className="im-story-top"><span>{guide.title} / 0{scene.points.indexOf(selected) + 1}</span><button ref={closeButton} onClick={() => closePanel()} aria-label="关闭讲解，回到刚才的视角">×</button></div>
+      <div className="im-story-top"><span>{guide.title} / 0{scene.points.indexOf(selected) + 1}</span><LanguageSelect value={language} onChange={changeLanguage} /><button className="rag-trigger" type="button" onClick={openRag}>{language === 'en' ? 'AI Guide' : 'AI 讲解'}</button><button ref={closeButton} onClick={() => closePanel()} aria-label={tr("关闭讲解，回到刚才的视角")}>×</button></div>
       <div ref={storyBody} className="im-story-scroll"><span className="im-kicker">{selected.en}</span><h2 id="im-story-title">{selected.title}</h2><p className="im-story-subtitle">{selected.note}</p><div className="im-story-rule"><span>◈</span></div>
+        {compactGuide && <div className="im-fengxian-prose">{selected.body.split('\n\n').map((paragraph, index) => <p className="im-story-text" key={`${selected.id}-${index}`}>{paragraph}</p>)}</div>}
         {selected.media?.map(media => <figure key={media.image} className="im-media">
-          <figcaption><strong>真实影像 · 实拍资料</strong><span>{media.credit}</span></figcaption>
-          {mediaFailed ? <p role="alert">实拍图片加载失败，请查看下方图片来源。</p> : <>
-            <button className="im-media-zoom" aria-pressed={detailZoom} onClick={() => setDetailZoom(!detailZoom)}>{detailZoom ? '缩回全图' : '放大细看'}<span>{detailZoom ? '−' : '+'}</span></button>
-            <div className={`im-media-viewport ${detailZoom ? 'is-zoomed' : ''}`} tabIndex={0} aria-label="真实壁画图片；放大后可在此区域滚动查看">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={withBasePath(media.image)} alt={media.alt} loading="lazy" onError={() => setMediaFailed(true)} />
+          <figcaption><strong>{media.caption ?? tr("真实影像 · 实拍资料")}</strong><span>{media.credit}</span></figcaption>
+          {mediaFailed ? <p role="alert">{tr("实拍图片加载失败，请查看下方图片来源。")}</p> : <>
+            <button className="im-media-zoom" aria-pressed={detailZoom} onClick={() => setDetailZoom(!detailZoom)}>{media.crop ? (detailZoom ? (language === 'en' ? 'Return to detail' : '返回局部图') : (language === 'en' ? 'View complete original' : '查看完整原图')) : (detailZoom ? tr("缩回全图") : tr("放大细看"))}<span>{detailZoom ? '−' : '+'}</span></button>
+            <div className={`im-media-viewport ${detailZoom ? 'is-zoomed' : ''} ${media.crop ? 'has-crop' : ''}`} tabIndex={0} aria-label={`${media.alt}${tr("；放大后可在此区域滚动查看")}`}>
+              {media.crop && !detailZoom ? <div className="im-media-crop-frame" style={{ aspectRatio: `${media.crop.width}/${media.crop.height}` }}>
+                {/* Preserve the actual photograph; this is a reversible view window, not AI editing. */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={withBasePath(media.image)} alt={media.alt} loading="lazy" onError={() => setMediaFailed(true)} style={{ width: `${media.crop.originalWidth / media.crop.width * 100}%`, left: `${-media.crop.x / media.crop.width * 100}%`, top: `${-media.crop.y / media.crop.height * 100}%` }} />
+              </div> : <img src={withBasePath(media.image)} alt={media.alt} loading="lazy" onError={() => setMediaFailed(true)} />}
             </div>
           </>}
-          <a href={media.url} target="_blank" rel="noreferrer">图片来源与原图 ↗</a>
+          <a href={withBasePath(media.url)} target="_blank" rel="noreferrer">{tr("图片来源与原图 ↗")}</a>
         </figure>)}
-        <p className="im-story-text">{selected.body}</p><div className="im-observe"><small>不妨这样看</small><p>{selected.look}</p></div>
-        <button className={`im-listen ${speaking ? 'speaking' : ''}`} onClick={narrate}><Glyph kind="sound" /><span>{speaking ? '停止朗读' : '听听这段故事'}</span><small>浏览器语音</small></button>{audioNotice && <p className="im-audio-notice" role="status">{audioNotice}</p>}
-        <div className="im-ask"><div><span>✧</span><h3>再问一句</h3></div><small>预设回答演示 · 尚未接入 AI</small><button className="im-suggest" onClick={() => ask(selected.question)}>{selected.question}<span>↗</span></button>
-          <form onSubmit={e => { e.preventDefault(); ask(question); setQuestion(''); }}><input aria-label={`询问${selected.title}`} placeholder="关于这里，你还想知道…" value={question} maxLength={300} onChange={e => setQuestion(e.target.value)} onKeyDown={e => { if (e.key === 'Enter' && (e.nativeEvent.isComposing || e.nativeEvent.keyCode === 229)) e.preventDefault(); }} /><button aria-label="发送问题" disabled={!question.trim()}>↑</button></form>{answer && <p className="im-answer" aria-live="polite">{answer}</p>}
-        </div>
-        <Link className="im-source" href={`/explore/?${new URLSearchParams({place:guide.placeId,stop:guide.stopId})}`}>查看本主题的图文讲解 →</Link>
-        <a className="im-source" href={guide.source.url} target="_blank" rel="noreferrer">景点资料 · {guide.source.title} ↗</a><p className="im-disclaimer">{reconstructionNotice ?? '背景为 AI 艺术化示意，非精确复原。'} 实拍资料另行标注，热点位置仅用于讲解。</p>
+        {!compactGuide && <p className="im-story-text">{selected.body}</p>}
+        {compactGuide && selected.sources?.map(source => <a className="im-source" href={source.url} key={source.url} target="_blank" rel="noreferrer">{tr("讲解依据 · ")}{source.title} ↗</a>)}
+        {!compactGuide && <div className="im-observe"><small>{tr("不妨这样看")}</small><p>{selected.look}</p></div>}
+        <button className={`im-listen ${speaking ? 'speaking' : ''}`} onClick={narrate}><Glyph kind="sound" /><span>{speaking ? tr("停止朗读") : tr("听听这段故事")}</span><small>{tr("浏览器语音")}</small></button>{audioNotice && <p className="im-audio-notice" role="status">{audioNotice}</p>}
+        {!compactGuide && <div className="im-ask"><div><span>✧</span><h3>{tr("再问一句")}</h3></div><small>{tr("预设回答演示 · 尚未接入 AI")}</small><button className="im-suggest" onClick={() => ask(selected.question)}>{selected.question}<span>↗</span></button>
+          <form onSubmit={e => { e.preventDefault(); ask(question); setQuestion(''); }}><input aria-label={`${tr("询问")}${selected.title}`} placeholder={tr("关于这里，你还想知道…")} value={question} maxLength={300} onChange={e => setQuestion(e.target.value)} onKeyDown={e => { if (e.key === 'Enter' && (e.nativeEvent.isComposing || e.nativeEvent.keyCode === 229)) e.preventDefault(); }} /><button aria-label={tr("发送问题")} disabled={!question.trim()}>↑</button></form>{answer && <p className="im-answer" aria-live="polite">{answer}</p>}
+        </div>}
+        {guide.placeId === 'longmen' ? (
+          guide.stopId !== 'fengxian' && <Link className="im-source"
+            href={{ pathname: '/', query: { region: guide.placeId, lang: language } }}>{tr("返回龙门石窟，继续下一段导览 →")}</Link>
+        ) : !compactGuide && <>
+          <Link className="im-source" href={`/explore/?${new URLSearchParams({place:guide.placeId,stop:guide.stopId})}`}>{tr("查看本主题的图文讲解 →")}</Link>
+          <a className="im-source" href={guide.source.url} target="_blank" rel="noreferrer">{tr("景点资料 · ")}{guide.source.title} ↗</a>
+        </>}
+        <p className="im-disclaimer">{reconstructionNotice ?? tr("背景为 AI 艺术化示意，非精确复原。")}{tr(" 实拍资料另行标注，热点位置仅用于讲解。")}</p>
       </div>
-      <button className="im-continue" onClick={() => openPoint(scene.points[(scene.points.indexOf(selected) + 1) % scene.points.length], lastHotspot.current)}>下一处 · {scene.points[(scene.points.indexOf(selected) + 1) % scene.points.length].title}<Glyph kind="arrow" /></button>
+      {scene.points.length > 1 && <button className="im-continue" onClick={() => openPoint(scene.points[(scene.points.indexOf(selected) + 1) % scene.points.length], lastHotspot.current)}>{tr("下一处 · ")}{scene.points[(scene.points.indexOf(selected) + 1) % scene.points.length].title}<Glyph kind="arrow" /></button>}
     </aside>}
-    <div className="im-credit">{reconstructionNotice ? 'AI 辅助复原示意（非考古复原）' : 'AI 艺术化场景'} · {guide.title} · <a href={withBasePath('/scenes/CREDITS.md')} target="_blank" rel="noreferrer">素材说明 ↗</a></div>
+    <RagGuide open={ragOpen} onClose={() => setRagOpen(false)} areaId={guide.placeId} stopId={guide.stopId} title={guide.title} language={language} onLanguageChange={changeLanguage} />
+    <div className="im-credit">{scene.credit ?? guide.sceneCredit ?? (reconstructionNotice ? tr("AI 辅助复原示意（非考古复原）") : tr("AI 艺术化场景"))} · {guide.title} · <a href={withBasePath(guide.materialSource ?? '/scenes/CREDITS.md')} target="_blank" rel="noreferrer">{tr("素材说明 ↗")}</a></div>
     <span className="im-sr" role="status" aria-live="polite">{status}</span>
   </main>;
 }

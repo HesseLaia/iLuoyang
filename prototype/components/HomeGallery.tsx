@@ -46,7 +46,7 @@ export default function HomeGallery() {
   }}>
     <Suspense fallback={null}><UrlStateSync onChange={syncUrl} /></Suspense>
     <header className="overview-header">
-      <Link href="/" className="overview-brand" aria-label="iLuoyang 首页"><span>洛</span><div>iLuoyang<small>洛阳文化漫游</small></div></Link>
+      <Link href="/" className="overview-brand site-brand" aria-label="iLuoyang 首页"><span>洛</span><div>iLuoyang<small>洛阳文化漫游</small></div></Link>
       <span className="overview-header-line">一城山水 · 四段时光</span>
       <div className="overview-header-actions"><SiteNavigation currentPlace={active ?? undefined} /></div>
     </header>

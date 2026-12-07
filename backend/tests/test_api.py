@@ -42,6 +42,14 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(result.json()['errorCode'], 'embedding_timeout')
         self.assertEqual(result.json()['answerLanguage'], 'en')
 
+    def test_merged_frontend_ports_can_read_location_config(self):
+        for origin in ('http://127.0.0.1:5120', 'http://localhost:5121', 'http://127.0.0.1:5122'):
+            result = self.client.get('/guide-config', params={
+                'areaId': 'longmen', 'locationId': 'lotus', 'language': 'en'
+            }, headers={'Origin': origin})
+            self.assertEqual(result.status_code, 200)
+            self.assertEqual(result.headers.get('access-control-allow-origin'), origin)
+
     def test_debug_removed(self):
         with patch.object(api, 'answer', return_value={'status': 'ok', 'text': 'Answer', 'sources': [], 'debug': {'query': 'internal'}}):
             result = self.client.post('/chat', json=self.payload)
@@ -62,7 +70,7 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(result.json()['status'], 'insufficient_evidence')
 
     def test_process_call_cap(self):
-        api.calls = 20
+        api.calls = api.max_calls
         self.assertEqual(self.client.post('/chat', json=self.payload).status_code, 429)
 
 

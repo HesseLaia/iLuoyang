@@ -1,0 +1,29 @@
+{
+  "sourceFrontend": "/Users/guojingyu/Desktop/研究生课程/5120/project/iLuoyang_AI-RAG_小组交接包_2026-12-05",
+  "sourceBackend": "/Users/guojingyu/Desktop/研究生课程/5120/project/iLuoyang-main- update",
+  "frontendFilesCompared": 140,
+  "frontendExpectedDifferences": [
+    "prototype/components/MapJourney.tsx",
+    "prototype/lib/guide-navigation.ts",
+    "prototype/next-env.d.ts"
+  ],
+  "frontendTests": 24,
+  "backendTests": 37,
+  "offlineRetrievalTests": 3,
+  "build": "passed",
+  "backendCorpusUnchanged": true,
+  "mainSiteRagConnected": false,
+  "liveGenerationTested": false,
+  "guides": 12,
+  "scenes": 17,
+  "hotspots": 42,
+  "browserVerified": [
+    "入场首页",
+    "洛阳总览",
+    "龙门地图",
+    "古墓地图",
+    "白马寺地图",
+    "老君山地图",
+    "莲花洞地图跳转"
+  ]
+}

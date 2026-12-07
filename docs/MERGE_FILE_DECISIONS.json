@@ -1,0 +1,1334 @@
+[
+  {
+    "file": ".github/workflows/pages.yml",
+    "selected": "相同",
+    "frontSHA256": "fcba602e489d57414f171438b3a75e812f8ec65db93dd19324f3fd49df777632",
+    "backendSHA256": "fcba602e489d57414f171438b3a75e812f8ec65db93dd19324f3fd49df777632"
+  },
+  {
+    "file": ".gitignore",
+    "selected": "相同",
+    "frontSHA256": "4f6d989b09aa8826e905778138e1367fe36b366ae28ccd5551cfc75e1d53a024",
+    "backendSHA256": "4f6d989b09aa8826e905778138e1367fe36b366ae28ccd5551cfc75e1d53a024"
+  },
+  {
+    "file": "README.md",
+    "selected": "地图版前端",
+    "frontSHA256": "4ab90279942b42d5d82facfdd40b5ed58f7cebfe8bf937bb5d74f7efeb164857",
+    "backendSHA256": "d7de6b29b753e2cf38b2927dbfc060622b551ce2794e6427c4c26d65bbb10f99"
+  },
+  {
+    "file": "backend/.env.example",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "893f1d6086c129ee98fb23f5eba28802dc4a58555a9f79837fbc285fc73f1a4c"
+  },
+  {
+    "file": "backend/.gitignore",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "94b715a91a2a1d795a529bf5aaafb7f8be3de60c9501f78d589646f3d6dbed29"
+  },
+  {
+    "file": "backend/README.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "b0d7258576be8e1de25817ebc097974953c73ef596d002442cfc81d6f8829933"
+  },
+  {
+    "file": "backend/__init__.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "b7e129756cbe6ae7da0e6bae13d70225cfa9ed6e7c4e817c5f3cf18b6e632789"
+  },
+  {
+    "file": "backend/app.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "a4ddbfd2463f865bb2e2f787cedd6e19f4af0df91e5771ea3d1f3135cca3afd2"
+  },
+  {
+    "file": "backend/data/fengxian.additional.json",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "fc34f5568ec437ec1b35e66f69400c75f786df7dc9ecd2ad846d29dc5d4e9d88"
+  },
+  {
+    "file": "backend/data/fengxian.eval.json",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "9ba1245895b8f0342e15e729d92387a98a84e346418ff42d9c10e41a68676bae"
+  },
+  {
+    "file": "backend/data/fengxian.seed.json",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "d5a29c9b3a14ae66eb2d17b22be3992203de1a511b44e743f7b6acb9e7c1febd"
+  },
+  {
+    "file": "backend/data/guide-config.json",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "3a1ee650d414a99dd29649f4fb149d61f3aea4cdd41314ade819d5dcdcad6540"
+  },
+  {
+    "file": "backend/data/location-supplement.json",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "782a05d0a426dcb6a7181609ae83233581e6459599431ad48274a21ace8a5f7f"
+  },
+  {
+    "file": "backend/data/other-areas.json",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "1544e2206fd9b162f0d9e7800db8e81288dbac2d54f7143c72ef267fbdb972cf"
+  },
+  {
+    "file": "backend/data/visitor-info.json",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "065c38c281396246747eaf884cbe52e959385e82e38b1cd5b27169c69214b972"
+  },
+  {
+    "file": "backend/guide.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "350c5a3545b6caae46ba8f8de2750b4535ced8d0d5492045a42189d1162bcd95"
+  },
+  {
+    "file": "backend/providers.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "f678edf0b7bac417526297fcfbe625ba6df97efb21bb4d409d1448c2e39ee92a"
+  },
+  {
+    "file": "backend/rag.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "ba9caee259c07bda2589cf8399f2ce139f4c3181009650fe51a2aae7c46b3404"
+  },
+  {
+    "file": "backend/requirements.lock.txt",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "c2e8b1db0fc5723ead30aa2f65ef00dc6b430967e99852417bd7557df170376e"
+  },
+  {
+    "file": "backend/requirements.txt",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "d6c999f1f2056fef6fc5dae6fc4b203d959d971f59badc8cff8d8377b3b0d932"
+  },
+  {
+    "file": "backend/scripts/accept_fengxian.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "d55936f8274d39915ef08f2a57b4082cc0f4db82dd8657340c0fec33735c075e"
+  },
+  {
+    "file": "backend/scripts/build_index.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "f0cad7e6698a267731c14e78e5eab814cb58a78bfde85396e4210d2e6bf65ca2"
+  },
+  {
+    "file": "backend/scripts/check_areas.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "8d8aa2ee0737c9876a1a31c98971b78537776cd98671a4e2d2f98dd6f4c86cb8"
+  },
+  {
+    "file": "backend/scripts/check_dialogue.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "402690a0f7cdf3b4dd5b1708ce0525f505e455036fbfcea9cb37d0017362c6f2"
+  },
+  {
+    "file": "backend/scripts/check_environment.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "ad7763811c272d99c034f03936934a91b84cd8d618e3adb1573f0e28a4bd7a9f"
+  },
+  {
+    "file": "backend/scripts/check_location_gaps.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "bce821437ce07ab3c4108312139fe52198261189faf99eb33c837d7441fc4568"
+  },
+  {
+    "file": "backend/scripts/check_style.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "8c60cbd9c0968e4f54df35a8dbf9d8d1ea6e5194f154eb7bca6640bb09def5a4"
+  },
+  {
+    "file": "backend/scripts/evaluate_fengxian.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "52ab27c1e32f695a75c650678332d2cc43c9c5f5f3b13b3edd13f289c91b3bfc"
+  },
+  {
+    "file": "backend/scripts/probe_chat.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "2fdfc494128a23464c201a0170b53e13d588c13bf354b6d714bad0faffd0be54"
+  },
+  {
+    "file": "backend/scripts/probe_embedding.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "e4ac19481d16d84842295e79d6cb9c9372d1696112dfeafa86e3238f307720bb"
+  },
+  {
+    "file": "backend/scripts/publish_backend.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "c73974de57e6a7df6f594f73bf54e9b5caceb3ce0edf4776d99ea464bbefca4a"
+  },
+  {
+    "file": "backend/scripts/search_corpus.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "9e098ba880338eb0854a76aa6c622511ec11ead2fcf7224f254a54dbaf37b563"
+  },
+  {
+    "file": "backend/scripts/smoke_rag.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "d1ccd50b422da9fcd8d85996df6a49f517c3830643c1ae028136eaf52485433a"
+  },
+  {
+    "file": "backend/scripts/test_retrieval.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "88b50f4d612acf51e2acd534447915dc44177bc9a376b518a09d7b772b04b19a"
+  },
+  {
+    "file": "backend/static/playground.html",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "cc66b4f71d282c42bc2203c9a5c404e8d23b209e6feafcd275cbbed6b5abef0a"
+  },
+  {
+    "file": "backend/tests/test_api.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "63eb37474b2a0f948013dc67df27d4e39e6fd735fece88eb4ee8d1038dce9155"
+  },
+  {
+    "file": "backend/tests/test_core.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "9279b9743d428e284ede5502d80905c039f1d9e4b4c077d55b2b897976cddf4e"
+  },
+  {
+    "file": "backend/tests/test_guide.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "89f72b4c859523e9cbabaecb84fd48397f4219cb37638f3e37a50be750c7ec64"
+  },
+  {
+    "file": "backend/tests/test_provider_errors.py",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "2c113a6dabad2681167fd5beadc803f728b9f2890b28f5f96fedf96446b08e88"
+  },
+  {
+    "file": "docs/5120proposal.pdf",
+    "selected": "相同",
+    "frontSHA256": "b1545188996164ad6b525c9da343e6454177efbef1680b94f3996925bd8c8831",
+    "backendSHA256": "b1545188996164ad6b525c9da343e6454177efbef1680b94f3996925bd8c8831"
+  },
+  {
+    "file": "docs/AI_RAG_HANDOFF.md",
+    "selected": "前端独有",
+    "frontSHA256": "5f1ca9a092a0f544ea963278fb37a012c495a37b6d915ef35d31bed05ebb1c03",
+    "backendSHA256": null
+  },
+  {
+    "file": "docs/DEPLOYMENT.md",
+    "selected": "相同",
+    "frontSHA256": "163046b72641bd0f34f14a63c9b84ea39ba35948e91282c4414d96d42cdd3752",
+    "backendSHA256": "163046b72641bd0f34f14a63c9b84ea39ba35948e91282c4414d96d42cdd3752"
+  },
+  {
+    "file": "docs/GUIDELINE.md",
+    "selected": "相同",
+    "frontSHA256": "02700491280d66a62609b6aa638b6c68e8a03f4be5b07353760025db9ad1b72c",
+    "backendSHA256": "02700491280d66a62609b6aa638b6c68e8a03f4be5b07353760025db9ad1b72c"
+  },
+  {
+    "file": "docs/NEXT_STEPS.md",
+    "selected": "相同",
+    "frontSHA256": "c0e9841318f6e9cd72050ff6927fbd78c45aa8723c647428e25b5748e9d1db61",
+    "backendSHA256": "c0e9841318f6e9cd72050ff6927fbd78c45aa8723c647428e25b5748e9d1db61"
+  },
+  {
+    "file": "docs/PRD.md",
+    "selected": "相同",
+    "frontSHA256": "98315cec2fe3f314985c17b06f0cec807d6803e89161cdada79d4ebe8a2391ad",
+    "backendSHA256": "98315cec2fe3f314985c17b06f0cec807d6803e89161cdada79d4ebe8a2391ad"
+  },
+  {
+    "file": "docs/PRD_VR_v0.2.md",
+    "selected": "相同",
+    "frontSHA256": "2aa8d5bda5ca7cc9f7b3b780ed7c8439f16158aa177c4c2607d3498f087ab54f",
+    "backendSHA256": "2aa8d5bda5ca7cc9f7b3b780ed7c8439f16158aa177c4c2607d3498f087ab54f"
+  },
+  {
+    "file": "docs/PRD_v0.3.md",
+    "selected": "相同",
+    "frontSHA256": "fd0d691c6b3b41be5428a88a0e57cbb13bd05997b59a039661e4e1911eaaeb73",
+    "backendSHA256": "fd0d691c6b3b41be5428a88a0e57cbb13bd05997b59a039661e4e1911eaaeb73"
+  },
+  {
+    "file": "docs/PRD_v0.4.md",
+    "selected": "前端独有",
+    "frontSHA256": "8083c59dc069b3bd1f00a042bfc0a09147d8a4c2a17d89956c89f547fb44ec82",
+    "backendSHA256": null
+  },
+  {
+    "file": "docs/README.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "d8b3d3a2441f21294881cd6ad297c3b2b1d23ef252d45b2bed592cda56346c4c"
+  },
+  {
+    "file": "docs/SCENE_ASSET_REVIEW.md",
+    "selected": "相同",
+    "frontSHA256": "286d2b4cc2b2285415dd9ae838e6caaabe2df55598c24b4877e9f84956836553",
+    "backendSHA256": "286d2b4cc2b2285415dd9ae838e6caaabe2df55598c24b4877e9f84956836553"
+  },
+  {
+    "file": "docs/SPEC_example.md",
+    "selected": "相同",
+    "frontSHA256": "11ddc25cf421b83273140ca5ec0868d1203371d66a4ce31fe58cb1f46de805be",
+    "backendSHA256": "11ddc25cf421b83273140ca5ec0868d1203371d66a4ce31fe58cb1f46de805be"
+  },
+  {
+    "file": "docs/VR_MATERIALS.md",
+    "selected": "相同",
+    "frontSHA256": "ba9cf7bc6676003127b861eb948259ee13060c2b829e33ec3cdda1cb5a64a858",
+    "backendSHA256": "ba9cf7bc6676003127b861eb948259ee13060c2b829e33ec3cdda1cb5a64a858"
+  },
+  {
+    "file": "docs/rag/CORPUS_COVERAGE.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "7be60fe3a978d1cc403974507e4f878ad6f389a7f6e32aa4a3b8ccfb08409d5e"
+  },
+  {
+    "file": "docs/rag/RAG_ANSWER_STYLE.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "ecc708c82398007bf16434d4526d8c54622cb203156370660fb7d952ba1382e3"
+  },
+  {
+    "file": "docs/rag/RAG_BACKEND_INTEGRATION.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "d6ad752973a2e79f5d2eb97cec58821bbcd0ef8339edad0fac9b0a89093321b9"
+  },
+  {
+    "file": "docs/rag/RAG_FLOW.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "69b29b4e2800e73c34c5a03721237dca955f228284a680eb3ccfc6dd558e0e0f"
+  },
+  {
+    "file": "docs/rag/RAG_RESEARCH_AND_EVALUATION.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "67769938a745051556849a6e5e54009c2db479d838e2311d48525339a7b4093d"
+  },
+  {
+    "file": "docs/rag/RAG_WORK_SUMMARY.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "8ae3190361a6fbfd6f9ccc60368dde763b19ae8cef8f3ae7754c65673af143ed"
+  },
+  {
+    "file": "docs/rag/README.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "fe31bde714d49d821a15336e6fa8966de28eccc82b8eafa156465988acf23d11"
+  },
+  {
+    "file": "docs/rag/evaluation/FENGXIAN_STYLE_ANSWERS.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "4c922e607ce82c8ec3de26b6282b3cb2ad89a64242c0398c6bdb662cef11fbb5"
+  },
+  {
+    "file": "docs/rag/evaluation/FENGXIAN_V3_ANSWERS.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "28dc0198b91b5f5cd356792d50b25c5b2744a2cf90d1bd46a5778e8ec8ed5249"
+  },
+  {
+    "file": "docs/rag/evaluation/LOCATION_GAP_ANSWERS.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "d8700a9c91bbcf8c4af166775c67af947c32b49a77edbcf1a6324fa567d6d747"
+  },
+  {
+    "file": "docs/rag/evaluation/MULTI_AREA_ANSWERS.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "bee57e3a87a7941f982119647265e85044f64a5e8b1d74e55ffa095a2af4b755"
+  },
+  {
+    "file": "docs/rag/evaluation/RAG_USER_FEEDBACK.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "d6d1d60708508fe2d169170014c0f1f0f699a847a395173cf4c305fb3c93bfd5"
+  },
+  {
+    "file": "docs/rag/evaluation/RAG_VALIDATION_2026-12-05.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "3025e01fb64b5d1369f0fba6584d4f059a30b174fa24f46a35310e8ee729714f"
+  },
+  {
+    "file": "docs/rag/history/CORPUS_HISTORY.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "07a0c02304e10281e4c43bc656a4b8a851b66660ac594ec1f608932ee3e3ade7"
+  },
+  {
+    "file": "docs/rag/history/DEVELOPMENT_LOG.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "fcfb97adf410eb9515db2c56cd9cfcd4233bdeec94567587cd8e8e6dbd34a1f6"
+  },
+  {
+    "file": "docs/rag/history/RAG_ACTIONS_PLAN.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "0b7a1e6907d2bbc7a928105bef6c6bba7d10741537871a353a4b746675f81f32"
+  },
+  {
+    "file": "docs/rag/history/RAG_TASK_PROMPT.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "26b8fb8ea4cb886ed0974c014e3effa5a8af04f4a1a5f90ca51c70c1535caf5a"
+  },
+  {
+    "file": "docs/rag/research/BAIMA_RESEARCH_DRAFT.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "629d9ad5929f829ba847f34fa7678b2ed26ddab1f93334a2e32837e7eabd246d"
+  },
+  {
+    "file": "docs/rag/research/FENGXIAN_RESEARCH_DRAFT.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "050a240d10efbe583913a80b559f9f43d570e833281364503c9cd71b38db43b9"
+  },
+  {
+    "file": "docs/rag/research/FENGXIAN_TOURISM_DRAFT.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "dfb8bb64e9bbd7215563679a629842c5b4e16d05b5886f6f1931e3b39142ccb8"
+  },
+  {
+    "file": "docs/rag/research/LAOJUN_RESEARCH_DRAFT.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "76015e06d4acabcacb6ac68426d1dd1390cdd5dc7c7ebaa0454668cc60898975"
+  },
+  {
+    "file": "docs/rag/research/LOCATION_GAP_RESEARCH_DRAFT.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "43295cd2988ba0e61b4e51e2148665555a566262cd652375590fb41ddce53326"
+  },
+  {
+    "file": "docs/rag/research/TOMB_MUSEUM_RESEARCH_DRAFT.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "660f75d4740d2858b560d3736d90ae8d7db4f25780344fd9d0b192dc9d53fc17"
+  },
+  {
+    "file": "docs/rag/research/VISIT_ORDER_RESEARCH.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "b9e1d9b94dfe76f0e0036e0207889235fa9d70f2fa2dfa2aad705cb6741250ab"
+  },
+  {
+    "file": "extensions/cultural-researcher/README.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "60e2b49ef5359c409bc83f5b1725cad7b569965e8b1a9fd5663284cfc3f1f298"
+  },
+  {
+    "file": "extensions/cultural-researcher/agent-config.json",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "8c6b769e2837115a4817e461601f2d7d8aa0bd6c35d7cc8e6337e6ba84429f1a"
+  },
+  {
+    "file": "extensions/cultural-researcher/instructions.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "334fd8d4d27f2af93c422783822176db39b9a2fcc74bcc718080d70c02e43310"
+  },
+  {
+    "file": "extensions/cultural-researcher/runs/2026-12-05.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "c933befa470a11232629c0368484e01e40fa1db74b0aa295efd9788ff41c6421"
+  },
+  {
+    "file": "extensions/cultural-researcher/runs/followup-prompt.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "e58b84ae2860e1d721155df0e423a6f91a66bd279dc9433a61fa17029b5c54ab"
+  },
+  {
+    "file": "extensions/cultural-researcher/runs/initial-prompt.md",
+    "selected": "后端独有",
+    "frontSHA256": null,
+    "backendSHA256": "9c3a76c960bc30a6e2395f308b8c6c0ffb2c046999e13a93c9acad63689bd6d9"
+  },
+  {
+    "file": "prototype/.gitignore",
+    "selected": "相同",
+    "frontSHA256": "3c41c32e43f81c5d244a5f90f1a91ec2da2d3ddafb0a3faf3dd229b6e92b6023",
+    "backendSHA256": "3c41c32e43f81c5d244a5f90f1a91ec2da2d3ddafb0a3faf3dd229b6e92b6023"
+  },
+  {
+    "file": "prototype/AGENTS.md",
+    "selected": "相同",
+    "frontSHA256": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0",
+    "backendSHA256": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0"
+  },
+  {
+    "file": "prototype/IMMERSIVE.md",
+    "selected": "相同",
+    "frontSHA256": "b6374f4d18da38e789e5855c30825c879820437bcb3ba06c46003200157daa7d",
+    "backendSHA256": "b6374f4d18da38e789e5855c30825c879820437bcb3ba06c46003200157daa7d"
+  },
+  {
+    "file": "prototype/README.md",
+    "selected": "相同",
+    "frontSHA256": "b9eb13755335d33e8da99cddc8637eb0629ba0dd7533e3f7bbf36799db338ded",
+    "backendSHA256": "b9eb13755335d33e8da99cddc8637eb0629ba0dd7533e3f7bbf36799db338ded"
+  },
+  {
+    "file": "prototype/app/HongleiBanshu-3.001.ttf",
+    "selected": "前端独有",
+    "frontSHA256": "2e2f4c9b39f3ccb556223808efd21f0c21dbbaeb22a8c38ce588479d2fc0590a",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/app/HuiwenMincho.otf",
+    "selected": "前端独有",
+    "frontSHA256": "1ea5d0450c0d034c3e4077f2b533d74fbd1bf1f14d938477389338e64d3d8d9c",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/app/LiXuKeShuFa-1.ttf",
+    "selected": "前端独有",
+    "frontSHA256": "31c549fc7f93258eff178d23665f82489eba52869bc889735d7901717a9d611a",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/app/MaShanZheng-OFL.txt",
+    "selected": "前端独有",
+    "frontSHA256": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/app/MaShanZheng-Regular.ttf",
+    "selected": "前端独有",
+    "frontSHA256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/app/SitePressMotion.tsx",
+    "selected": "前端独有",
+    "frontSHA256": "8ce46eae3384cb7daa1cf4079c5923d0d014766ed3e186dac49070d3216eab4e",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/app/explore/page.tsx",
+    "selected": "地图版前端",
+    "frontSHA256": "8a4ada9a24c9f76365099eec8bba1ec36a49105c71aad3f3cfd7b1346ea46113",
+    "backendSHA256": "f35187b4b51d5695fe1a1fe06cdf74ad8340b84cf35afa8a531595c5021f3c9b"
+  },
+  {
+    "file": "prototype/app/globals.css",
+    "selected": "地图版前端",
+    "frontSHA256": "540ca0a2a30815baa138fa076b4884cd45f4194d1007477a90d3b891d2709ae8",
+    "backendSHA256": "5d4f43a46b5efe7a1f69e6e87583719b64d71a3167367a9c8d811d25666c6786"
+  },
+  {
+    "file": "prototype/app/immersive/ImmersiveRoute.tsx",
+    "selected": "地图版前端",
+    "frontSHA256": "3beff3ff301bcc8b09a7d3f5ea2cd93b40e6dabcce7d61d8402f6d327bd5b63d",
+    "backendSHA256": "cabeae91412459487a399baea208a8ae7a8b6ed71b9fdbfa5fb262c81b02676a"
+  },
+  {
+    "file": "prototype/app/immersive/ImmersiveScene.tsx",
+    "selected": "地图版前端",
+    "frontSHA256": "03fe2c6efb3cb21334109a9530b1a0f89d6beb95eaacdde25daf26b010871d09",
+    "backendSHA256": "7e5f49811cf4511b943767b76909aeca6d22acaebe345dcab2af729ecac74670"
+  },
+  {
+    "file": "prototype/app/immersive/page.tsx",
+    "selected": "相同",
+    "frontSHA256": "7f248326d06d4b4c4f0636767e97611bec291e3d52536611c21f6c5b1eb2d73d",
+    "backendSHA256": "7f248326d06d4b4c4f0636767e97611bec291e3d52536611c21f6c5b1eb2d73d"
+  },
+  {
+    "file": "prototype/app/immersive/refined.css",
+    "selected": "地图版前端",
+    "frontSHA256": "62909327d4ed353e619f78db8fcbc6f77a992a388ea0b33c35a3c2a6b614ed9c",
+    "backendSHA256": "f8cf30bc3bc9c0a0b9f1d37d82bf711c5d3cf60897c2c1cb2bc213a33ad218b0"
+  },
+  {
+    "file": "prototype/app/immersive/scene.css",
+    "selected": "相同",
+    "frontSHA256": "b11e1680de86d2a3f3fba9168c377ab91a7d8a6abe415ba85b9057ef98e46059",
+    "backendSHA256": "b11e1680de86d2a3f3fba9168c377ab91a7d8a6abe415ba85b9057ef98e46059"
+  },
+  {
+    "file": "prototype/app/layout.tsx",
+    "selected": "地图版前端",
+    "frontSHA256": "8887e5500520a9603f9936839530e06e2d16d2b7710aabe694f43191ea283a96",
+    "backendSHA256": "0ae8272953f9296388e72800218bb564bba21c7c7d5eb5b5bf2b13dfe090c625"
+  },
+  {
+    "file": "prototype/app/page.tsx",
+    "selected": "地图版前端",
+    "frontSHA256": "7491199bd34d2a381664f3f05e23a6e956902f0b4c8d943dfe6936e9df711dda",
+    "backendSHA256": "1c5e82dafa61486f0df6e63286aca1f822f870257b1d61562d06c270fd0ff1fe"
+  },
+  {
+    "file": "prototype/app/panorama/page.tsx",
+    "selected": "相同",
+    "frontSHA256": "365ba9a7049c35e3c08cb99405c0c35565f05b46160ca4ba3b5f860cb2715e93",
+    "backendSHA256": "365ba9a7049c35e3c08cb99405c0c35565f05b46160ca4ba3b5f860cb2715e93"
+  },
+  {
+    "file": "prototype/app/panorama/panorama.css",
+    "selected": "相同",
+    "frontSHA256": "c01de0c6dd73ff0bd6a5c72355939529cdce25ea762c863187db45953f7b0721",
+    "backendSHA256": "c01de0c6dd73ff0bd6a5c72355939529cdce25ea762c863187db45953f7b0721"
+  },
+  {
+    "file": "prototype/app/sky-lantern-cursor.svg",
+    "selected": "前端独有",
+    "frontSHA256": "6d8c22c9abffa0a92122cac01a347f53bec2aff3ffddb7f69605480d399b4198",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/components/BrushTitle.tsx",
+    "selected": "前端独有",
+    "frontSHA256": "534d9f08a55f2b5a2fe3744ae2872bb96f8e4c80d331c5514221bc0e78eb5493",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/components/HomeGallery.tsx",
+    "selected": "地图版前端",
+    "frontSHA256": "e9e1c7412e7a9f035712212f49428bfb2a9fd0d461251104eb624db7dcac64ee",
+    "backendSHA256": "e5de741eeb58536de60ba1e61a82434e8757e8276279359a3a6a897e46cd14cf"
+  },
+  {
+    "file": "prototype/components/LanguageSelect.tsx",
+    "selected": "前端独有",
+    "frontSHA256": "2e8c14b294aff322404e3803c411287b222f4843b3f4c4a82d3323b639526220",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/components/MapJourney.tsx",
+    "selected": "前端独有",
+    "frontSHA256": "9fe60a1cab6ac8bcdb411c550c8ccbec3c271e94e3c6f7cfeea2f77a6598cc9c",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/components/PlaceArtwork.tsx",
+    "selected": "相同",
+    "frontSHA256": "f8a509b2dc4920fadeb3d63a678cbc944b7fa1b71e61dc100b6c6b639296510d",
+    "backendSHA256": "f8a509b2dc4920fadeb3d63a678cbc944b7fa1b71e61dc100b6c6b639296510d"
+  },
+  {
+    "file": "prototype/components/SiteNavigation.tsx",
+    "selected": "地图版前端",
+    "frontSHA256": "875f154958d230a47d7a78a3782f60732231e623e53708fbf4ec92893210a180",
+    "backendSHA256": "36d5b4bb31e3fe8110d7fab850c364ac42adbe77f937dc54eda1b71cc9fc270a"
+  },
+  {
+    "file": "prototype/components/UrlStateSync.tsx",
+    "selected": "相同",
+    "frontSHA256": "9b49bb78e98b39ac426ffebdcffd983a90263041b2d133131b9cb5eb3ddabffd",
+    "backendSHA256": "9b49bb78e98b39ac426ffebdcffd983a90263041b2d133131b9cb5eb3ddabffd"
+  },
+  {
+    "file": "prototype/components/brush-artwork.ts",
+    "selected": "前端独有",
+    "frontSHA256": "0ac2fc8ec2084f86fef6a0f82ef11d18631ce947cf5aba7f7b59895f588e7c85",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/components/home-gallery.css",
+    "selected": "相同",
+    "frontSHA256": "801e2ab6f9de7d7addcb3bc8aa2b84a8144c3cff3538a47af4814593ac182cb9",
+    "backendSHA256": "801e2ab6f9de7d7addcb3bc8aa2b84a8144c3cff3538a47af4814593ac182cb9"
+  },
+  {
+    "file": "prototype/components/map-journey.css",
+    "selected": "前端独有",
+    "frontSHA256": "758d2f38b816b9827ed4ce1739b9a4399840d5b7bcd5841fb82d30b49d844457",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/components/site-navigation.css",
+    "selected": "相同",
+    "frontSHA256": "6f248456188b0c920b741a479fcb65cf1d9dff6477ef7163c9967cb61ed98fe5",
+    "backendSHA256": "6f248456188b0c920b741a479fcb65cf1d9dff6477ef7163c9967cb61ed98fe5"
+  },
+  {
+    "file": "prototype/lib/content.ts",
+    "selected": "地图版前端",
+    "frontSHA256": "ae8811fc9167770e108fe3fed9b053f48a512075472cd6f5dfee30e78e289ca9",
+    "backendSHA256": "f2dc99183fb7a20ceea78eb099aa27ddd840e05d670f9ef95b3a879ce37da7c7"
+  },
+  {
+    "file": "prototype/lib/guide-navigation.ts",
+    "selected": "地图版前端",
+    "frontSHA256": "142ba6fafa679218584f95d296dae74756f056c031412fe1e56827f4496fa70e",
+    "backendSHA256": "9a0b82f64907bee943a94b27cc6e050b30968879506dd619e2712dd1a92e3f71"
+  },
+  {
+    "file": "prototype/lib/immersive-en.json",
+    "selected": "前端独有",
+    "frontSHA256": "5f60b45bb76dc0ab24e3f1c30ac7cdc0ccd55907c8d271b57db86a41c13b522a",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/lib/immersive-guides.ts",
+    "selected": "地图版前端",
+    "frontSHA256": "98f83845ce1c1ba2ce4d6a80b3eca7ad74a087a09dcae26e7764778da6be476d",
+    "backendSHA256": "cbe5a346372e30438bd81b19c5616ef0869d1d401efafdb38165b397f8c4c574"
+  },
+  {
+    "file": "prototype/lib/immersive-language.ts",
+    "selected": "前端独有",
+    "frontSHA256": "66fb928893228eec4c6046a007fe7f8a737e40f7b8a75567c9cd16a3469c9f20",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/lib/laojun-guides.ts",
+    "selected": "前端独有",
+    "frontSHA256": "fbdb70f63f95d99d9e924bb58faf0829d803418c354753e4ae45ebac9fb39a31",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/lib/longmen-extra-guides.ts",
+    "selected": "前端独有",
+    "frontSHA256": "6e4ab619f33bda5ec767827eefe621c3422fc8c4ba7da8cc969d807e30481572",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/lib/museum-extra-guides.ts",
+    "selected": "前端独有",
+    "frontSHA256": "b0df8e2b2e0ab38110c4fa4a65d4f465523fd25bbb7f606e9607fdd90efa9e6e",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/lib/scene-camera.ts",
+    "selected": "相同",
+    "frontSHA256": "4e77823380c205aa00247a38bf5cb7dc2752dcd687fc3af8c9168caa992ccbce",
+    "backendSHA256": "4e77823380c205aa00247a38bf5cb7dc2752dcd687fc3af8c9168caa992ccbce"
+  },
+  {
+    "file": "prototype/lib/site-path.ts",
+    "selected": "相同",
+    "frontSHA256": "57daac8163a852013ac9c5b61b8032e924aacb2b0718f40ba3126c852159e204",
+    "backendSHA256": "57daac8163a852013ac9c5b61b8032e924aacb2b0718f40ba3126c852159e204"
+  },
+  {
+    "file": "prototype/lib/temple-guides.ts",
+    "selected": "前端独有",
+    "frontSHA256": "a93eb64b0894ecb8aa8e11bb65d847b632f607c2fcda1d9ba086c69e4140eaf6",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/next-env.d.ts",
+    "selected": "相同",
+    "frontSHA256": "d55d89a99f49bee7df149125eb311367460827b1d986ae98ca312c9e10caa478",
+    "backendSHA256": "d55d89a99f49bee7df149125eb311367460827b1d986ae98ca312c9e10caa478"
+  },
+  {
+    "file": "prototype/next.config.ts",
+    "selected": "相同",
+    "frontSHA256": "43c6d4d99b0b6c27bc6ff5ea64de896dacffd80b7c81337c564b75bac38e7325",
+    "backendSHA256": "43c6d4d99b0b6c27bc6ff5ea64de896dacffd80b7c81337c564b75bac38e7325"
+  },
+  {
+    "file": "prototype/package-lock.json",
+    "selected": "相同",
+    "frontSHA256": "b8b3e5200f5a403526ed55b3983189b5e5fa94f9ac4fd23a400574befbc05afb",
+    "backendSHA256": "b8b3e5200f5a403526ed55b3983189b5e5fa94f9ac4fd23a400574befbc05afb"
+  },
+  {
+    "file": "prototype/package.json",
+    "selected": "相同",
+    "frontSHA256": "0971a22759407be958deba6f4eb89b4f72beeebe0e2ef3affc1e18b564fbf4fe",
+    "backendSHA256": "0971a22759407be958deba6f4eb89b4f72beeebe0e2ef3affc1e18b564fbf4fe"
+  },
+  {
+    "file": "prototype/public/maps/longmen-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "b175919d258109e68bc9b40e277621103c6d7bddd9a4642875003d2f3cfd1717",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/longmen-locations-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "27324f8939ddae86a6bace494703d4e93b807884a682b4286dbe124af1fcf6aa",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/longmen-original.png",
+    "selected": "前端独有",
+    "frontSHA256": "402ed75a7276ae921f61d771459bdbc3c849307f10cb352c5f7fc9b53f2f363c",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/luoyang-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "ee1e7a19619a01be3442112bb608ccf4c907251f90460ec1398bcc0d8364098a",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/luoyang-calligraphy.png",
+    "selected": "前端独有",
+    "frontSHA256": "38bd94002ea70ce9585144e4f417ae53c1e372b9fa5ecc1c7f0e64f5ea7ab8aa",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/luoyang-original.png",
+    "selected": "前端独有",
+    "frontSHA256": "c4e2932c2e8cf332313c332d93694ff51a305d5069e66ca8f625c85ce7c777e2",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/mountain-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "af4c4f5cd66b4bf7d505918454158bf23151ab4b10641b0742f52b6320292988",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/mountain-locations-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "1b061f075dcf4c27aa49e60709636220ecf7dab0fc9e6916b661a53fddfd292f",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/mountain-original.png",
+    "selected": "前端独有",
+    "frontSHA256": "83c90645f1087af8306487a07e8823140b70d06ab533d23b6d23c455fd6c244a",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/museum-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "e337ceca5d1159c725da7f143698c1ea729802cf5a362fa13517ad2b9d595ac4",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/museum-locations-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "880ca5e243aee9e1af8746ab8806a2a8ade4786e91736c578e05b8d2e36e1b3c",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/museum-original.png",
+    "selected": "前端独有",
+    "frontSHA256": "02418e629e08d9659a6c4c19747d9aa61bb712e088f126abf7a2e4307fa802ae",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/temple-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "29fdeded7287bb148fedca5d34b9c3e1780a12e7b1cacaafa7cbcfe37b29a2b0",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/temple-central-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "4922af97179cfbc9ed866d6b1bd0ba17883b1751b96f938f7e11ae7724fa4526",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/temple-layout-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "c6988a9540262d3e84572d3587d6d0570f942cd0faba31ca12a245ca91e9d3b8",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/temple-locations-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "312ce3470c21ac759ed7d63a3d79c0d3df79a7cbc32e55f0d9ba55532d48e575",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/temple-original.png",
+    "selected": "前端独有",
+    "frontSHA256": "0a6a78a6a45c834f34f739abccf917793db2be90305cd14088394e509c8fb83c",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/maps/temple-series-atlas.png",
+    "selected": "前端独有",
+    "frontSHA256": "35832a9ad74fc7c19b95629a1932490af81c653e7318482eadce6e5cabac5423",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/panoramas/README.md",
+    "selected": "相同",
+    "frontSHA256": "62000edf90f765e983ffc69e3c25b06530237e9609ab2f9083b247481c35a2e2",
+    "backendSHA256": "62000edf90f765e983ffc69e3c25b06530237e9609ab2f9083b247481c35a2e2"
+  },
+  {
+    "file": "prototype/public/panoramas/fengxian-close.png",
+    "selected": "相同",
+    "frontSHA256": "c3a01ea9787ac049b6d8552f425c6712b25c336c4bf3b5e208405440f5f1b148",
+    "backendSHA256": "c3a01ea9787ac049b6d8552f425c6712b25c336c4bf3b5e208405440f5f1b148"
+  },
+  {
+    "file": "prototype/public/panoramas/fengxian-v2.png",
+    "selected": "相同",
+    "frontSHA256": "3bd2828b5bed9c15e64de4ad7ab5218642c14fd13a939167bab348a965224798",
+    "backendSHA256": "3bd2828b5bed9c15e64de4ad7ab5218642c14fd13a939167bab348a965224798"
+  },
+  {
+    "file": "prototype/public/scenes/CREDITS.md",
+    "selected": "地图版前端",
+    "frontSHA256": "4666effdf4e1b1597b1af48fdf875c45296228bd2692747c2178f478ba04d993",
+    "backendSHA256": "84138b4f13058f2e4336d95b0e3a8055922ebb75d8401a682be02d5023dbef63"
+  },
+  {
+    "file": "prototype/public/scenes/fengxian/CREDITS.md",
+    "selected": "前端独有",
+    "frontSHA256": "54c472fe116445c294b28d1e406f7f27eab587fae06a34f61b0efa2ccc65a207",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/fengxian/fengxian-buddha-real.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "8804e35a53ad6ce1f7644e369227e027d36094188a3f60005de150c3d3c9bf59",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/fengxian/fengxian-face-real.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "0457beb1aafdc68b2a8ea17323928cb7e1f81d254d7bcafae9c1196857cc08ac",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/fengxian/fengxian-guardians-real.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "4a5d7665deb5a8ae53637543a893b2c254c7ccec79f488bd1223b32be81e86c7",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/fengxian/fengxian-main-real.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "b3420844d7847a8e083b5544f169d0f9bbfee786657d631f917ad3681097eb8e",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/fengxian/fengxian-robes-real.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "bb2c83c4d298b89597bfb2959612c6bf11cf852c239b0c91989763bc8b212887",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/laojun-summit.png",
+    "selected": "相同",
+    "frontSHA256": "8725831e7599d11756d99ad25128164f069480388cb3001aa3be7bd41b06f402",
+    "backendSHA256": "8725831e7599d11756d99ad25128164f069480388cb3001aa3be7bd41b06f402"
+  },
+  {
+    "file": "prototype/public/scenes/laojun/laozi-plaza-enhanced.png",
+    "selected": "前端独有",
+    "frontSHA256": "17a20a18edee3738fa5b6b0d4a149e73d773b5817655b2abc9f22be9fba01c2e",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/laojun/laozi-plaza.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "87f362ee617f180fdf0db460350c14db387347132eb232465b36338e5aee6ec3",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/laojun/summit-snow-clear.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "c2e00a150afd085c655452defd0bb4b5fc6273555a5efa0af089e0d793833740",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/laojun/summit-snow.png",
+    "selected": "前端独有",
+    "frontSHA256": "882c28ec1abb016843f956a8da2ad1abb6d00be504cdc93c35cdf24fe02ec3e0",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/laojun/summit.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "39f50641a1e2b2bfdfaaadf87400b9fcc43babfe4e09c0a2a86037365886751e",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/laojun/ten-mile-snow-clear.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "73c143953a1dea0da482603701dab38e627323cb59c7f71a3e05e47d8ef53e63",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/laojun/ten-mile-snow.png",
+    "selected": "前端独有",
+    "frontSHA256": "78fbad5db735d6e8a9af41a756c7ae89a08f12f667ee837bc71fafdfeef90cb2",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/laojun/ten-mile.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "e1ade5f21ad599f28a618e33569f72c37167bdbf79c2abc2a75be9a10c14f1cc",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/CREDITS.md",
+    "selected": "前端独有",
+    "frontSHA256": "45c2e76450adfe1e445479950770dc588fec2b4e7631b19a6018345032b68375",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/binyang-art-v1.png",
+    "selected": "前端独有",
+    "frontSHA256": "6799dea7e75660b3a7a9be1f3478e7a7cdd4f3b5df05e9f6bc75438be8650e95",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/binyang-main-real.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "da7c8f86ccfe53fb9955ef31783c3fc8573588425a35b6ff476ba4ed631f6a77",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/binyang-reference.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "986ad64baaeabedbeaa0bab856fda5007c01a415e17890580b1d43cf77f28285",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/binyang-robes-real.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "4b8ad61aaeb5e86c26822bc2a5febba18444e544ef4d4e0600cc312de3f1f51b",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/empress-art-v1.png",
+    "selected": "前端独有",
+    "frontSHA256": "8ef79e39ea86c98ebbe3829d33ee28affd0312014a68d7389a4e2b2e11cd2229",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/empress-comparison-reference.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "74c637632801e3078b33f51c7f583b35c7eefd1ea788260090a9fb6b4d112785",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/empress-rubbing.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "7fabd90103cc7f59276e91ba4698e5fdbfa9325c5505d210ef371394b45e10c6",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/imperial-procession-met.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "baee227ea530a903af1fa0a7bb6926d893012a0f46a76812852b0bf3677f01da",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/lianhua-art-v1.png",
+    "selected": "前端独有",
+    "frontSHA256": "25c71dce417e410f6977041b2e1618bf99e6b1e59c10d22cae234d180677b3c6",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/lianhua-ceiling-real.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "f36ce7ecfaa05ddbea3453697ded38c4bc013701d6427679fd613da69d63ce6d",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/lianhua-interior-real.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "70bb7a0884922ffba89a81a76585cc0613f8ea0a79ff99db765a6d8cdd68a922",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/lianhua-main-real.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "93ef6a876948c1ff8b64bd70151e7ffc4902980c6c633b91acfa12a2add8320b",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/longmen/lianhua-niches-real.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "5e6f6d0a275448f6bd3082a5279c599e7ba01bfd287df1428756b7c257276975",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/museum/bu-fuxi-clear.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "db50228fe1bb9532fa267e12f8e116c059c34864a63b2c2f865a46f8fd1b9613",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/museum/bu-fuxi.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "f594054b6729fab91e3f3656ff71c64e145d00665767d4c75ec141a9c728e3d2",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/museum/bu-mural-user.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "0ad5aa74f2c332661d32757bee162fb0a1de569967510eb7b4730e25c7f2d6d3",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/museum/jingling-chamber-clear.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "eec514aa1c6588e31a4269a7a4860bd2f62fdf0837534379fa4ebc958e18e167",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/museum/jingling-chamber.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "2aaafb571dd6dc67e4cdb4dd36477f8bd77787bf4e9b88a4a0e9b291ed1df988",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/museum/jingling-entrance-enhanced.png",
+    "selected": "前端独有",
+    "frontSHA256": "cce8abc176c49c7e0208083076680eafcd31d1bb623361f2171c0d4c1dfb7841",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/museum/jingling-entrance-user.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "a7ff76813716ca5583fffb5e02470e23b591fb672c7b176b32eb9becbfc19bce",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/songsilang-brackets-clear.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "794de85a4b3692f64b78d8d122feefeab242b1f105577b4fa582cc70e33f221d",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/songsilang-brackets.jpg",
+    "selected": "相同",
+    "frontSHA256": "cea5d85187afb238dc80d3c6361e10a0100c2b1af9e79e243c16dd32f7f4f11a",
+    "backendSHA256": "cea5d85187afb238dc80d3c6361e10a0100c2b1af9e79e243c16dd32f7f4f11a"
+  },
+  {
+    "file": "prototype/public/scenes/songsilang-chamber.png",
+    "selected": "相同",
+    "frontSHA256": "8d0d940eef796d822a377a2f1b5a4d04a5fe67e6572f0b0ad784d95a55598fd8",
+    "backendSHA256": "8d0d940eef796d822a377a2f1b5a4d04a5fe67e6572f0b0ad784d95a55598fd8"
+  },
+  {
+    "file": "prototype/public/scenes/songsilang-feast-clear.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "7ba26724b8074594d35ae73197b33f4237b353004c338eec61e1e18e353a5368",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/songsilang-feast.jpg",
+    "selected": "相同",
+    "frontSHA256": "f2b83c36db521aeb747ee34d739d237fb23e681c33471701b79cad930bcd60f1",
+    "backendSHA256": "f2b83c36db521aeb747ee34d739d237fb23e681c33471701b79cad930bcd60f1"
+  },
+  {
+    "file": "prototype/public/scenes/songsilang-story-v3.png",
+    "selected": "相同",
+    "frontSHA256": "bab9d088d4cca5dd10d107d804c62d5cfe90b286ec6a9c3670b7c65efbc44ace",
+    "backendSHA256": "bab9d088d4cca5dd10d107d804c62d5cfe90b286ec6a9c3670b7c65efbc44ace"
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse-international.png",
+    "selected": "相同",
+    "frontSHA256": "f4d7cf0a60dbd412566c4c6aae4d46e88d4b70f8f88c478463fe5cd5bc61d2bb",
+    "backendSHA256": "f4d7cf0a60dbd412566c4c6aae4d46e88d4b70f8f88c478463fe5cd5bc61d2bb"
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/forecourt-clear.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "39aff09df90ecb2f803c0e37f53eb77ef63fc62e6755dcffb52820b772bb7a57",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/forecourt-detail-enhanced.png",
+    "selected": "前端独有",
+    "frontSHA256": "a989282c14afa939ef4b8e8a67e24ab51041860645d7fa17c57783f3519b4b96",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/forecourt.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "1119085ba2fc48b2a2a08205c0fda412567e9285dbe2d7cd116aab8f3457d9a3",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/gate-front-enhanced.png",
+    "selected": "前端独有",
+    "frontSHA256": "67cfbddea75ee5c50c318874c2be2004220fb9cdd2d5995b618fc60265890c9d",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/gate-front.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "79f95e34c0adb59443c03e14b8f64687799222054eec2e2428d4aa682aaae236",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/gate-stone-horse-clear.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "759c4a20c20ba350f9efa58c4b22f17ab7968917eeeddfea4eb4de85e2073917",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/gate-stone-horse.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "ec15b3dc71f51b4049c21f020a31d02145f2511bf5b4ed96dc23ee433cfddf37",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/gate-wide.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "274fa4b8ec1fea80e12e24c319013ddf18bf77a0fe117824d84faae5d0c86579",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/gate.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "7e17b5d1f283b9bb14536ef2401033cf6b6faf5c932e3ccce50d7261e493666f",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/india-clear.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "69732932807954c0ed263626cfbc1b931d4bcaebb3534db37b19203d99823c64",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/india-enhanced.png",
+    "selected": "前端独有",
+    "frontSHA256": "bbe28a37a76b44e4b131ca110101fe74d9203be5a597cedc30280c059a212dff",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/india.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "13cdbc1ba2ab2a32c1373f22b95e0a9dffdbcc92f8c7e3754657009189f30079",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/myanmar-clear.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "ab3f56089cbdbae44f2f65fc31291e48e7f0431865ffe94a40a799d8cd3d64e5",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/myanmar-enhanced.png",
+    "selected": "前端独有",
+    "frontSHA256": "2f1e65236267c5f72a679848e5df18648e0494138ce16fa91fe983c5ca5dd807",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/myanmar.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "ddd3beb5f995b2d015d4cfa44c06d5a688456770c20cfb10077aae39e540d578",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/thai-hall-extended.png",
+    "selected": "前端独有",
+    "frontSHA256": "b441c88d246b149513a4b3782a9e971b4b4f0a6259ba49cee742a544ae23e828",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/thailand-clear.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "128092c077d9372cc260f92401aa97aa58882637c2376c20aee9c61474782911",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/scenes/whitehorse/thailand.jpg",
+    "selected": "前端独有",
+    "frontSHA256": "23b5360c1c8f47bd27401900eaa93e359e664bfbc686e8ccb2f4b24cde303a85",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/titles/entrance.png",
+    "selected": "前端独有",
+    "frontSHA256": "9d80bcc36be71bd67a1796de1c15ff1ea2f26f3b972b694bf061ccd32a159ce1",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/titles/maps.png",
+    "selected": "前端独有",
+    "frontSHA256": "65c25d36f6ebfa00919cf5b1c24d1e5e44f0f20cfefcfc58007b37ed15a490b9",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/public/titles/scenes.png",
+    "selected": "前端独有",
+    "frontSHA256": "845b8f8ab2f2caceada875fd16d66444b0ca971e4cfe278370ac7fb1d67ddb15",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/tests/guide-navigation.test.cjs",
+    "selected": "地图版前端",
+    "frontSHA256": "64ac381b4f36941a9b9c157cf2b4ec51d1f3bdff7e78982a156e7b5d88fa923e",
+    "backendSHA256": "42add00dfa1640e0212f74b1222e60700f679ca98fc2e6e2550ea15bff272c29"
+  },
+  {
+    "file": "prototype/tests/immersive-language.test.cjs",
+    "selected": "前端独有",
+    "frontSHA256": "a3d816fcafbd46d09d949e63ae6c8bc7cbacb3e1bce798f696cad62fd452042c",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/tests/longmen-media.test.cjs",
+    "selected": "前端独有",
+    "frontSHA256": "17a6dd9ed9f4ee8034b7c2750efaadcec956a403dee2ed1c2d4c37725ffdd762",
+    "backendSHA256": null
+  },
+  {
+    "file": "prototype/tests/scene-camera.test.cjs",
+    "selected": "相同",
+    "frontSHA256": "c8c441b1ae050af4a69c43e7bfc0cc471c5c31598df454bc1f101af8ef827832",
+    "backendSHA256": "c8c441b1ae050af4a69c43e7bfc0cc471c5c31598df454bc1f101af8ef827832"
+  },
+  {
+    "file": "prototype/tests/site-path.test.cjs",
+    "selected": "相同",
+    "frontSHA256": "8dec784a3392dea3e1e44255e658a23f7f47216787dfbdfd3305d8e9e3b059df",
+    "backendSHA256": "8dec784a3392dea3e1e44255e658a23f7f47216787dfbdfd3305d8e9e3b059df"
+  },
+  {
+    "file": "prototype/tsconfig.json",
+    "selected": "相同",
+    "frontSHA256": "4f919e225d9b474afe13b9750ef99abca88968cac4192873f9efae8b6662e3c5",
+    "backendSHA256": "4f919e225d9b474afe13b9750ef99abca88968cac4192873f9efae8b6662e3c5"
+  }
+]

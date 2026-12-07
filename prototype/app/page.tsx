@@ -1,1 +1,1 @@
-export { default } from '../components/HomeGallery';
+export { default } from '../components/MapJourney';

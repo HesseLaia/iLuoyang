@@ -1,0 +1,2116 @@
+[
+  {
+    "background": "/scenes/songsilang-feast-clear.jpg",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 933,
+        "loaded": true,
+        "src": "/scenes/songsilang-feast.jpg",
+        "width": 1400
+      }
+    ],
+    "scroll": 997,
+    "title": "夫妇对饮图",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=murals&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：夫妇对饮图",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：砖雕斗拱与宅院空间",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：格窗与壁面分隔",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/songsilang-feast-clear.jpg",
+    "client": 474,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 933,
+        "loaded": true,
+        "src": "/scenes/songsilang-brackets.jpg",
+        "width": 1400
+      }
+    ],
+    "scroll": 913,
+    "title": "砖雕斗拱与宅院空间",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=murals&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：夫妇对饮图",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：砖雕斗拱与宅院空间",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：格窗与壁面分隔",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/songsilang-feast-clear.jpg",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 933,
+        "loaded": true,
+        "src": "/scenes/songsilang-feast.jpg",
+        "width": 1400
+      }
+    ],
+    "scroll": 1022,
+    "title": "格窗与壁面分隔",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=murals&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：夫妇对饮图",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：砖雕斗拱与宅院空间",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：格窗与壁面分隔",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/jingling-entrance-enhanced.png",
+    "client": 526,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1200,
+        "loaded": true,
+        "src": "/scenes/museum/jingling-entrance-real.webp",
+        "width": 1600
+      }
+    ],
+    "scroll": 912,
+    "title": "景陵入口",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=jingling&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：景陵入口",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/jingling-chamber-clear.jpg",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 2592,
+        "loaded": true,
+        "src": "/scenes/museum/jingling-chamber.jpg",
+        "width": 3888
+      }
+    ],
+    "scroll": 852,
+    "title": "砖砌墓室与穹窿",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=jingling&lang=zh",
+    "view": 1,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：砖砌墓室与穹窿",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：砖层与砌筑秩序",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/jingling-chamber-clear.jpg",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 2592,
+        "loaded": true,
+        "src": "/scenes/museum/jingling-chamber.jpg",
+        "width": 3888
+      }
+    ],
+    "scroll": 891,
+    "title": "砖层与砌筑秩序",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=jingling&lang=zh",
+    "view": 1,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：砖砌墓室与穹窿",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：砖层与砌筑秩序",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/bu-mural-user.jpg",
+    "client": 474,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 286,
+        "loaded": true,
+        "src": "/scenes/museum/bu-fuxi.jpg",
+        "width": 200
+      }
+    ],
+    "scroll": 1090,
+    "title": "伏羲与天界图",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=bu-qianqiu&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：伏羲与天界图",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：月亮与天界想象",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：二十块砖上的长卷",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/bu-mural-user.jpg",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1280,
+        "loaded": true,
+        "src": "/scenes/museum/bu-mural-user.jpg",
+        "width": 2276
+      }
+    ],
+    "scroll": 1085,
+    "title": "月亮与天界想象",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=bu-qianqiu&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：伏羲与天界图",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：月亮与天界想象",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：二十块砖上的长卷",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/bu-mural-user.jpg",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1280,
+        "loaded": true,
+        "src": "/scenes/museum/bu-mural-user.jpg",
+        "width": 2276
+      }
+    ],
+    "scroll": 997,
+    "title": "二十块砖上的长卷",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=bu-qianqiu&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：伏羲与天界图",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：月亮与天界想象",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：二十块砖上的长卷",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/gate-front-enhanced.png",
+    "client": 474,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 3801,
+        "loaded": true,
+        "src": "/scenes/whitehorse/gate.jpg",
+        "width": 5660
+      }
+    ],
+    "scroll": 940,
+    "title": "山门与寺名",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=gate&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：山门与寺名",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：门洞与中轴",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：山门屋顶与檐线",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/gate-front-enhanced.png",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 657,
+        "loaded": true,
+        "src": "/scenes/whitehorse/gate-front.jpg",
+        "width": 1170
+      }
+    ],
+    "scroll": 1063,
+    "title": "门洞与中轴",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=gate&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：山门与寺名",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：门洞与中轴",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：山门屋顶与檐线",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/gate-front-enhanced.png",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 935,
+        "loaded": true,
+        "src": "/scenes/whitehorse/gate-wide.jpg",
+        "width": 1440
+      }
+    ],
+    "scroll": 868,
+    "title": "山门屋顶与檐线",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=gate&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：山门与寺名",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：门洞与中轴",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：山门屋顶与檐线",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/forecourt-detail-enhanced.png",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 2425,
+        "loaded": true,
+        "src": "/scenes/whitehorse/forecourt.jpg",
+        "width": 3000
+      }
+    ],
+    "scroll": 913,
+    "title": "天王殿匾额",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=forecourt&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：天王殿匾额",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：殿门与前檐",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：门扇与格窗",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/forecourt-detail-enhanced.png",
+    "client": 474,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 2425,
+        "loaded": true,
+        "src": "/scenes/whitehorse/forecourt.jpg",
+        "width": 3000
+      }
+    ],
+    "scroll": 980,
+    "title": "殿门与前檐",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=forecourt&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：天王殿匾额",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：殿门与前檐",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：门扇与格窗",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/forecourt-detail-enhanced.png",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 2425,
+        "loaded": true,
+        "src": "/scenes/whitehorse/forecourt.jpg",
+        "width": 3000
+      }
+    ],
+    "scroll": 1109,
+    "title": "门扇与格窗",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=forecourt&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：天王殿匾额",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：殿门与前檐",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：门扇与格窗",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/thai-hall-extended.png",
+    "client": 526,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 854,
+        "loaded": true,
+        "src": "/scenes/whitehorse/thailand.jpg",
+        "width": 1280
+      }
+    ],
+    "scroll": 913,
+    "title": "尖山墙",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=exchange&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：尖山墙",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/india-enhanced.png",
+    "client": 526,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1000,
+        "loaded": true,
+        "src": "/scenes/whitehorse/india.jpg",
+        "width": 1280
+      }
+    ],
+    "scroll": 947,
+    "title": "半球形穹顶",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=exchange&lang=zh",
+    "view": 1,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：半球形穹顶",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/myanmar-enhanced.png",
+    "client": 526,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 864,
+        "loaded": true,
+        "src": "/scenes/whitehorse/myanmar.jpg",
+        "width": 1280
+      }
+    ],
+    "scroll": 915,
+    "title": "塔身与尖顶",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=exchange&lang=zh",
+    "view": 2,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：塔身与尖顶",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/summit-snow-clear.jpg",
+    "client": 474,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 3096,
+        "loaded": true,
+        "src": "/scenes/laojun/summit.jpg",
+        "width": 4392
+      }
+    ],
+    "scroll": 924,
+    "title": "依山而建的殿堂",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=summit&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：依山而建的殿堂",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：峰顶的金色屋面",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：山脊与登临",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/summit-snow-clear.jpg",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1170,
+        "loaded": true,
+        "src": "/scenes/laojun/summit-snow.png",
+        "width": 2014
+      }
+    ],
+    "scroll": 995,
+    "title": "峰顶的金色屋面",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=summit&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：依山而建的殿堂",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：峰顶的金色屋面",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：山脊与登临",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/summit-snow-clear.jpg",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1170,
+        "loaded": true,
+        "src": "/scenes/laojun/summit-snow.png",
+        "width": 2014
+      }
+    ],
+    "scroll": 906,
+    "title": "山脊与登临",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=summit&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：依山而建的殿堂",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：峰顶的金色屋面",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：山脊与登临",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/ten-mile-snow-clear.jpg",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1170,
+        "loaded": true,
+        "src": "/scenes/laojun/ten-mile-snow.png",
+        "width": 2481
+      }
+    ],
+    "scroll": 1064,
+    "title": "花岗岩峰林",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=ten-mile&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：花岗岩峰林",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：贴崖的栈道",
+        "width": 46
+      },
+      {
+        "height": 46.00001525878906,
+        "label": "查看讲解：谷地与远山",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/ten-mile-snow-clear.jpg",
+    "client": 474,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 3472,
+        "loaded": true,
+        "src": "/scenes/laojun/ten-mile.jpg",
+        "width": 4624
+      }
+    ],
+    "scroll": 983,
+    "title": "贴崖的栈道",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=ten-mile&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：花岗岩峰林",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：贴崖的栈道",
+        "width": 46
+      },
+      {
+        "height": 46.00001525878906,
+        "label": "查看讲解：谷地与远山",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/ten-mile-snow-clear.jpg",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1170,
+        "loaded": true,
+        "src": "/scenes/laojun/ten-mile-snow.png",
+        "width": 2481
+      }
+    ],
+    "scroll": 883,
+    "title": "谷地与远山",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=ten-mile&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 46,
+        "label": "查看讲解：花岗岩峰林",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：贴崖的栈道",
+        "width": 46
+      },
+      {
+        "height": 46.00001525878906,
+        "label": "查看讲解：谷地与远山",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/laozi-plaza-enhanced.png",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 600,
+        "loaded": true,
+        "src": "/scenes/laojun/laozi-plaza.jpg",
+        "width": 900
+      }
+    ],
+    "scroll": 1028,
+    "title": "老子铜像",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=laozi-plaza&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 45.99998474121094,
+        "label": "查看讲解：老子铜像",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：持卷与袍服",
+        "width": 46.000030517578125
+      },
+      {
+        "height": 46.000030517578125,
+        "label": "查看讲解：举手的姿态",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/laozi-plaza-enhanced.png",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 600,
+        "loaded": true,
+        "src": "/scenes/laojun/laozi-plaza.jpg",
+        "width": 900
+      }
+    ],
+    "scroll": 982,
+    "title": "持卷与袍服",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=laozi-plaza&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 45.99998474121094,
+        "label": "查看讲解：老子铜像",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：持卷与袍服",
+        "width": 46.000030517578125
+      },
+      {
+        "height": 46.000030517578125,
+        "label": "查看讲解：举手的姿态",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/laozi-plaza-enhanced.png",
+    "client": 474,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 600,
+        "loaded": true,
+        "src": "/scenes/laojun/laozi-plaza.jpg",
+        "width": 900
+      }
+    ],
+    "scroll": 1090,
+    "title": "举手的姿态",
+    "viewport": [
+      1280,
+      720
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=laozi-plaza&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 45.99998474121094,
+        "label": "查看讲解：老子铜像",
+        "width": 46
+      },
+      {
+        "height": 46,
+        "label": "查看讲解：持卷与袍服",
+        "width": 46.000030517578125
+      },
+      {
+        "height": 46.000030517578125,
+        "label": "查看讲解：举手的姿态",
+        "width": 46
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/songsilang-feast-clear.jpg",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 933,
+        "loaded": true,
+        "src": "/scenes/songsilang-feast.jpg",
+        "width": 1400
+      }
+    ],
+    "scroll": 962,
+    "title": "夫妇对饮图",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=murals&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：夫妇对饮图",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：砖雕斗拱与宅院空间",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：格窗与壁面分隔",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/songsilang-feast-clear.jpg",
+    "client": 343,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 933,
+        "loaded": true,
+        "src": "/scenes/songsilang-brackets.jpg",
+        "width": 1400
+      }
+    ],
+    "scroll": 908,
+    "title": "砖雕斗拱与宅院空间",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=murals&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：夫妇对饮图",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：砖雕斗拱与宅院空间",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：格窗与壁面分隔",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/songsilang-feast-clear.jpg",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 933,
+        "loaded": true,
+        "src": "/scenes/songsilang-feast.jpg",
+        "width": 1400
+      }
+    ],
+    "scroll": 962,
+    "title": "格窗与壁面分隔",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=murals&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：夫妇对饮图",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：砖雕斗拱与宅院空间",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：格窗与壁面分隔",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/jingling-entrance-enhanced.png",
+    "client": 389,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1200,
+        "loaded": true,
+        "src": "/scenes/museum/jingling-entrance-real.webp",
+        "width": 1600
+      }
+    ],
+    "scroll": 910,
+    "title": "景陵入口",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=jingling&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：景陵入口",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/jingling-chamber-clear.jpg",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 2592,
+        "loaded": true,
+        "src": "/scenes/museum/jingling-chamber.jpg",
+        "width": 3888
+      }
+    ],
+    "scroll": 816,
+    "title": "砖砌墓室与穹窿",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=jingling&lang=zh",
+    "view": 1,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：砖砌墓室与穹窿",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：砖层与砌筑秩序",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/jingling-chamber-clear.jpg",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 2592,
+        "loaded": true,
+        "src": "/scenes/museum/jingling-chamber.jpg",
+        "width": 3888
+      }
+    ],
+    "scroll": 883,
+    "title": "砖层与砌筑秩序",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=jingling&lang=zh",
+    "view": 1,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：砖砌墓室与穹窿",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：砖层与砌筑秩序",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/bu-mural-user.jpg",
+    "client": 343,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 286,
+        "loaded": true,
+        "src": "/scenes/museum/bu-fuxi.jpg",
+        "width": 200
+      }
+    ],
+    "scroll": 980,
+    "title": "伏羲与天界图",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=bu-qianqiu&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：伏羲与天界图",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：月亮与天界想象",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：二十块砖上的长卷",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/bu-mural-user.jpg",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1280,
+        "loaded": true,
+        "src": "/scenes/museum/bu-mural-user.jpg",
+        "width": 2276
+      }
+    ],
+    "scroll": 1000,
+    "title": "月亮与天界想象",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=bu-qianqiu&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：伏羲与天界图",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：月亮与天界想象",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：二十块砖上的长卷",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/museum/bu-mural-user.jpg",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1280,
+        "loaded": true,
+        "src": "/scenes/museum/bu-mural-user.jpg",
+        "width": 2276
+      }
+    ],
+    "scroll": 943,
+    "title": "二十块砖上的长卷",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=museum&stop=bu-qianqiu&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：伏羲与天界图",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：月亮与天界想象",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：二十块砖上的长卷",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/gate-front-enhanced.png",
+    "client": 343,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 3801,
+        "loaded": true,
+        "src": "/scenes/whitehorse/gate.jpg",
+        "width": 5660
+      }
+    ],
+    "scroll": 884,
+    "title": "山门与寺名",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=gate&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：山门与寺名",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：门洞与中轴",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：山门屋顶与檐线",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/gate-front-enhanced.png",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 657,
+        "loaded": true,
+        "src": "/scenes/whitehorse/gate-front.jpg",
+        "width": 1170
+      }
+    ],
+    "scroll": 955,
+    "title": "门洞与中轴",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=gate&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：山门与寺名",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：门洞与中轴",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：山门屋顶与檐线",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/gate-front-enhanced.png",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 935,
+        "loaded": true,
+        "src": "/scenes/whitehorse/gate-wide.jpg",
+        "width": 1440
+      }
+    ],
+    "scroll": 856,
+    "title": "山门屋顶与檐线",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=gate&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：山门与寺名",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：门洞与中轴",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：山门屋顶与檐线",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/forecourt-detail-enhanced.png",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 2425,
+        "loaded": true,
+        "src": "/scenes/whitehorse/forecourt.jpg",
+        "width": 3000
+      }
+    ],
+    "scroll": 904,
+    "title": "天王殿匾额",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=forecourt&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：天王殿匾额",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：殿门与前檐",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：门扇与格窗",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/forecourt-detail-enhanced.png",
+    "client": 343,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 2425,
+        "loaded": true,
+        "src": "/scenes/whitehorse/forecourt.jpg",
+        "width": 3000
+      }
+    ],
+    "scroll": 929,
+    "title": "殿门与前檐",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=forecourt&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：天王殿匾额",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：殿门与前檐",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：门扇与格窗",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/forecourt-detail-enhanced.png",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 2425,
+        "loaded": true,
+        "src": "/scenes/whitehorse/forecourt.jpg",
+        "width": 3000
+      }
+    ],
+    "scroll": 974,
+    "title": "门扇与格窗",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=forecourt&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：天王殿匾额",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：殿门与前檐",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：门扇与格窗",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/thai-hall-extended.png",
+    "client": 389,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 854,
+        "loaded": true,
+        "src": "/scenes/whitehorse/thailand.jpg",
+        "width": 1280
+      }
+    ],
+    "scroll": 908,
+    "title": "尖山墙",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=exchange&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：尖山墙",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/india-enhanced.png",
+    "client": 389,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1000,
+        "loaded": true,
+        "src": "/scenes/whitehorse/india.jpg",
+        "width": 1280
+      }
+    ],
+    "scroll": 920,
+    "title": "半球形穹顶",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=exchange&lang=zh",
+    "view": 1,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：半球形穹顶",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/whitehorse/myanmar-enhanced.png",
+    "client": 389,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 864,
+        "loaded": true,
+        "src": "/scenes/whitehorse/myanmar.jpg",
+        "width": 1280
+      }
+    ],
+    "scroll": 911,
+    "title": "塔身与尖顶",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=temple&stop=exchange&lang=zh",
+    "view": 2,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：塔身与尖顶",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/summit-snow-clear.jpg",
+    "client": 343,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 3096,
+        "loaded": true,
+        "src": "/scenes/laojun/summit.jpg",
+        "width": 4392
+      }
+    ],
+    "scroll": 895,
+    "title": "依山而建的殿堂",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=summit&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：依山而建的殿堂",
+        "width": 44
+      },
+      {
+        "height": 44.000003814697266,
+        "label": "查看讲解：峰顶的金色屋面",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：山脊与登临",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/summit-snow-clear.jpg",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1170,
+        "loaded": true,
+        "src": "/scenes/laojun/summit-snow.png",
+        "width": 2014
+      }
+    ],
+    "scroll": 955,
+    "title": "峰顶的金色屋面",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=summit&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：依山而建的殿堂",
+        "width": 44
+      },
+      {
+        "height": 44.000003814697266,
+        "label": "查看讲解：峰顶的金色屋面",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：山脊与登临",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/summit-snow-clear.jpg",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1170,
+        "loaded": true,
+        "src": "/scenes/laojun/summit-snow.png",
+        "width": 2014
+      }
+    ],
+    "scroll": 873,
+    "title": "山脊与登临",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=summit&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：依山而建的殿堂",
+        "width": 44
+      },
+      {
+        "height": 44.000003814697266,
+        "label": "查看讲解：峰顶的金色屋面",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：山脊与登临",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/ten-mile-snow-clear.jpg",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1170,
+        "loaded": true,
+        "src": "/scenes/laojun/ten-mile-snow.png",
+        "width": 2481
+      }
+    ],
+    "scroll": 980,
+    "title": "花岗岩峰林",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=ten-mile&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：花岗岩峰林",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：贴崖的栈道",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：谷地与远山",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/ten-mile-snow-clear.jpg",
+    "client": 343,
+    "detailView": false,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 3472,
+        "loaded": true,
+        "src": "/scenes/laojun/ten-mile.jpg",
+        "width": 4624
+      }
+    ],
+    "scroll": 910,
+    "title": "贴崖的栈道",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=ten-mile&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：花岗岩峰林",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：贴崖的栈道",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：谷地与远山",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/ten-mile-snow-clear.jpg",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 1170,
+        "loaded": true,
+        "src": "/scenes/laojun/ten-mile-snow.png",
+        "width": 2481
+      }
+    ],
+    "scroll": 820,
+    "title": "谷地与远山",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=ten-mile&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：花岗岩峰林",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：贴崖的栈道",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：谷地与远山",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/laozi-plaza-enhanced.png",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 600,
+        "loaded": true,
+        "src": "/scenes/laojun/laozi-plaza.jpg",
+        "width": 900
+      }
+    ],
+    "scroll": 980,
+    "title": "老子铜像",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=laozi-plaza&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：老子铜像",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：持卷与袍服",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：举手的姿态",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/laozi-plaza-enhanced.png",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 600,
+        "loaded": true,
+        "src": "/scenes/laojun/laozi-plaza.jpg",
+        "width": 900
+      }
+    ],
+    "scroll": 954,
+    "title": "持卷与袍服",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=laozi-plaza&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：老子铜像",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：持卷与袍服",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：举手的姿态",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  },
+  {
+    "background": "/scenes/laojun/laozi-plaza-enhanced.png",
+    "client": 343,
+    "detailView": true,
+    "paragraphs": 2,
+    "photos": [
+      {
+        "height": 600,
+        "loaded": true,
+        "src": "/scenes/laojun/laozi-plaza.jpg",
+        "width": 900
+      }
+    ],
+    "scroll": 955,
+    "title": "举手的姿态",
+    "viewport": [
+      390,
+      844
+    ],
+    "revision": "minimum-three-v2",
+    "url": "http://127.0.0.1:5122/immersive/?place=mountain&stop=laozi-plaza&lang=zh",
+    "view": 0,
+    "pins": [
+      {
+        "height": 44,
+        "label": "查看讲解：老子铜像",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：持卷与袍服",
+        "width": 44
+      },
+      {
+        "height": 44,
+        "label": "查看讲解：举手的姿态",
+        "width": 44
+      }
+    ],
+    "originalToggleWorks": true
+  }
+]

@@ -1,12 +1,34 @@
-export function guideMode(placeId: string, stopId: string): 'immersive' | 'reading' {
-  const representatives: Record<string, string> = { longmen: 'fengxian', museum: 'murals', temple: 'exchange', mountain: 'summit' };
-  return Object.hasOwn(representatives, placeId) && representatives[placeId] === stopId ? 'immersive' : 'reading';
+const immersiveDestinations: Record<string, Record<string, string>> = {
+  longmen: { fengxian: 'longmen', binyang: 'longmen-binyang', lianhua: 'longmen-lianhua' },
+  museum: { murals: 'museum', jingling: 'museum-jingling', 'bu-qianqiu': 'museum-bu-qianqiu' },
+  temple: { gate: 'temple-gate', forecourt: 'temple-forecourt', exchange: 'temple' },
+  mountain: { summit: 'mountain', 'ten-mile': 'mountain-ten-mile', 'laozi-plaza': 'mountain-laozi-plaza' },
+};
+
+/** Resolve both area and topic so scenes within one area remain distinct. */
+export function immersiveGuideKey(placeId: string, stopId: string): string | null {
+  if (placeId === 'longmen' && stopId === 'lotus') stopId = 'lianhua';
+  if (placeId === 'longmen' && stopId === 'reading') return 'longmen-binyang';
+  if (!Object.hasOwn(immersiveDestinations, placeId)) return null;
+  const stops = immersiveDestinations[placeId];
+  return Object.hasOwn(stops, stopId) ? stops[stopId] : null;
 }
 
-/** Every entry has a real destination; other topics never reuse Fengxian's scene. */
+/** The Empress study belongs to Binyang; keep legacy reading URLs usable. */
+export function immersiveSceneId(placeId: string, stopId: string, sceneId = ''): string {
+  return placeId === 'longmen' && (stopId === 'reading' || (stopId === 'binyang' && sceneId === 'empress')) ? 'empress' : '';
+}
+
+export function guideMode(placeId: string, stopId: string): 'immersive' | 'reading' {
+  return immersiveGuideKey(placeId, stopId) === null ? 'reading' : 'immersive';
+}
+
+/** Keep the accepted Fengxian URL and preserve topic parameters elsewhere. */
 export function guideHref(placeId: string, stopId: string): string {
-  if (guideMode(placeId, stopId) === 'immersive') return placeId === 'longmen' ? '/immersive/' : `/immersive/?${new URLSearchParams({ place: placeId, stop: stopId })}`;
-  return `/explore/?${new URLSearchParams({ place: placeId, stop: stopId })}`;
+  if (placeId === 'longmen' && stopId === 'reading') return '/immersive/?place=longmen&stop=binyang&scene=empress';
+  const params = new URLSearchParams({ place: placeId, stop: stopId });
+  if (guideMode(placeId, stopId) === 'immersive') return placeId === 'longmen' && stopId === 'fengxian' ? '/immersive/' : `/immersive/?${params}`;
+  return `/explore/?${params}`;
 }
 
 export function homeHref(placeId?: string): string {

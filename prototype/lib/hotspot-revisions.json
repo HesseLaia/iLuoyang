@@ -1,0 +1,779 @@
+[
+  {
+    "guide": "museum-jingling",
+    "scene": 0,
+    "id": "entrance",
+    "titleZh": "景陵入口",
+    "titleEn": "Jingling Entrance",
+    "x": 0.5,
+    "y": 0.5267,
+    "noteZh": "地表入口与地下遗存的连接",
+    "noteEn": "Connecting the surface entrance with the underground remains",
+    "bodyZh": "景陵是北魏宣武帝的陵寝。眼前的入口连接地表参观区域与地下遗存，入口的今日外观与古代陵寝的年代属于两个不同层次，现有设施不能直接当作北魏建筑原貌。\n\n1991年，洛阳古墓博物馆与中国社会科学院考古研究所开展抢救性发掘，确认了陵址身份。这里的参观由地表转入地下，也由山陵环境进入考古遗存；墓室的具体形态可在下一视角的实拍中对应理解。",
+    "bodyEn": "Jingling is the mausoleum of Emperor Xuanwu of the Northern Wei. The entrance connects today’s visitor area with the underground remains. Its present appearance and the date of the ancient mausoleum belong to different historical layers; the current facilities are not evidence of the original Northern Wei entrance.\n\nIn 1991, a rescue excavation by the museum and the Institute of Archaeology of the Chinese Academy of Social Sciences established the site’s identity. The visit moves from the surface landscape into archaeological remains. The chamber’s form is documented in the photograph in the next view.",
+    "sources": [
+      {
+        "titleZh": "洛阳古墓博物馆 · 景陵发掘记录",
+        "titleEn": "Luoyang Ancient Tombs Museum · Jingling excavation",
+        "url": "https://www.gumumuseum.com/detail/294"
+      }
+    ],
+    "image": "museum-jingling-entrance",
+    "decision": "保留入口；区分当代参观设施与古代遗存",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.5,
+      "y": 0.51
+    },
+    "mediaView": "完整实拍／资料图"
+  },
+  {
+    "guide": "museum-jingling",
+    "scene": 1,
+    "id": "identification",
+    "titleZh": "砖砌墓室与穹窿",
+    "titleEn": "Brick Chamber and Vault",
+    "x": 0.48,
+    "y": 0.3,
+    "noteZh": "从连续砖层认识地下空间",
+    "noteEn": "The underground space defined by courses of brick",
+    "bodyZh": "实拍中的墓室以密集砖层围合出弧形空间。墙面向上连续收拢，砖缝与穹窿曲线共同显出地下建筑的体量；照片下缘仅呈现局部设施，不能由这一个视角推定整座陵墓的平面布局。\n\n这处遗存的历史身份来自考古发掘与研究。1991年的抢救性发掘确认其为北魏宣武帝景陵，墓室影像则记录了内部空间的现存状态。砖砌形态与发掘记录分别提供建筑观察和陵址辨识的依据，两者相互补充。",
+    "bodyEn": "The photograph shows an enclosed space shaped by closely laid courses of brick. The wall rises into a curved vault, with joints and converging surfaces revealing the volume of the underground chamber. Only part of the lower area is visible, so this view does not establish the plan of the entire mausoleum.\n\nThe site’s historical identity rests on archaeological investigation. The 1991 rescue excavation identified it as Emperor Xuanwu’s Jingling. The photograph records the surviving interior, while the excavation record explains its identification. Architectural observation and archaeological evidence offer complementary accounts.",
+    "sources": [
+      {
+        "titleZh": "洛阳古墓博物馆 · 景陵发掘记录",
+        "titleEn": "Luoyang Ancient Tombs Museum · Jingling excavation",
+        "url": "https://www.gumumuseum.com/detail/294"
+      }
+    ],
+    "image": "museum-jingling-identification",
+    "decision": "合并原“地表陵冢／发掘与辨识／帝陵展区”；地表陵冢不在这张地下照片中；锚点移至上部砖砌穹窿",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.48,
+      "y": 0.35
+    },
+    "mediaView": "同一原图的局部视图（用户已接受）"
+  },
+  {
+    "guide": "museum-jingling",
+    "scene": 1,
+    "id": "brickwork",
+    "titleZh": "砖层与砌筑秩序",
+    "titleEn": "Courses of Brickwork",
+    "x": 0.74,
+    "y": 0.7,
+    "originalImagePosition": {
+      "x": 0.74,
+      "y": 0.65
+    },
+    "noteZh": "从砖缝与墙面理解围合方式",
+    "noteEn": "Brick joints reveal how the enclosure is assembled",
+    "bodyZh": "墓室墙面上的横向砖层连续展开，砖缝将弧形表面分成细密的线条。转向上部，砖层与穹窿的曲线相接，原本独立的砖块共同构成一处完整的地下空间。砖的排列既是建造方式，也留下了观察墓室结构的线索。\n\n这一点关注墙面砌筑，与上方穹窿的空间形态相互补充。景陵的陵主身份由考古发掘与研究确立，现存砖层则提供建筑实物的观察依据；仅凭砖块颜色或照片中的局部缺口，不能进一步断定每一处修补的年代。",
+    "bodyEn": "Horizontal courses extend around the chamber wall, their joints dividing the curved surface into fine lines. Higher up, the courses meet the curve of the vault. Individual bricks together form a continuous underground enclosure, leaving visible evidence of how the space was assembled.\n\nThis point concerns the wall’s construction, complementing the vault’s overall form. Archaeological investigation establishes Jingling’s historical identity, while the surviving masonry provides material evidence for architectural observation. Brick colour and isolated gaps in a photograph do not, by themselves, date individual repairs.",
+    "sources": [
+      {
+        "titleZh": "洛阳古墓博物馆 · 景陵发掘记录",
+        "titleEn": "Luoyang Ancient Tombs Museum · Jingling excavation",
+        "url": "https://www.gumumuseum.com/detail/294"
+      }
+    ],
+    "image": "museum-jingling-brickwork",
+    "decision": "补充不同的可见对象主题，使本具体景点达到至少3个有效讲解点",
+    "unresolved": "",
+    "mediaView": "同一原图的局部视图（用户已接受）"
+  },
+  {
+    "guide": "museum",
+    "scene": 0,
+    "id": "feast",
+    "titleZh": "夫妇对饮图",
+    "titleEn": "The Couple’s Banquet",
+    "x": 0.5,
+    "y": 0.66,
+    "noteZh": "帷幔、桌案与家宴的图像",
+    "noteEn": "Canopy, table and the image of a household banquet",
+    "bodyZh": "宋四郎墓正对墓门的一壁绘有夫妇对饮图，也称“开芳宴”。夫妇分坐桌案两侧，侍从围绕其间，桌上原绘果品与酒器，背后的帷幔为宴饮场面围出一个室内空间。现存壁画已有剥落，照片保留了这些损伤。\n\n馆方将这一题材解释为家庭和美、夫妻相爱的表达。家宴与其他墙面的庖厨、交租和杂剧等内容，共同构成墓葬中的生活想象。这些图像具有丧葬语境和程式性，不能直接等同于墓主人生活的完整实录。",
+    "bodyEn": "The wall opposite the entrance bears the couple’s banquet, also called kaifangyan. The couple sit on either side of a table, attended by servants. Fruit and wine vessels were painted on the table, while a canopy frames the gathering as an interior scene. Areas of the mural have flaked away, and the photograph retains this damage.\n\nThe museum interprets the subject as an expression of household harmony and marital affection. Together with cooking, rent delivery and theatrical subjects on other walls, it forms an imagined domestic world within the tomb. Its funerary context and conventional imagery distinguish it from a complete record of the occupants’ everyday lives.",
+    "sources": [
+      {
+        "titleZh": "洛阳古墓博物馆 · 北宋宋四郎墓",
+        "titleEn": "Luoyang Ancient Tombs Museum · Tomb of Song Silang",
+        "url": "https://www.gumumuseum.com/relic/205"
+      }
+    ],
+    "image": "museum-feast",
+    "decision": "保留并扩写；其他墙面的生活题材并入整体语境，取消落在非对应画面的 daily-life 热点",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.5,
+      "y": 0.62
+    },
+    "mediaView": "同一原图的局部视图（用户已接受）"
+  },
+  {
+    "guide": "museum",
+    "scene": 0,
+    "id": "brick-room",
+    "titleZh": "砖雕斗拱与宅院空间",
+    "titleEn": "Brick Brackets and a Domestic Interior",
+    "x": 0.66,
+    "y": 0.14,
+    "noteZh": "仿木构件与彩绘共同组织墓室",
+    "noteEn": "Imitation timberwork and painting organize the chamber",
+    "bodyZh": "宋四郎墓采用仿木结构砖室形式，墓室平面为八角形。转角砖柱上设砖雕斗拱，上方砖层逐渐内收，形成穹窿顶。照片中的斗拱、枋状构件和残存彩绘，把砖砌地下空间转化为具有宅院意味的室内。\n\n门窗与壁画也参与这一安排：格窗、双扇门和不同生活题材分别占据墓壁，使各壁既有分隔，又彼此呼应。此处的“宅院”是墓葬建筑中的仿木表达，并不意味着墓室能够一一复原墓主人生前住宅。",
+    "bodyEn": "Song Silang’s tomb uses brickwork to imitate timber architecture. Its chamber is octagonal, with brick columns at the corners and carved bracket sets above them. The upper courses draw inward into a vault. Brackets, beam-like elements and surviving paint give the underground enclosure the character of a domestic interior.\n\nPainted scenes and simulated doors and windows extend this arrangement across the walls. Lattice windows, double doors and subjects from household life divide the surfaces while relating them to one another. This domestic character is a funerary architectural expression; it does not provide a room-by-room reconstruction of the occupants’ former home.",
+    "sources": [
+      {
+        "titleZh": "洛阳古墓博物馆 · 北宋宋四郎墓",
+        "titleEn": "Luoyang Ancient Tombs Museum · Tomb of Song Silang",
+        "url": "https://www.gumumuseum.com/relic/205"
+      }
+    ],
+    "image": "museum-brick-room",
+    "decision": "保留；从可见斗拱解释整体仿木空间",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.66,
+      "y": 0.23
+    },
+    "mediaView": "完整实拍／资料图"
+  },
+  {
+    "guide": "museum",
+    "scene": 0,
+    "id": "lattice",
+    "titleZh": "格窗与壁面分隔",
+    "titleEn": "Lattice Windows and Wall Divisions",
+    "x": 0.2,
+    "y": 0.4467,
+    "originalImagePosition": {
+      "x": 0.2,
+      "y": 0.46
+    },
+    "noteZh": "仿木门窗连接建筑与图像",
+    "noteEn": "Imitated doors and windows connect architecture and painting",
+    "bodyZh": "宴饮壁画旁的格窗以交错线条组织墙面，与中央帷幔、上方砖雕构件形成不同层次。窗的形象被移入封闭的地下墓室，使砖壁带有地上居室的意味；它们属于墓室的仿木装饰，并非向室外开启的真正窗洞。\n\n馆方记载，宋四郎墓七面墓壁分设格窗、双扇门及不同壁画题材。门窗界定空间，彩绘安排生活场景，共同将八角形墓室组织成连续的室内图景。格窗的几何秩序与宴饮人物的活动形态并置，体现了建筑装饰与绘画的配合。",
+    "bodyEn": "The lattice beside the banquet mural divides the wall into crossing lines, distinct from the central canopy and the carved elements above. The image of a window brings the character of an above-ground room into a closed underground chamber. These are imitation architectural features, not windows opening to the outdoors.\n\nThe museum records lattice windows, double doors and painted subjects across the tomb’s seven decorated walls. Simulated openings define spaces while paintings introduce household scenes, creating a continuous interior across the octagonal chamber. Geometric lattices and the figures in the banquet demonstrate how architectural ornament and painting work together.",
+    "sources": [
+      {
+        "titleZh": "洛阳古墓博物馆 · 北宋宋四郎墓",
+        "titleEn": "Luoyang Ancient Tombs Museum · Tomb of Song Silang",
+        "url": "https://www.gumumuseum.com/relic/205"
+      }
+    ],
+    "image": "museum-lattice",
+    "decision": "补充不同的可见对象主题，使本具体景点达到至少3个有效讲解点",
+    "unresolved": "",
+    "mediaView": "同一原图的局部视图（用户已接受）"
+  },
+  {
+    "guide": "museum-bu-qianqiu",
+    "scene": 0,
+    "id": "fuxi",
+    "titleZh": "伏羲与天界图",
+    "titleEn": "Fuxi and the Celestial Realm",
+    "x": 0.21,
+    "y": 0.545,
+    "noteZh": "神话人物专题 · 卜千秋墓局部另附",
+    "noteEn": "Mythical figures · Bu Qianqiu detail shown separately",
+    "bodyZh": "伏羲是卜千秋墓顶壁画中的神话人物之一。馆方将伏羲、女娲与日月图像联系起来，说明长卷中的阴阳秩序；另附的伏羲局部资料图，保留了人物形象及周围线条的可见痕迹，属于整幅狭长画带的一部分。\n\n这些人物与神兽、云气共同构成汉代关于天界与升仙的想象。它们不是墓主人日常生活的肖像记录，而是丧葬图像中超越现实的叙事。当前沉浸背景仅作天界图主题导入，人物的具体身份仍以有出处的局部资料和馆方介绍为准。",
+    "bodyEn": "Fuxi is one of the mythical figures in the ceiling mural of Bu Qianqiu’s tomb. The museum relates Fuxi and Nüwa to the sun and moon in explaining the scroll’s yin–yang order. The separately documented Fuxi detail preserves the figure and surrounding lines as part of the narrow painted band.\n\nSuch figures, creatures and clouds express Han ideas of the celestial realm and the soul’s ascent. They are not portraits of everyday life but elements in a funerary narrative beyond ordinary experience. The immersive background introduces the theme; specific identities follow the separately sourced detail and museum account.",
+    "sources": [
+      {
+        "titleZh": "洛阳古墓博物馆 · 西汉卜千秋壁画墓",
+        "titleEn": "Luoyang Ancient Tombs Museum · Bu Qianqiu Mural Tomb",
+        "url": "https://www.gumumuseum.com/relic/186"
+      }
+    ],
+    "image": "museum-bu-qianqiu-fuxi",
+    "decision": "经用户允许更换身份未核实底图；三个无法对应原画面的热点合并为一个有来源的伏羲局部热点",
+    "unresolved": "背景照片所属墓葬未核实；伏羲局部另有卜千秋墓图录出处，月亮与砖面照片仅作主题参考，不能冒充该墓实物。",
+    "originalImagePosition": {
+      "x": 0.21,
+      "y": 0.54
+    },
+    "mediaView": "完整实拍／资料图"
+  },
+  {
+    "guide": "museum-bu-qianqiu",
+    "scene": 0,
+    "id": "moon",
+    "titleZh": "月亮与天界想象",
+    "titleEn": "The Moon and the Celestial Realm",
+    "x": 0.51,
+    "y": 0.4775,
+    "originalImagePosition": {
+      "x": 0.51,
+      "y": 0.48
+    },
+    "noteZh": "日月图像中的汉代宇宙观",
+    "noteEn": "Han ideas of the cosmos through celestial imagery",
+    "bodyZh": "日月是汉墓天界图的重要组成部分。卜千秋墓的官方介绍将日、月与伏羲、女娲联系起来，用以说明壁画中的阴阳观念；馆方的月亮专题还记载，该墓月中绘有桂树与蟾蜍，使天体获得了神话世界的具体形象。\n\n月亮在这里并不只是自然风景，而是墓葬图像中天界秩序的一环。它与神人、神兽及云气共同组成超越日常生活的画面。不同汉墓的日月布局和形象并不完全相同，因此主题参考照片不能取代对具体墓葬出处的核对。",
+    "bodyEn": "The sun and moon are important elements of Han tomb images of the celestial realm. The museum links them with Fuxi and Nüwa in its account of Bu Qianqiu’s tomb, explaining their relationship to yin and yang. Its moon-themed interpretation records a cassia tree and a toad within the moon in this tomb.\n\nThe moon is more than a natural landscape feature: it belongs to an ordered celestial world populated by supernatural figures, creatures and clouds. Its arrangement differs between Han tombs. A thematic reference photograph therefore illustrates the motif without establishing the provenance of a particular mural.",
+    "sources": [
+      {
+        "titleZh": "洛阳古墓博物馆 · 西汉卜千秋壁画墓",
+        "titleEn": "Luoyang Ancient Tombs Museum · Bu Qianqiu Mural Tomb",
+        "url": "https://www.gumumuseum.com/relic/186"
+      }
+    ],
+    "image": "museum-bu-qianqiu-moon",
+    "decision": "补充不同的可见对象主题，使本具体景点达到至少3个有效讲解点",
+    "unresolved": "背景照片所属墓葬未核实；伏羲局部另有卜千秋墓图录出处，月亮与砖面照片仅作主题参考，不能冒充该墓实物。",
+    "mediaView": "同一原图的局部视图（用户已接受）",
+    "usageStatus": "本地课程审阅；公开使用条件待核实"
+  },
+  {
+    "guide": "museum-bu-qianqiu",
+    "scene": 0,
+    "id": "ridge-bricks",
+    "titleZh": "二十块砖上的长卷",
+    "titleEn": "A Long Scroll on Twenty Bricks",
+    "x": 0.76,
+    "y": 0.1288,
+    "originalImagePosition": {
+      "x": 0.76,
+      "y": 0.17
+    },
+    "noteZh": "壁画载体与连续叙事",
+    "noteEn": "Painted bricks and a continuous narrative",
+    "bodyZh": "卜千秋墓的主室以大型空心砖构筑，墓顶平脊壁画绘在二十块砖上。馆方记录其长约4.51米、宽约0.32米，狭长的比例使神人、日月和动物沿同一方向展开，形成近似长卷的连续叙事。\n\n画面不仅位于墓顶，后壁山墙及门额内上方也有不同题材的壁画。载体、位置与题材共同组织了墓室中的图像世界，不能把墓顶长卷与一整面竖直墓壁混为一谈。砖面的接缝与画面的连续性，也呈现了建筑材料和绘画布局之间的关系。",
+    "bodyEn": "Bu Qianqiu’s main chamber was built with large hollow bricks. Its ceiling ridge mural occupies twenty bricks, approximately 4.51 metres long and 0.32 metres wide according to the museum. This narrow format allows supernatural figures, celestial bodies and animals to unfold as a continuous, scroll-like sequence.\n\nOther paintings occupy the rear gable and the upper inner face of the entrance lintel. Support, placement and subject together organize the tomb’s imagery. The ridge band is distinct from an entire vertical wall. Brick joints and pictorial continuity reveal the relationship between architectural materials and painted composition.",
+    "sources": [
+      {
+        "titleZh": "洛阳古墓博物馆 · 西汉卜千秋壁画墓",
+        "titleEn": "Luoyang Ancient Tombs Museum · Bu Qianqiu Mural Tomb",
+        "url": "https://www.gumumuseum.com/relic/186"
+      }
+    ],
+    "image": "museum-bu-qianqiu-ridge-bricks",
+    "decision": "补充不同的可见对象主题，使本具体景点达到至少3个有效讲解点",
+    "unresolved": "背景照片所属墓葬未核实；伏羲局部另有卜千秋墓图录出处，月亮与砖面照片仅作主题参考，不能冒充该墓实物。",
+    "mediaView": "同一原图的局部视图（用户已接受）",
+    "usageStatus": "本地课程审阅；公开使用条件待核实"
+  },
+  {
+    "guide": "temple-gate",
+    "scene": 0,
+    "id": "entrance-gate",
+    "titleZh": "山门与寺名",
+    "titleEn": "The Gate and the Temple’s Name",
+    "x": 0.49,
+    "y": 0.4887,
+    "noteZh": "从匾额、门洞与石马认识白马寺",
+    "noteEn": "Plaque, openings and the stone horses",
+    "bodyZh": "山门正面的“白马寺”匾额标示寺名，红墙、门洞与屋檐共同构成入口。跨过山门，传统寺院区沿南北中轴逐进展开，主要殿堂包括天王殿、大佛殿、大雄殿、接引殿与毗卢阁。\n\n寺名与白马驮经的建寺传统相连。故事讲述佛经传入洛阳，后世石马则使这一叙事成为可见的纪念形象。面板实拍中的石马与背景门前的蹲坐石雕并非同一对象，不能互相指认；现存石雕的年代也不等同于传说发生的汉代。",
+    "bodyEn": "The plaque reading White Horse Temple names the entrance framed by red walls, openings and eaves. Beyond the gate, the traditional precinct develops along a north–south axis through the Hall of Heavenly Kings, Great Buddha Hall, Mahavira Hall, Reception Hall and Pilu Pavilion.\n\nThe temple’s name is linked to the white-horse founding tradition and the arrival of Buddhist scriptures in Luoyang. Later stone horses give visible commemorative form to that narrative. The horse in the panel photograph is not the crouching sculpture in the background; they must not be identified as the same object. The surviving sculptures also belong to a later period than the Han setting of the tradition.",
+    "sources": [
+      {
+        "titleZh": "文化和旅游部 · 白马寺",
+        "titleEn": "Ministry of Culture and Tourism · White Horse Temple",
+        "url": "https://www.mct.gov.cn/preview/special/3578/3597/201203/t20120330_235404.html"
+      }
+    ],
+    "image": "temple-gate-entrance-gate",
+    "decision": "底图两侧石雕呈蹲坐狮形，不能作为石马定位；取消stone-horses点，将寺名故事并入匾额锚点，面板以真实石马照片说明",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.49,
+      "y": 0.49
+    },
+    "mediaView": "完整实拍／资料图"
+  },
+  {
+    "guide": "temple-gate",
+    "scene": 0,
+    "id": "gate-openings",
+    "titleZh": "门洞与中轴",
+    "titleEn": "Gate Openings and the Central Axis",
+    "x": 0.49,
+    "y": 0.7701,
+    "originalImagePosition": {
+      "x": 0.49,
+      "y": 0.74
+    },
+    "noteZh": "入口将门前广场与庭院相连",
+    "noteEn": "A threshold between the forecourt and the temple",
+    "bodyZh": "山门正面排列着中央与两侧门洞，中央开口与上方匾额相呼应。门洞在红墙中形成明暗变化，也将门前开阔地与寺内院落连接起来，使入口同时具有边界和通道的作用。\n\n白马寺传统寺院区的主要殿堂沿南北中轴依次展开。山门、庭院与殿堂并不孤立存在，而是通过一次次穿越门槛形成递进的空间序列。照片呈现的是入口的外部立面，后续各院的具体布局仍应结合景区地图和现场建筑理解。",
+    "bodyEn": "The gate’s front contains a central opening and smaller openings to either side, with the central passage aligned below the plaque. Openings interrupt the red wall with changes of light and shade, linking the open forecourt with the courtyards inside. The entrance serves as both boundary and passage.\n\nThe main halls in the traditional precinct follow a north–south axis. Gates, courtyards and halls form a progressive spatial sequence through successive thresholds. This photograph shows the exterior entrance façade; the arrangement of the inner courtyards belongs to the wider site plan.",
+    "sources": [
+      {
+        "titleZh": "文化和旅游部 · 白马寺",
+        "titleEn": "Ministry of Culture and Tourism · White Horse Temple",
+        "url": "https://www.mct.gov.cn/preview/special/3578/3597/201203/t20120330_235404.html"
+      }
+    ],
+    "image": "temple-gate-gate-openings",
+    "decision": "补充不同的可见对象主题，使本具体景点达到至少3个有效讲解点",
+    "unresolved": "",
+    "mediaView": "同一原图的局部视图（用户已接受）",
+    "usageStatus": "本地课程审阅；公开使用条件待核实"
+  },
+  {
+    "guide": "temple-gate",
+    "scene": 0,
+    "id": "gate-roof",
+    "titleZh": "山门屋顶与檐线",
+    "titleEn": "Roof and Eaves of the Gate",
+    "x": 0.5,
+    "y": 0.2411,
+    "originalImagePosition": {
+      "x": 0.5,
+      "y": 0.27
+    },
+    "noteZh": "瓦垄、屋脊与高低错落的轮廓",
+    "noteEn": "Tiles, ridge and a layered roofline",
+    "bodyZh": "山门屋面上，瓦垄沿坡面排列，屋脊与檐口则拉出横向轮廓。中部较高、两侧较低的形体与门洞相互呼应，使规模不大的入口仍有清楚的主次秩序。灰色屋面与红色墙体相接，形成传统寺院入口鲜明的色彩关系。\n\n这里的讲解以现存立面中可见的屋面与檐线为重点。建筑的今日外观经历了维护与修缮，屋顶形式不能独自证明全部构件的年代。与门洞所组织的行进路线相比，屋顶主要通过轮廓与尺度建立入口的整体形象。",
+    "bodyEn": "Rows of tiles follow the roof slopes while the ridge and eaves establish horizontal outlines. A taller middle portion and lower flanking roofs relate to the openings below, giving the entrance a clear hierarchy. Grey roofing against red walls defines its familiar colour relationship.\n\nThis interpretation concerns the roof and eaves visible in the surviving façade. The present appearance includes maintenance and repair, and roof form alone does not date every component. Whereas the openings organize movement through the entrance, the roof establishes its overall silhouette and scale.",
+    "sources": [
+      {
+        "titleZh": "文化和旅游部 · 白马寺",
+        "titleEn": "Ministry of Culture and Tourism · White Horse Temple",
+        "url": "https://www.mct.gov.cn/preview/special/3578/3597/201203/t20120330_235404.html"
+      }
+    ],
+    "image": "temple-gate-gate-roof",
+    "decision": "补充不同的可见对象主题，使本具体景点达到至少3个有效讲解点",
+    "unresolved": "",
+    "mediaView": "同一原图的局部视图（用户已接受）",
+    "usageStatus": "本地课程审阅；公开使用条件待核实"
+  },
+  {
+    "guide": "temple-forecourt",
+    "scene": 0,
+    "id": "hall-name",
+    "titleZh": "天王殿匾额",
+    "titleEn": "The Hall Plaque",
+    "x": 0.43,
+    "y": 0.4729,
+    "noteZh": "殿名与轴线上的建筑身份",
+    "noteEn": "The hall’s name and its place on the axis",
+    "bodyZh": "“天王殿”匾额位于殿门上方，是这张近景中最明确的建筑标识。文字、门楣与檐下构件集中在正面中部，将入口与殿堂名称联系起来。这里的重点是画面中可辨认的匾额，而非未入画的整个前院。\n\n天王殿属于白马寺中轴上的主要殿堂，与其后的大佛殿、大雄殿等组成连续序列。殿名帮助确定建筑在这条序列中的身份，现存立面则显示它今日的外观。匾额本身不足以判定全部构件的建造年代或重修层次。",
+    "bodyEn": "The plaque reading Tianwang Dian stands above the hall entrance and provides the clearest identification in this close view. Its lettering, lintel and under-eave elements concentrate attention on the middle of the façade. This hotspot concerns the visible plaque rather than the whole forecourt outside the frame.\n\nThe Hall of Heavenly Kings is one of the principal buildings on the temple axis, followed by the Great Buddha Hall and Mahavira Hall. The name establishes its place in that sequence, while the façade records its present appearance. The plaque alone does not date every structural element or distinguish all phases of repair.",
+    "sources": [
+      {
+        "titleZh": "文化和旅游部 · 白马寺",
+        "titleEn": "Ministry of Culture and Tourism · White Horse Temple",
+        "url": "https://www.mct.gov.cn/preview/special/3578/3597/201203/t20120330_235404.html"
+      },
+      {
+        "titleZh": "北德克萨斯大学 · 天王殿影像馆藏",
+        "titleEn": "University of North Texas · Hall of Heavenly Kings photograph",
+        "url": "https://digital.library.unt.edu/ark:/67531/metadc44743/"
+      }
+    ],
+    "image": "temple-forecourt-hall-name",
+    "decision": "保留；不依据匾额推断未核实的构件年代",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.43,
+      "y": 0.48
+    },
+    "mediaView": "同一原图的局部视图（用户已接受）"
+  },
+  {
+    "guide": "temple-forecourt",
+    "scene": 0,
+    "id": "eaves",
+    "titleZh": "殿门与前檐",
+    "titleEn": "Entrance and Projecting Eaves",
+    "x": 0.72,
+    "y": 0.1476,
+    "noteZh": "屋面、檐口与门扇的上下关系",
+    "noteEn": "Roof, eaves and door leaves",
+    "bodyZh": "近景中，屋面下缘向外挑出，檐下构件在上方形成连续阴影，门扇与门洞则位于较低处。屋面、前檐和入口层层叠合，使殿堂的正面具有清晰的上下秩序；前檐下的阴影与门扇的竖向分隔相互衬托，形成从屋面到入口的视觉过渡。\n\n整殿实拍补充了树木、香炉和前方空地之间的尺度关系。近景呈现立面的局部组合，远景交代建筑置身院落的方式。两种距离分别提供构件与环境的信息，而不是两处不同的景点。",
+    "bodyEn": "The roof projects outward above the entrance, and the under-eave elements form a band of shade. Door leaves and openings occupy the lower part of the façade. This layered arrangement gives the front a clear vertical order. Shade under the eaves contrasts with the vertical divisions of the doors, creating a visual transition from roof to entrance.\n\nThe wider photograph adds the scale of trees, an incense burner and the open space before the hall. The close view presents the façade’s elements; the wider view places the same building within its courtyard. These are complementary viewing distances, not separate attractions.",
+    "sources": [
+      {
+        "titleZh": "北德克萨斯大学 · 天王殿影像馆藏",
+        "titleEn": "University of North Texas · Hall of Heavenly Kings photograph",
+        "url": "https://digital.library.unt.edu/ark:/67531/metadc44743/"
+      }
+    ],
+    "image": "temple-forecourt-eaves",
+    "decision": "将无地面对应的“院中轴线”并入建筑空间说明；保留前檐可见锚点",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.72,
+      "y": 0.24
+    },
+    "mediaView": "完整实拍／资料图"
+  },
+  {
+    "guide": "temple-forecourt",
+    "scene": 0,
+    "id": "doors-lattice",
+    "titleZh": "门扇与格窗",
+    "titleEn": "Door Leaves and Latticework",
+    "x": 0.8,
+    "y": 0.8253,
+    "originalImagePosition": {
+      "x": 0.8,
+      "y": 0.74
+    },
+    "noteZh": "木构立面中的线条与开口",
+    "noteEn": "Lines and openings within the façade",
+    "bodyZh": "天王殿门扇与格窗以竖向框架和重复纹样划分立面。实处的门板、通透的格心与暗处的殿内空间彼此对照，使正面并非一堵平直的墙，而是由不同开合关系构成的界面。\n\n这些构件与上方匾额、前檐共同组成殿堂入口。匾额标示殿名，前檐形成遮蔽，门窗调节内外空间的联系，各有不同作用。现存纹样可作为形式观察的对象，但不能仅凭图像为每个图案附加未核实的宗教寓意或确定年代。",
+    "bodyEn": "The hall’s door leaves and latticework divide the façade through vertical frames and repeated patterns. Solid panels, open lattices and the darker interior create contrasting surfaces. The front becomes an interface of openings and closures rather than a flat wall.\n\nTogether with the plaque and projecting eaves, these elements form the hall entrance. The plaque identifies the building, the eaves provide shelter, and the doors and windows connect interior with exterior. Visible patterns support formal observation, but do not alone establish a specific date or an undocumented religious meaning.",
+    "sources": [
+      {
+        "titleZh": "文化和旅游部 · 白马寺",
+        "titleEn": "Ministry of Culture and Tourism · White Horse Temple",
+        "url": "https://www.mct.gov.cn/preview/special/3578/3597/201203/t20120330_235404.html"
+      },
+      {
+        "titleZh": "北德克萨斯大学 · 天王殿影像馆藏",
+        "titleEn": "University of North Texas · Hall of Heavenly Kings photograph",
+        "url": "https://digital.library.unt.edu/ark:/67531/metadc44743/"
+      }
+    ],
+    "image": "temple-forecourt-doors-lattice",
+    "decision": "补充不同的可见对象主题，使本具体景点达到至少3个有效讲解点",
+    "unresolved": "",
+    "mediaView": "同一原图的局部视图（用户已接受）"
+  },
+  {
+    "guide": "temple",
+    "scene": 0,
+    "id": "thailand",
+    "titleZh": "尖山墙",
+    "titleEn": "The Pointed Gable",
+    "x": 0.5,
+    "y": 0.3762,
+    "noteZh": "金色轮廓与泰式佛殿",
+    "noteEn": "Gilded outlines of the Thai-style hall",
+    "bodyZh": "泰式佛殿的正面由尖山墙与倾斜屋面组成，金色装饰沿轮廓展开，与红色屋面形成鲜明对比。细部的重复与向上收束，使立面显得轻快而挺拔；这些是照片中可见的形式特点，不据此推定每个装饰构件的宗教含义。\n\n这座佛殿位于白马寺西部的国际佛殿区。当地政务文化资料记载，泰佛殿于1992年动工、1997年建成，此后又经历改造扩建。它体现的是现代佛教文化交流，不能与东汉建寺年代或传统中轴建筑混为一谈。",
+    "bodyEn": "The Thai-style hall’s front is defined by a pointed gable and sloping roofs. Gilded ornament follows the outline and contrasts with the red roofing. Repeated details and an upward-tapering silhouette give the façade a light, vertical character. These are visible formal features, not evidence for assigning a religious meaning to every ornament.\n\nThe hall belongs to the International Buddhist Temple Zone west of the traditional precinct. Local government cultural documentation records construction beginning in 1992 and completion in 1997, followed by later redevelopment. It represents modern Buddhist cultural exchange, distinct from the temple’s Eastern Han founding tradition.",
+    "sources": [
+      {
+        "titleZh": "文化瀍河 · 白马寺国际佛殿区",
+        "titleEn": "Culture Chanhe · International Buddhist Temple Zone",
+        "url": "https://www.thepaper.cn/newsDetail_forward_24588074"
+      }
+    ],
+    "image": "temple-thailand",
+    "decision": "保留；讲解面板使用独立原始实拍，不使用 AI 横向扩展版",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.5,
+      "y": 0.39
+    },
+    "mediaView": "完整实拍／资料图"
+  },
+  {
+    "guide": "temple",
+    "scene": 1,
+    "id": "india",
+    "titleZh": "半球形穹顶",
+    "titleEn": "The Hemispherical Dome",
+    "x": 0.64,
+    "y": 0.2345,
+    "noteZh": "桑奇大塔形制的现代转译",
+    "noteEn": "A modern interpretation of Sanchi’s stupa form",
+    "bodyZh": "印度风格佛殿最显著的外形是半球形穹顶：圆弧由两侧向顶部汇合，形成宽阔而沉稳的主体。与泰式佛殿的尖山墙相比，它依靠连续曲面而非陡峭屋脊塑造轮廓。\n\n相关文化资料记载，该殿借鉴印度桑奇大塔形制，建于方形基座上，内部为圆形佛殿，外部还设有佛教故事浮雕。眼前建筑是白马寺国际佛殿区中的现代建筑，以可进入的殿堂空间重新组织塔的造型，并非古代桑奇大塔本体。",
+    "bodyEn": "The Indian-style hall is distinguished by its hemispherical dome. Curved sides meet above a broad, grounded mass. Unlike the Thai hall’s pointed gable, its silhouette is shaped by a continuous curved surface rather than steep roof ridges.\n\nCultural documentation describes the building as inspired by the Great Stupa at Sanchi, with a square base, a circular interior hall and Buddhist narrative reliefs outside. This modern building in White Horse Temple’s international zone reworks a stupa form around an accessible worship space. It is not the ancient monument at Sanchi itself.",
+    "sources": [
+      {
+        "titleZh": "文化瀍河 · 白马寺国际佛殿区",
+        "titleEn": "Culture Chanhe · International Buddhist Temple Zone",
+        "url": "https://www.thepaper.cn/newsDetail_forward_24588074"
+      }
+    ],
+    "image": "temple-india",
+    "decision": "保留；配图改用未增强的原始照片",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.64,
+      "y": 0.33
+    },
+    "mediaView": "完整实拍／资料图"
+  },
+  {
+    "guide": "temple",
+    "scene": 2,
+    "id": "myanmar",
+    "titleZh": "塔身与尖顶",
+    "titleEn": "The Tower and Its Spire",
+    "x": 0.5,
+    "y": 0.392,
+    "noteZh": "由宽阔塔基向上收束",
+    "noteEn": "From a broad base to a tapering spire",
+    "bodyZh": "缅甸风格佛塔由较宽的下部逐步向上收束，金色塔身与细长尖顶形成连贯的竖向轮廓。层层过渡的体量，使视线从基部抬向顶部，与印度佛殿的低伏穹顶、泰式佛殿的斜坡屋面形成不同的建筑节奏。\n\n当地文化资料将此处大金塔记为仿缅甸仰光大金塔缩建，周围另设小塔。它是国际佛殿区的一部分，以现代建筑呈现不同地区的佛教艺术形式；仿建关系不意味着两座塔在尺寸、年代与全部细节上相同。",
+    "bodyEn": "The Myanmar-style pagoda narrows from a broad lower portion into a slender spire. Its golden body and successive changes in volume create a continuous vertical silhouette. This upward movement differs from the Indian hall’s low dome and the Thai hall’s pitched roofs.\n\nLocal cultural documentation identifies the principal pagoda as a reduced-scale interpretation of Yangon’s Shwedagon Pagoda, surrounded by smaller towers. It belongs to the international zone’s modern presentation of regional Buddhist architectural forms. The relationship to Shwedagon does not make the two monuments identical in scale, date or every detail.",
+    "sources": [
+      {
+        "titleZh": "文化瀍河 · 白马寺国际佛殿区",
+        "titleEn": "Culture Chanhe · International Buddhist Temple Zone",
+        "url": "https://www.thepaper.cn/newsDetail_forward_24588074"
+      }
+    ],
+    "image": "temple-myanmar",
+    "decision": "保留；配图改用未增强的原始照片",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.5,
+      "y": 0.42
+    },
+    "mediaView": "完整实拍／资料图"
+  },
+  {
+    "guide": "mountain",
+    "scene": 0,
+    "id": "halls",
+    "titleZh": "依山而建的殿堂",
+    "titleEn": "Halls Along the Ridge",
+    "x": 0.48,
+    "y": 0.5232,
+    "noteZh": "屋顶与山脊共同组织建筑群",
+    "noteEn": "Roofs and ridgelines organize the complex",
+    "bodyZh": "金顶道观群顺着山势展开，屋顶之间并非铺在同一平面，而是随高差前后叠合。照片中，较低的殿宇与更高处的金色建筑共同勾勒山脊，使自然地形成为建筑布局的一部分。\n\n景区列出的主要建筑包括老君庙、道德府、五母金殿、亮宝台、玉皇顶与南天门。官方将现有建筑形式概括为明清皇家宫殿式样，这一说法描述的是建筑形式，不能据此把所有现存构件的年代都判为明清。",
+    "bodyEn": "The Golden Summit complex follows the mountain terrain. Its roofs overlap across changes in height rather than occupying a single level. Lower halls and higher golden structures together trace the ridge, making the natural landform part of the architectural arrangement.\n\nThe scenic area lists Laojun Temple, Daodefu, the Golden Hall of the Five Mothers, Liangbaotai, the Jade Emperor Summit and Nantianmen among the principal buildings. Its description of Ming–Qing imperial palace forms concerns architectural style; it does not establish that every surviving component dates to those dynasties.",
+    "sources": [
+      {
+        "titleZh": "老君山景区 · 金顶道观群",
+        "titleEn": "Laojun Mountain · Golden Summit Temple Complex",
+        "url": "https://www.laojunshan.cn/nd.jsp?id=596"
+      }
+    ],
+    "image": "mountain-halls",
+    "decision": "保留；以独立夏季实拍补充殿堂与山脊的关系",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.48,
+      "y": 0.52
+    },
+    "mediaView": "完整实拍／资料图"
+  },
+  {
+    "guide": "mountain",
+    "scene": 0,
+    "id": "golden-peaks",
+    "titleZh": "峰顶的金色屋面",
+    "titleEn": "Golden Roofs on the Peaks",
+    "x": 0.6,
+    "y": 0.1282,
+    "noteZh": "金顶与灰色山体的色彩对照",
+    "noteEn": "Golden roofs against the rock",
+    "bodyZh": "峰顶建筑的金色屋面与岩石、积雪形成强烈的色彩对照，轮廓因而在远景中格外清楚。两侧高处的建筑与下方殿堂相互呼应，构成这张照片最醒目的视觉层次。\n\n景区将金殿、亮宝台与玉皇顶列为三座金顶建筑。“金顶”在此既是屋面特征，也是这组道观的鲜明形象。当前照片不足以逐一辨认每处匾额，因此本热点介绍金色屋面的共同特点，不将落点所在建筑强行认定为某一座殿。",
+    "bodyEn": "The golden roofs contrast strongly with rock and snow, making their outlines prominent from a distance. Structures high on the flanking peaks relate visually to the halls below and form a distinctive hierarchy in this photograph.\n\nThe scenic area identifies the Golden Hall, Liangbaotai and the Jade Emperor Summit as its three golden-roofed structures. Golden roofing is both an architectural feature and a defining image of the complex. Since the plaques are not legible here, this hotspot explains their shared roof character without assigning a specific building identity to the marker.",
+    "sources": [
+      {
+        "titleZh": "老君山景区 · 金顶道观群",
+        "titleEn": "Laojun Mountain · Golden Summit Temple Complex",
+        "url": "https://www.laojunshan.cn/nd.jsp?id=596"
+      }
+    ],
+    "image": "mountain-golden-peaks",
+    "decision": "保留；撤去无法由画面核实的单栋身份暗示",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.6,
+      "y": 0.18
+    },
+    "mediaView": "同一原图的局部视图（用户已接受）",
+    "usageStatus": "本地课程审阅；公开使用条件待核实"
+  },
+  {
+    "guide": "mountain",
+    "scene": 0,
+    "id": "stairs",
+    "titleZh": "山脊与登临",
+    "titleEn": "Approach Along the Ridge",
+    "x": 0.18,
+    "y": 0.8718,
+    "noteZh": "阶梯将高差转化为行进路径",
+    "noteEn": "Steps turn changes in height into a route",
+    "bodyZh": "前景阶梯沿着山体上升，栏墙与台阶共同限定行走方向。人物和建筑提供尺度参照，使岩峰之间的高差变得直观；路径不只是连接殿宇，也把观看建筑的角度分成一段段连续变化。\n\n金顶道观群依山布局，登临路线与建筑空间彼此结合。景区资料记录了南天门通往老君庙的台阶，但这张远景不足以确认前景阶梯正是其中哪一段，因此不为照片中的阶梯标注未经核对的名称或级数。",
+    "bodyEn": "The foreground steps rise along the mountain. Parapets and stair flights define a route, while visitors and buildings provide a sense of scale. The path connects the halls and produces a succession of changing views across the steep terrain.\n\nThe complex’s routes and buildings respond to the same landform. Official documentation describes steps between Nantianmen and Laojun Temple, but this distant photograph does not establish which section appears in the foreground. No unverified route name or step count is assigned to the visible stairway.",
+    "sources": [
+      {
+        "titleZh": "老君山景区 · 金顶道观群",
+        "titleEn": "Laojun Mountain · Golden Summit Temple Complex",
+        "url": "https://www.laojunshan.cn/nd.jsp?id=596"
+      }
+    ],
+    "image": "mountain-stairs",
+    "decision": "保留可见阶梯；不把官网某段台阶级数套用于未辨识路段",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.18,
+      "y": 0.82
+    },
+    "mediaView": "同一原图的局部视图（用户已接受）",
+    "usageStatus": "本地课程审阅；公开使用条件待核实"
+  },
+  {
+    "guide": "mountain-ten-mile",
+    "scene": 0,
+    "id": "granite",
+    "titleZh": "花岗岩峰林",
+    "titleEn": "Granite Peaks",
+    "x": 0.2986,
+    "y": 0.48,
+    "noteZh": "裂隙、岩壁与远山形成层次",
+    "noteEn": "Fractures, rock faces and distant ridges",
+    "bodyZh": "十里画屏以花岗岩峰林地貌为特色。近处岩壁保留起伏和裂隙，越过山谷，远处峰脊相互叠合；积雪覆盖与明暗变化又将不同距离的岩体区分开来。\n\n景区地貌介绍将这里的景观与构造运动、山体滑动及后续风化剥蚀联系起来。今日峰林是多种地质作用共同塑造的结果，不能由一张照片把每条裂缝都归因于同一次事件。这里所说的“峰林”是花岗岩景观，也不等同于石灰岩溶蚀形成的喀斯特峰林。",
+    "bodyEn": "The Ten-Mile Gallery is known for granite peak landforms. Nearby rock faces show uneven surfaces and fractures; beyond the valley, ridges overlap. Snow cover and changes in light distinguish rock masses at different distances.\n\nThe scenic area relates these landforms to tectonic movement, slope displacement and subsequent weathering and erosion. Their present appearance results from several processes, so a photograph cannot attribute every crack to one event. These granite peaks are also distinct from the limestone karst landforms often associated with the term “peak forest”.",
+    "sources": [
+      {
+        "titleZh": "老君山景区 · 地貌景观",
+        "titleEn": "Laojun Mountain · Landforms",
+        "url": "https://www.laojunshan.cn/nd.jsp?id=1278"
+      }
+    ],
+    "image": "mountain-ten-mile-granite",
+    "decision": "保留岩体锚点；将重复的远近山势并入此点；删除来源相互矛盾的地质年代数字",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.31,
+      "y": 0.48
+    },
+    "mediaView": "同一原图的局部视图（用户已接受）",
+    "usageStatus": "本地课程审阅；公开使用条件待核实"
+  },
+  {
+    "guide": "mountain-ten-mile",
+    "scene": 0,
+    "id": "walkway",
+    "titleZh": "贴崖的栈道",
+    "titleEn": "A Walkway Along the Cliff",
+    "x": 0.0441,
+    "y": 0.78,
+    "noteZh": "左侧岩壁上的行走尺度",
+    "noteEn": "A human-scale route on the left-hand cliff",
+    "bodyZh": "栈道位于画面左侧，沿岩壁伸展，栏杆与步道将陡峭山体转化为可通过的游览路径。近处岩面、脚下路线与远方山谷同时进入视野，使山的高度与深度有了人的尺度。\n\n配图呈现老君山另一季节的挂壁步道，记录沿崖行进的空间关系，并非雪景中同一转角的近照。十里画屏包含多个观景位置，当前素材未能确定雪景的精确拍摄点，因此不以相似路径冒充同一视点，也不提供实地导航指示。",
+    "bodyEn": "The walkway lies on the left of the image, following the rock face. Railings and a narrow path turn steep terrain into a traversable visitor route. The nearby cliff, route underfoot and distant valley appear together, giving the mountain a human scale.\n\nThe accompanying photograph shows a Laojun Mountain cliffside path in another season. It documents this spatial relationship rather than a close view of the same bend in the snowy scene. The Ten-Mile Gallery contains several viewpoints, and the precise location of the snow photograph remains unconfirmed. This hotspot is not an on-site navigation instruction.",
+    "sources": [
+      {
+        "titleZh": "老君山景区 · 地貌景观",
+        "titleEn": "Laojun Mountain · Landforms",
+        "url": "https://www.laojunshan.cn/nd.jsp?id=1278"
+      }
+    ],
+    "image": "mountain-ten-mile-walkway",
+    "decision": "原点在右侧岩壁；改为左侧可见台阶／步道，按2:1 cover裁切换算坐标",
+    "unresolved": "配图为同景区栈道参考，未确认与背景为同一转角。",
+    "originalImagePosition": {
+      "x": 0.07,
+      "y": 0.78
+    },
+    "mediaView": "完整实拍／资料图"
+  },
+  {
+    "guide": "mountain-ten-mile",
+    "scene": 0,
+    "id": "distant-ridges",
+    "titleZh": "谷地与远山",
+    "titleEn": "Valley and Distant Ridges",
+    "x": 0.5318,
+    "y": 0.39,
+    "originalImagePosition": {
+      "x": 0.53,
+      "y": 0.39
+    },
+    "noteZh": "由近处岩壁延伸到群峰天际线",
+    "noteEn": "From the nearby cliff to the mountain horizon",
+    "bodyZh": "近处岩壁轮廓清楚，谷地把它与远山分隔开来，较远的峰脊则相互重叠，逐步汇入天际线。积雪、植被和光线使不同距离的山体呈现色彩与明暗的变化，共同形成十里画屏的景观层次。\n\n这里的远景与栈道、近处花岗岩壁各有侧重：步道呈现行走尺度，岩面展示可见的表面形态，谷地与远山则交代开阔的山岳环境。这些层次来自同一视野，不代表照片能够确定所有远峰的名称或沿途每一个观景点的位置。",
+    "bodyEn": "The nearby rock face has a distinct outline. A valley separates it from more distant ridges, which overlap toward the horizon. Snow, vegetation and light produce changes of colour and shade across different distances, creating the layered mountain view associated with the Ten-Mile Gallery.\n\nThis distant view complements the walkway and nearby granite face. The path provides a human scale, the rock reveals surface form, and the valley and ridges establish the wider mountain setting. These layers belong to one field of view; the photograph does not identify every remote peak or every viewpoint along the route.",
+    "sources": [
+      {
+        "titleZh": "老君山景区 · 地貌景观",
+        "titleEn": "Laojun Mountain · Landforms",
+        "url": "https://www.laojunshan.cn/nd.jsp?id=1278"
+      }
+    ],
+    "image": "mountain-ten-mile-distant-ridges",
+    "decision": "补充不同的可见对象主题，使本具体景点达到至少3个有效讲解点",
+    "unresolved": "",
+    "mediaView": "同一原图的局部视图（用户已接受）",
+    "usageStatus": "本地课程审阅；公开使用条件待核实"
+  },
+  {
+    "guide": "mountain-laozi-plaza",
+    "scene": 0,
+    "id": "statue",
+    "titleZh": "老子铜像",
+    "titleEn": "The Bronze Laozi Statue",
+    "x": 0.4,
+    "y": 0.3667,
+    "noteZh": "人物造型与现代纪念建筑",
+    "noteEn": "A figure within a modern commemorative setting",
+    "bodyZh": "老子铜像以站立老者的形象呈现，长须、袍服与抬起的手臂构成鲜明轮廓。当前画面是像身特写，不能据此指认未入画的广场中轴、故事墙或《道德经》墙，也不将手势附会为未经来源说明的固定寓意。\n\n据景区资料，像身高38米，连同台座通高59米，位于文化苑中轴的高处。它是当代纪念与展示老子文化的巨型雕塑，不是老子生前容貌的写实记录。地方关于老子归隐山中的叙述属于文化传统，应与可考的历史记录分开理解。",
+    "bodyEn": "The bronze statue presents Laozi as a standing elder, with a long beard, robes and a raised arm defining its silhouette. This close view cannot locate the plaza axis, story wall or Daodejing wall outside the frame. Nor is an undocumented symbolic meaning assigned to the gesture.\n\nThe scenic area records a figure height of 38 metres and a total height of 59 metres including the platform, at a high point on the park’s central axis. This is a modern monumental interpretation of Laozi, not a lifelike record of his appearance. Local accounts of his retreat into the mountain belong to cultural tradition and should be distinguished from established historical evidence.",
+    "sources": [
+      {
+        "titleZh": "老君山景区 · 老子圣像",
+        "titleEn": "Laojun Mountain · The Laozi Statue",
+        "url": "https://www.laojunshan.cn/nd.jsp?id=999"
+      }
+    ],
+    "image": "mountain-laozi-plaza-statue",
+    "decision": "合并三个不同层级主题；取消不在特写中的广场与故事墙热点；将空中落点移入像身",
+    "unresolved": "",
+    "originalImagePosition": {
+      "x": 0.4,
+      "y": 0.4
+    },
+    "mediaView": "同一原图的局部视图（用户已接受）",
+    "usageStatus": "本地课程审阅；公开使用条件待核实"
+  },
+  {
+    "guide": "mountain-laozi-plaza",
+    "scene": 0,
+    "id": "scroll-robes",
+    "titleZh": "持卷与袍服",
+    "titleEn": "The Scroll and Robes",
+    "x": 0.42,
+    "y": 0.7133,
+    "originalImagePosition": {
+      "x": 0.42,
+      "y": 0.66
+    },
+    "noteZh": "手中卷轴与下垂衣纹",
+    "noteEn": "A held scroll and descending folds",
+    "bodyZh": "铜像一侧的手臂托起卷轴状物，卷轴的横向体量与袍服向下延伸的褶线形成对照。手、衣袖和躯干相互衔接，使巨大像身仍保留可以辨认的人物动作。这里所见是雕塑中的造型安排，不能由卷轴外观推定其上有可辨认的文字。\n\n老子与《道德经》的联系，是文化苑人物叙事的重要背景；但这并不等于照片能够证明手中卷轴具体刻写了哪一篇章。卷轴与袍服共同构成当代纪念雕塑的形象语言，与人物生平的史料证据属于不同层次。",
+    "bodyEn": "One arm holds a scroll-like object whose horizontal volume contrasts with the descending folds of the robe. Hand, sleeve and torso connect in a readable gesture despite the statue’s monumental scale. The visible form does not establish that any particular writing can be read on the scroll.\n\nLaozi’s association with the Daodejing provides an important background to the park’s interpretation. It does not prove that a particular chapter is inscribed on the object in this photograph. Scroll and robes belong to the visual language of a modern commemorative sculpture, distinct from documentary evidence about Laozi’s life.",
+    "sources": [
+      {
+        "titleZh": "老君山景区 · 老子圣像",
+        "titleEn": "Laojun Mountain · The Laozi Statue",
+        "url": "https://www.laojunshan.cn/nd.jsp?id=999"
+      }
+    ],
+    "image": "mountain-laozi-plaza-scroll-robes",
+    "decision": "补充不同的可见对象主题，使本具体景点达到至少3个有效讲解点",
+    "unresolved": "",
+    "mediaView": "同一原图的局部视图（用户已接受）",
+    "usageStatus": "本地课程审阅；公开使用条件待核实"
+  },
+  {
+    "guide": "mountain-laozi-plaza",
+    "scene": 0,
+    "id": "raised-hand",
+    "titleZh": "举手的姿态",
+    "titleEn": "The Raised Hand",
+    "x": 0.66,
+    "y": 0.66,
+    "originalImagePosition": {
+      "x": 0.66,
+      "y": 0.62
+    },
+    "noteZh": "人物轮廓中的上升线条",
+    "noteEn": "An upward movement within the silhouette",
+    "bodyZh": "铜像另一侧的手臂抬起，手掌与伸出的手指在天空前形成清楚轮廓。它与托卷的手臂构成不同方向的动作，使人物姿态不显呆板，也把近处面容、上身与周围开阔空间联系起来。\n\n这一姿态是可从照片核对的造型特征。景区资料介绍了铜像的体量与铸造方式，但没有在所用资料中给出该手势的固定释义。因此这里说明构图与动作关系，不将其直接称为某种宗教手印，也不附加未经来源支持的具体教义。",
+    "bodyEn": "The other arm rises, with the hand and extended finger outlined clearly against the sky. Its upward movement contrasts with the arm holding the scroll, giving the figure a varied pose and relating the face and upper body to the open space around them.\n\nThe gesture is a visible sculptural feature. The scenic area documents the statue’s scale and casting but the sources used here do not establish a fixed interpretation of this hand position. This account therefore describes composition and movement without naming a religious mudra or assigning an unsupported doctrinal meaning.",
+    "sources": [
+      {
+        "titleZh": "老君山景区 · 老子圣像",
+        "titleEn": "Laojun Mountain · The Laozi Statue",
+        "url": "https://www.laojunshan.cn/nd.jsp?id=999"
+      }
+    ],
+    "image": "mountain-laozi-plaza-raised-hand",
+    "decision": "补充不同的可见对象主题，使本具体景点达到至少3个有效讲解点",
+    "unresolved": "",
+    "mediaView": "同一原图的局部视图（用户已接受）",
+    "usageStatus": "本地课程审阅；公开使用条件待核实"
+  }
+]
