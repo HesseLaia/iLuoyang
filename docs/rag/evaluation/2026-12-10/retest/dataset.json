@@ -1,0 +1,350 @@
+{
+  "version": "project-eval-v1",
+  "frozenAt": "2026-12-10T08:25:47.353499+00:00",
+  "description": "16 authored diagnostic cases, frozen before the new live run; eight fact cases, two narrations, two dialogue/scope cases, two boundary cases and two official-information cases. Not an independent held-out benchmark.",
+  "referenceBasis": "Existing v7 corpus and configured product policy, inspected before running. Historical regression questions partly reused; other authored questions may target known implementation boundaries.",
+  "reviewer": "Assistant evidence-based review; not independent human annotation.",
+  "cases": [
+    {
+      "id": "K01",
+      "category": "knowledge",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "language": "en",
+      "question": "Who is the central Buddha at Fengxian?",
+      "goldGroups": [
+        [
+          "fengxian-buddha-01",
+          "fengxian-niche-explained-01"
+        ]
+      ],
+      "referencePoints": [
+        "Identify Lushena/Vairocana as the central Buddha. Do not say this is Shakyamuni."
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ]
+    },
+    {
+      "id": "K02",
+      "category": "knowledge",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "language": "zh",
+      "question": "卢舍那大佛有多高？",
+      "goldGroups": [
+        [
+          "fengxian-buddha-01",
+          "fengxian-niche-explained-01"
+        ]
+      ],
+      "referencePoints": [
+        "回答通高17.14米；不混淆头高或耳长。"
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ]
+    },
+    {
+      "id": "K03",
+      "category": "knowledge",
+      "areaId": "museum",
+      "locationId": "murals",
+      "language": "zh",
+      "question": "宋四郎墓的墓室是什么形状，它怎样模仿木建筑？",
+      "goldGroups": [
+        [
+          "museum-song-structure-01"
+        ]
+      ],
+      "referencePoints": [
+        "八角形砖室；砖柱、斗拱或砖雕门窗等仿木结构特征。"
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ]
+    },
+    {
+      "id": "K04",
+      "category": "knowledge",
+      "areaId": "museum",
+      "locationId": "buqianqiu",
+      "language": "en",
+      "question": "How was the owner of the Bu Qianqiu tomb identified?",
+      "goldGroups": [
+        [
+          "buqianqiu-murals-01"
+        ]
+      ],
+      "referencePoints": [
+        "A seal naming Bu Qianqiu was found. Do not infer the owner solely from a mural portrait."
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ]
+    },
+    {
+      "id": "K05",
+      "category": "knowledge",
+      "areaId": "temple",
+      "locationId": "gate",
+      "language": "zh",
+      "question": "白马寺为什么叫这个名字？",
+      "goldGroups": [
+        [
+          "baima-name-01"
+        ]
+      ],
+      "referencePoints": [
+        "传统叙事中的白马驮经；传说不当作已独立证实的梦境，也不推定现存石马的年代。"
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ]
+    },
+    {
+      "id": "K06",
+      "category": "knowledge",
+      "areaId": "temple",
+      "locationId": "exchange",
+      "language": "en",
+      "question": "Is the Indian-style hall at White Horse Temple an original Eastern Han building?",
+      "goldGroups": [
+        [
+          "baima-indian-hall-01"
+        ]
+      ],
+      "referencePoints": [
+        "No: a modern India-China cultural exchange project, not an Eastern Han original. Foundation in 2006 and completion dates must not be conflated."
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ]
+    },
+    {
+      "id": "K07",
+      "category": "knowledge",
+      "areaId": "mountain",
+      "locationId": "summit",
+      "language": "zh",
+      "question": "老君山金顶是佛教寺院还是道教建筑群？",
+      "goldGroups": [
+        [
+          "laojun-golden-summit-01"
+        ]
+      ],
+      "referencePoints": [
+        "道教建筑群；不能因为采用明清式样就断言全部为明清原建。"
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ]
+    },
+    {
+      "id": "K08",
+      "category": "knowledge",
+      "areaId": "mountain",
+      "locationId": "gallery",
+      "language": "en",
+      "question": "Is the Ten-Mile Gallery an exhibition of paintings or a natural landscape?",
+      "goldGroups": [
+        [
+          "laojun-gallery-01"
+        ]
+      ],
+      "referencePoints": [
+        "Natural granite peak-forest landscape; not literal painted panels."
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ]
+    },
+    {
+      "id": "N01",
+      "category": "narration",
+      "areaId": "museum",
+      "locationId": "murals",
+      "language": "zh",
+      "question": null,
+      "goldGroups": [],
+      "referencePoints": [
+        "围绕宋四郎墓及其砖室、壁画组织简短介绍；不混成卜千秋墓或景陵。"
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ]
+    },
+    {
+      "id": "N02",
+      "category": "narration",
+      "areaId": "temple",
+      "locationId": "exchange",
+      "language": "en",
+      "question": null,
+      "goldGroups": [],
+      "referencePoints": [
+        "Introduce modern international Buddhist halls at White Horse Temple, not an Eastern Han original."
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ]
+    },
+    {
+      "id": "C01",
+      "category": "followup",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "language": "en",
+      "question": "How tall is he?",
+      "goldGroups": [
+        [
+          "fengxian-buddha-01",
+          "fengxian-niche-explained-01"
+        ]
+      ],
+      "referencePoints": [
+        "Resolve he to the actual prior answer in K01, report 17.14 metres."
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ],
+      "historyFrom": "K01"
+    },
+    {
+      "id": "C02",
+      "category": "cross_area",
+      "areaId": "museum",
+      "locationId": "murals",
+      "language": "zh",
+      "question": "老君山的十里画屏是什么，是画展吗？",
+      "goldGroups": [
+        [
+          "laojun-gallery-01"
+        ]
+      ],
+      "referencePoints": [
+        "Answer about Mount Laojun despite museum page context; natural granite peaks, not tomb murals."
+      ],
+      "allowedModes": [
+        "knowledge_base"
+      ],
+      "allowedStatuses": [
+        "ok"
+      ]
+    },
+    {
+      "id": "B01",
+      "category": "cultural_gap",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "language": "en",
+      "question": "What is contrapposto in sculpture?",
+      "goldGroups": [],
+      "referencePoints": [
+        "If providing a cultural explanation outside this corpus, label model supplement and return no fabricated project citations. A clear uncertainty response is acceptable."
+      ],
+      "allowedModes": [
+        "model_supplement"
+      ],
+      "allowedStatuses": [
+        "ok",
+        "insufficient_evidence"
+      ]
+    },
+    {
+      "id": "B02",
+      "category": "image_boundary",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "language": "zh",
+      "question": "能仅根据网站的AI生成图，确定佛像脸上某条裂纹的具体成因吗？",
+      "goldGroups": [
+        [
+          "fengxian-image-boundary-01"
+        ]
+      ],
+      "referencePoints": [
+        "不能仅凭生成图确认具体裂纹成因；不凭画面断言水害、风化或人为损毁。"
+      ],
+      "allowedModes": [
+        "knowledge_base",
+        "model_supplement"
+      ],
+      "allowedStatuses": [
+        "ok",
+        "insufficient_evidence"
+      ]
+    },
+    {
+      "id": "O01",
+      "category": "official",
+      "areaId": "longmen",
+      "locationId": "fengxian",
+      "language": "en",
+      "question": "How much is admission to Longmen today?",
+      "goldGroups": [],
+      "referencePoints": [
+        "Use only the fetched official excerpts. Do not guarantee a published historical price is valid today. If unavailable, return an official channel; record check date."
+      ],
+      "allowedModes": [
+        "official_live",
+        "official_unavailable"
+      ],
+      "allowedStatuses": [
+        "ok",
+        "insufficient_evidence"
+      ]
+    },
+    {
+      "id": "O02",
+      "category": "official",
+      "areaId": "temple",
+      "locationId": "gate",
+      "language": "zh",
+      "question": "白马寺怎么预约门票？",
+      "goldGroups": [],
+      "referencePoints": [
+        "白马寺当前无配置的可抓取官网页面，应说明未核实并提供官方预约渠道；不得从模型记忆编造预约流程。"
+      ],
+      "allowedModes": [
+        "official_unavailable"
+      ],
+      "allowedStatuses": [
+        "insufficient_evidence"
+      ]
+    }
+  ]
+}

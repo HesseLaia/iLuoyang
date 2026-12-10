@@ -30,6 +30,7 @@
 
 ## evaluation/：实际问答、反馈与验证
 
+- [2026-12-10 小规模RAG评估](evaluation/2026-12-10/README.md)：16题首轮、6题定向复测、检索对照、逐题审阅及中英文报告；原始记录完整保留。
 - [奉先寺v3问答](evaluation/FENGXIAN_V3_ANSWERS.md)
 - [导览口吻调整](evaluation/FENGXIAN_STYLE_ANSWERS.md)
 - [四景区入库检查](evaluation/MULTI_AREA_ANSWERS.md)

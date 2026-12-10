@@ -7,6 +7,7 @@
 - [给后续 Coding Agent 的交接](HANDOVER.md)
 - [地图版产品需求](PRD_v0.4.md)
 - [RAG 资料与研究目录](rag/README.md)
+- [RAG 小规模评估与报告（2026-12-10）](rag/evaluation/2026-12-10/README.md)
 - [RAG 主站接入说明](主站RAG接入说明_2026-12-06.md)
 - [合并版回答规则与日期标注](RAG回答规则与日期标注_2026-12-06.md)
 - [图片来源](../prototype/public/scenes/CREDITS.md)及[热点配图来源](../prototype/public/scenes/HOTSPOT-CREDITS.md)

@@ -1,0 +1,166 @@
+{
+  "reviewer": "Coding assistant, evidence-based review; no independent human rater or paid judge model",
+  "uniqueCases": 16,
+  "repeatedCases": 6,
+  "runs": {
+    "baseline": {
+      "cases": 16,
+      "automaticChecks": {
+        "apiSuccess": {
+          "passed": 16,
+          "total": 16
+        },
+        "citationStructure": {
+          "passed": 13,
+          "total": 13
+        },
+        "language": {
+          "passed": 16,
+          "total": 16
+        },
+        "officialCheckDate": {
+          "passed": 2,
+          "total": 2
+        },
+        "route": {
+          "passed": 16,
+          "total": 16
+        },
+        "status": {
+          "passed": 16,
+          "total": 16
+        },
+        "supplementLabel": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "primaryEvidenceCoverage": {
+        "hybridCoverage": {
+          "passed": 10,
+          "total": 10
+        },
+        "semanticCoverage": {
+          "passed": 9,
+          "total": 10
+        }
+      },
+      "contentReview": {
+        "partial": 6,
+        "pass": 10
+      },
+      "answerModes": {
+        "knowledge_base": 13,
+        "model_supplement": 1,
+        "official_live": 1,
+        "official_unavailable": 1
+      },
+      "latencySeconds": {
+        "mean": 2.995,
+        "median": 2.958,
+        "p95NearestRank": 5.594,
+        "min": 0.009,
+        "max": 5.594,
+        "note": "Local in-process latency; includes mixed answer routes and live providers, excludes Render and browser."
+      },
+      "calls": {
+        "modelCalls": 18,
+        "embeddingCalls": 14
+      },
+      "tokens": {
+        "chat": {
+          "prompt_tokens": 29542,
+          "completion_tokens": 2998,
+          "total_tokens": 32540
+        },
+        "embedding": {
+          "prompt_tokens": 234,
+          "completion_tokens": 0,
+          "total_tokens": 234
+        }
+      },
+      "balance": {
+        "startingBalanceCNY": "7.10",
+        "endingBalanceCNY": "7.10",
+        "observedBalanceChangeCNY": "0.00"
+      }
+    },
+    "retest": {
+      "cases": 6,
+      "automaticChecks": {
+        "apiSuccess": {
+          "passed": 6,
+          "total": 6
+        },
+        "citationStructure": {
+          "passed": 4,
+          "total": 4
+        },
+        "language": {
+          "passed": 6,
+          "total": 6
+        },
+        "officialCheckDate": {
+          "passed": 2,
+          "total": 2
+        },
+        "route": {
+          "passed": 6,
+          "total": 6
+        },
+        "status": {
+          "passed": 6,
+          "total": 6
+        }
+      },
+      "primaryEvidenceCoverage": {
+        "hybridCoverage": {
+          "passed": 3,
+          "total": 3
+        },
+        "semanticCoverage": {
+          "passed": 2,
+          "total": 3
+        }
+      },
+      "contentReview": {
+        "partial": 4,
+        "pass": 2
+      },
+      "answerModes": {
+        "knowledge_base": 4,
+        "official_live": 1,
+        "official_unavailable": 1
+      },
+      "latencySeconds": {
+        "mean": 2.684,
+        "median": 2.763,
+        "p95NearestRank": 4.615,
+        "min": 0.007,
+        "max": 4.615,
+        "note": "Local in-process latency; includes mixed answer routes and live providers, excludes Render and browser."
+      },
+      "calls": {
+        "modelCalls": 6,
+        "embeddingCalls": 4
+      },
+      "tokens": {
+        "chat": {
+          "prompt_tokens": 9350,
+          "completion_tokens": 881,
+          "total_tokens": 10231
+        },
+        "embedding": {
+          "prompt_tokens": 54,
+          "completion_tokens": 0,
+          "total_tokens": 54
+        }
+      },
+      "balance": {
+        "startingBalanceCNY": "7.06",
+        "endingBalanceCNY": "7.06",
+        "observedBalanceChangeCNY": "0.00"
+      }
+    }
+  }
+}
